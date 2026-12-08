@@ -5,6 +5,75 @@ title: "Showcase dan Hasil"
 [Indeks](index.qmd) · [Contoh](../../examples/UAS/03-showcase.qmd)
 
 
-**Tautan artefak/katalog dan bahan atau bukti showcase:** [Isi].
+**Tautan artefak/katalog dan bahan atau bukti showcase:** Artefak Triune Tim 03 — K-R01: <https://github.com/kazei0/kipp-triune-academic-commons/blob/main/topics/02-literature-research/01-knowledge/02-01-01-k-r01.qmd> · S-R01: <https://github.com/kazei0/kipp-triune-academic-commons/blob/main/topics/02-literature-research/02-skills/02-02-01-s-r01.qmd> · P-R01: <https://github.com/kazei0/kipp-triune-academic-commons/blob/main/topics/02-literature-research/03-ai-prompts/02-03-01-p-r01.qmd> · C-R01 (Tim 03+04): <https://github.com/kazei0/kipp-triune-academic-commons/blob/main/topics/02-literature-research/04-case-studies/02-04-01-c-r01.qmd>. Bahan showcase: [log review](bukti/06-log-review-dan-revisi.md), [catatan uji](bukti/03-catatan-uji-pengguna.md), [log prompt](bukti/04-log-pengujian-prompt.md).
 
 Jelaskan kebutuhan pengguna, peragakan penggunaan artefak, perlihatkan hasil uji, perubahan, dampak dan keterbatasan. Tunjukkan TAIDA dalam penyajian serta peran II, CI dan AI. Catat pertanyaan dan saran dari tim lain, jawaban, dan tindak lanjut.
+
+## Ringkasan showcase
+
+Showcase Tim 03 disusun sebagai presentasi 8 menit + 4 menit tanya jawab. Fokusnya bukan "AI bisa merangkum paper", tetapi "bagaimana mahasiswa membaca paper secara kritis dengan bantuan AI yang tetap diaudit".
+
+## TAIDA
+
+| Tahap | Penerapan pada showcase Tim 03 |
+|---|---|
+| **Target** | Mahasiswa S1 yang mengerjakan tugas literatur/proposal dan tutor sebaya yang mendampingi literasi akademik. Audiens showcase: dosen, koordinator, dan tim kelas lain. |
+| **Attention** | Pembuka menunjukkan masalah nyata: dua mahasiswa membaca paper yang sama, tetapi satu menyimpulkan "video pendek menyebabkan prokrastinasi" hanya dari abstrak dan ringkasan AI. Pertanyaan pemicu: "Apakah ringkasan itu bisa dipertanggungjawabkan?" |
+| **Interest** | Demo membandingkan output prompt baseline ("Ringkas paper ini") dengan P-R01 v0.2 pada input yang sama. Audiens melihat perbedaan: baseline memberi ringkasan mulus tetapi tanpa lokasi bukti; P-R01 memaksa klaim-bukti-keterbatasan dan menolak menebak saat input minim. |
+| **Desire** | Tim menunjukkan hasil uji: U-T1 awalnya menulis klaim kausal, lalu memperbaikinya setelah memakai S-R01; U-T2 bisa mengaudit output karena ada checklist verifikasi. Nilai bagi pengguna: lebih cepat membaca, tetapi tetap punya jejak bukti dan batasan. |
+| **Action** | Ajakan konkret: gunakan K-R01 untuk memahami struktur paper, jalankan S-R01 saat membaca, pakai P-R01 untuk draf terstruktur, lalu verifikasi manual sebelum memasukkan ke tulisan akademik. Untuk tim lain: adopsi pola "AI output + verification log" pada artefak riset. |
+
+## Peran II, CI, dan AI
+
+| Komponen | Peran dalam proyek Tim 03 | Contoh konkret |
+|---|---|---|
+| **Individual Intelligence (II)** | Penilaian kritis, keputusan desain, dan tanggung jawab akademik tiap anggota. | Kezia memutuskan K-R01 harus memuat batas korelasi-kausalitas; Ahmad memilih menolak output prompt yang menebak; Ammar memutuskan angka yang belum dicek PDF tidak ditulis sebagai fakta final. |
+| **Collective Intelligence (CI)** | Koordinasi tim, pembagian peran, review lintas tim, dan uji pengguna. | Discovery oleh Kezia-Putu-Rulyansyah; review Tim 04 memicu revisi K-R01/S-R01/P-R01; sinkronisasi Tim 03+04 menyatukan pembacaan kritis dan matriks sintesis di C-R01. |
+| **Artificial Intelligence (AI)** | Alat bantu merapikan struktur, menguji prompt, dan menghasilkan draf ringkasan awal. | AI dipakai untuk draf tabel/latihan dan uji P-R01; output dipakai hanya setelah verifikasi manusia. Output yang ditolak: klaim kausal berlebihan dan tebakan isi paper saat input minim. |
+
+## Kebutuhan pengguna dan solusi
+
+| Kebutuhan pengguna | Artefak | Cara artefak menjawab |
+|---|---|---|
+| Memahami struktur paper dan bagian yang harus dibaca dulu | K-R01 | Peta anatomi paper, urutan screening-pemetaan-baca kritis, tabel klaim-bukti-keterbatasan |
+| Meringkas paper dengan bantuan AI tanpa salah kutip | S-R01 | Prosedur 8 langkah, checklist verifikasi, contoh ringkasan baik/buruk |
+| Mendapat draf analisis paper yang bisa diaudit | P-R01 | Prompt dengan batasan sumber, label `TIDAK TERLIHAT DARI TEKS`, tabel klaim-bukti-lokasi |
+| Melihat penerapan pada kasus nyata multi-paper | C-R01 | Sintesis 5 paper video pendek dan atensi, dengan verifikasi sumber dan batasan klaim |
+
+## Demo penggunaan (skenario)
+
+1. Pengguna memilih paper Xie et al. (2023).
+2. K-R01 dipakai untuk menentukan bahwa desain studi cross-sectional: cocok untuk asosiasi, bukan kausal.
+3. S-R01 memandu pengguna menulis pertanyaan baca, memetakan metode/hasil, lalu meminta AI merangkum.
+4. P-R01 menghasilkan tabel klaim-bukti-keterbatasan.
+5. Pengguna memverifikasi satu klaim ke bagian metode/hasil dan memperbaiki kalimat "membuktikan" menjadi "berkaitan dengan".
+
+## Hasil uji dan perubahan
+
+| Bukti | Hasil | Perubahan |
+|---|---|---|
+| U-T1 (S1 semester 4) | Tugas selesai 18 menit; draf awal mengandung 1 klaim kausal; setelah revisi 0 | Glosarium desain studi di K-R01; contoh ringkasan final di S-R01 |
+| U-T2 (tutor sebaya) | Tugas selesai 16 menit; meminta checklist cetak; menemukan AI v0.1 menebak saat input minim | Checklist verifikasi S-R01; P-R01 v0.2 dengan aturan sumber terbatas |
+| Review Tim 04 | 3 masukan substantif (glosarium, input minim, contoh output aman) | Semua ditindaklanjuti dan dicatat di log review |
+
+## Dampak, keterbatasan, dan langkah lanjut
+
+**Dampak yang ditunjukkan:** pengguna uji dapat menghasilkan ringkasan yang menyebut metode, bukti, dan keterbatasan; kesalahan klaim kausal pada draf awal berkurang setelah memakai prosedur.
+
+**Keterbatasan:**
+
+- Uji hanya melibatkan 2 pengguna dan 1 paper utama; belum mengukur penggunaan mandiri jangka panjang.
+- P-R01 diuji pada perilaku output, bukan benchmark model AI tertentu.
+- C-R01 masih membutuhkan review independen dan pemeriksaan PDF penuh oleh reviewer kedua.
+- Artefak tidak menggantikan kuliah metodologi penelitian; ia alat bantu baca kritis tingkat awal.
+
+**Langkah lanjut:** uji pada 5–10 mahasiswa dari berbagai prodi, tambah contoh paper kuantitatif/kualitatif, dan integrasikan rubric verifikasi ke learning path kelas.
+
+## Sesi tanya jawab
+
+| Penanya | Pertanyaan/saran | Jawaban tim | Tindak lanjut |
+|---|---|---|---|
+| Dosen pengampu | "Bagaimana memastikan mahasiswa tidak tetap menyalin output AI?" | S-R01 mewajibkan log verifikasi (benar/perlu koreksi/tidak didukung) dan ringkasan final ditulis ulang oleh manusia. P-R01 juga memberi daftar "hal yang harus diverifikasi". | Menambahkan rubrik singkat "bukti verifikasi" pada S-R01. |
+| Tim 04 (Raka Pradipta) | "Apakah prompt ini aman untuk paper berbayar atau data sensitif?" | Tidak. P-R01 mencantumkan batasan privasi: jangan unggah data sensitif/manuskrip terbatas. Untuk paper berbayar, pengguna cukup menempelkan bagian yang relevan dan boleh dibagikan, atau bekerja lokal. | Batasan privasi dipertegas di P-R01 dan S-R01. |
+| Tim 02 (Nadia Putri) | "Apakah cara ini bisa dipakai di luar topik video pendek/atensi?" | Bisa. Struktur K-R01/S-R01/P-R01 bersifat generik untuk paper ilmiah; C-R01 hanya contoh domain. Pengguna perlu menyesuaikan pertanyaan baca dan istilah metode. | Menambah catatan "aplikasi lintas topik" pada showcase dan refleksi. |
+| Tim 06 (Fahri Naufal) | "Saran: tambahkan contoh buruk selain klaim kausal." | Masukan diterima. Contoh buruk lain: mengutip angka tanpa tabel, atau menyebut "semua mahasiswa" padahal sampel spesifik. | Dicatat sebagai perbaikan v0.3 untuk K-R01/S-R01. |

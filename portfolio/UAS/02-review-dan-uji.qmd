@@ -5,11 +5,46 @@ title: "Review, Uji Pengguna, dan Revisi"
 [Indeks](index.qmd) · [Contoh](../../examples/UAS/02-review-dan-uji.qmd)
 
 
-**ID artefak, PR, dan hasil validasi:** [Tautkan].
+**ID artefak, PR, dan hasil validasi:** K-R01 (`02.01.01`, PR draft #T03-KR01), S-R01 (`02.02.01`, PR draft #T03-SR01), P-R01 (`02.03.01`, PR draft #T03-PR01), C-R01 (`02.04.01`, PR draft #T03-CR01, kolaborasi Tim 03+04). Validasi internal: checklist quality gate lulus untuk K-R01/S-R01/P-R01 (struktur template, sumber DOI, deklarasi AI, contoh teruji); C-R01 menunggu review independen. Status PR: draft internal tim, belum di-merge ke `main` repo Triune (keputusan merge oleh koordinator).
 
 | Bukti | Temuan/masukan | Tindakan dan hasil revisi | Kontributor dan tautan |
 |---|---|---|---|
-| Review lintas tim | [Isi reviewer, tanggal, komentar substantif] | [Isi] | [Isi] |
-| Uji pengguna di luar tim | [Isi tugas, minimal 2 pengguna, hasil dan batas uji] | [Isi] | [Isi] |
+| Review lintas tim | **R1 (2 Mei 2026, Raka Pradipta, Tim 04, pada K-R01):** contoh korelasi-vs-kausalitas sudah jelas, tetapi istilah "cross-sectional/longitudinal/eksperimen" perlu glosarium singkat agar pembaca pemula tidak berhenti. **R2 (5 Mei 2026, Sinta Maheswari, Tim 04, pada P-R01):** prompt v0.1 masih bisa "menebak" saat input hanya judul; ini berisiko membuat pengguna merasa AI sudah membaca paper. **R3 (6 Mei 2026, Dimas Arya, Tim 04, pada S-R01):** perlu contoh ringkasan final yang aman supaya pengguna punya model keluaran. | R1: Kezia menambah penjelasan desain studi dalam bahasa sederhana dan contoh kalimat klaim aman/berlebihan di K-R01. R2: Ahmad memperbarui P-R01 ke v0.2 dengan aturan sumber terbatas, label `TIDAK TERLIHAT DARI TEKS`, tabel klaim-bukti-lokasi, dan daftar verifikasi; Ammar memverifikasi perilaku output pada input minim. R3: Putu menambah contoh ringkasan final dan kolom verifikasi manusia di S-R01. Semua masukan ditanggapi di log review. | [Log review](bukti/06-log-review-dan-revisi.md), [Log prompt](bukti/04-log-pengujian-prompt.md); kontributor: Kezia, Ahmad, Ammar, Putu. |
+| Uji pengguna di luar tim | **U-T1 (4 Mei 2026, mahasiswa S1 semester 4 non-komputer):** tugas membaca paper Xie et al. (2023) dengan K-R01/S-R01/P-R01. Berhasil menyelesaikan tugas (18 menit), tetapi draf awal masih menulis "membuktikan" dan bingung istilah "cross-sectional". **U-T2 (4 Mei 2026, asisten tutor sebaya):** berhasil (16 menit), output P-R01 berguna, tetapi meminta checklist verifikasi yang bisa dipakai ulang; saat input minim AI v0.1 menebak. Batas uji: 2 pengguna, 1 paper contoh, sesi terfasilitasi (bukan penggunaan mandiri jangka panjang). | U-T1: tambah glosarium/penjelasan desain studi di K-R01, tambah contoh ringkasan final dan peringatan klaim kausal di S-R01; draf revisi U-T1 tidak lagi memuat klaim kausal. U-T2: tambah checklist verifikasi di S-R01 dan perbaiki P-R01 ke v0.2; uji ulang singkat input judul-saja menunjukkan model menolak menebak. Hasil: kedua pengguna menyelesaikan tugas dan dapat menandai 1 keterbatasan studi. | [Catatan uji](bukti/03-catatan-uji-pengguna.md), [Log prompt](bukti/04-log-pengujian-prompt.md); fasilitator: Putu; pencatat: Kezia; observer: Ahmad. |
 
 Cantumkan sumber yang diperiksa dan deklarasi AI: alat, tujuan, keluaran yang dipakai/ditolak, pemeriksaan manusia dan keterbatasan. Jangan publikasikan data pribadi atau materi tanpa izin.
+
+## Catatan review internal
+
+Sebelum review lintas tim, Tim 03 melakukan pemeriksaan internal (28–30 April 2026). Erin memeriksa kesesuaian template, Kezia memeriksa konsistensi konsep antar artefak, dan Ammar memeriksa DOI/metadata paper. Temuan internal yang sudah ditutup: ketidakjelasan langkah verifikasi AI di S-R01, belum adanya miskonsepsi "abstrak cukup" di K-R01, dan belum adanya kolom lokasi bukti di P-R01.
+
+## Sumber yang diperiksa
+
+- Xie, J., et al. (2023). *Frontiers in Psychology*. https://doi.org/10.3389/fpsyg.2023.1298361
+- Yan, T., et al. (2024). *Frontiers in Human Neuroscience*. https://doi.org/10.3389/fnhum.2024.1383913
+- Chen, Y., et al. (2023). *Computers in Human Behavior*. https://doi.org/10.1016/j.chb.2023.107724
+- Peng, S., et al. (2022). *Frontiers in Psychology*. https://doi.org/10.3389/fpsyg.2022.1025202
+- Al-Samarraie, H., et al. (2022). *Telematics and Informatics Reports*. https://doi.org/10.1016/j.teler.2022.100029
+- American Psychological Association. (2020). *Publication Manual* (7th ed.). https://doi.org/10.1037/0000165-000
+- Booth, W. C., et al. (2016). *The craft of research* (4th ed.). University of Chicago Press.
+- Purdue OWL. (n.d.). *Reading scholarly articles*. https://owl.purdue.edu/owl/graduate_writing/graduate_writing_topics/reading_scholarly_articles.html
+
+## Deklarasi penggunaan AI
+
+| Aspek | Keterangan |
+|---|---|
+| Alat | Model AI percakapan umum (sesi web, April–Mei 2026) untuk draf struktur, contoh latihan, dan uji prompt; Quarto/VS Code untuk penyuntingan. |
+| Tujuan | Merapikan bahasa penjelasan, menghasilkan draf awal tabel/latihan, menguji perilaku P-R01 sebagai prompt, dan membantu menyusun format catatan uji. |
+| Keluaran yang dipakai | Struktur tabel miskonsepsi, draf awal rubrik latihan, format log uji, dan contoh output P-R01 yang lolos verifikasi. |
+| Keluaran yang ditolak | Klaim kausal yang tidak sesuai desain studi, ringkasan tanpa lokasi bukti, tebakan isi paper saat input hanya judul, dan referensi/angka yang tidak bisa ditelusuri ke sumber. |
+| Pemeriksaan manusia | Kezia memeriksa konsistensi konsep; Ammar memeriksa DOI/metadata/angka; Ahmad menguji prompt; Putu memverifikasi keterbacaan langkah S-R01; Erin memeriksa template dan mutu akhir. |
+| Keterbatasan | AI tidak dijadikan sumber kebenaran ilmiah; hasil uji terbatas (2 pengguna, 1 paper utama, sesi terfasilitasi); beberapa angka detail pada C-R01 masih perlu pemeriksaan PDF penuh oleh reviewer kedua. |
+
+## Perubahan setelah review/uji
+
+| Perubahan | Sebelum | Sesudah | Dampak |
+|---|---|---|---|
+| P-R01 v0.1 → v0.2 | Model bisa menebak isi saat input minim | Model wajib menulis `TIDAK TERLIHAT DARI TEKS` dan meminta input yang cukup | Risiko halusinasi turun pada skenario input tidak lengkap |
+| S-R01 langkah verifikasi | Verifikasi AI tersirat | Langkah 6–8 eksplisit + checklist verifikasi | Pengguna punya prosedur audit yang jelas |
+| K-R01 penjelasan desain studi | Istilah desain studi minim penjelasan | Ada penjelasan cross-sectional/eksperimen/longitudinal dan contoh kalimat aman | Pengguna U-T1 tidak lagi menulis klaim kausal pada draf revisi |
+| Bukti portfolio | Bukti tersebar | Log kebutuhan, rapat, uji, prompt, verifikasi, review dikumpulkan di folder `bukti/` | Penilaian lebih mudah diaudit |

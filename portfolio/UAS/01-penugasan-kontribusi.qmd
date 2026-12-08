@@ -5,10 +5,35 @@ title: "Penugasan dan Kontribusi"
 [Indeks](index.qmd) · [Contoh](../../examples/UAS/01-penugasan-kontribusi.qmd)
 
 
-**Tim, tema, periode dan tautan repo resmi:** [Isi].
+**Tim, tema, periode dan tautan repo resmi:** Tim 03 — *AI for Literature Research* · 21 April – 11 Mei 2026 · Repo resmi: <https://github.com/kazei0/kipp-triune-academic-commons> · Rujukan: `ARTIFACT_REGISTER.csv` dan `governance/team-roster.csv` (repo Triune).
 
 | ID artefak / alur belajar | Kebutuhan pengguna dan bukti discovery | Penulis/peran tiap anggota | Issue dan PR | Status |
 |---|---|---|---|---|
-| [Isi] | [Ringkas temuan minimal 3 calon pengguna per tim] | [Isi] | [Tautkan] | [Isi status dan kendala] |
+| K-R01 — Struktur paper dan pembacaan kritis (`02.01.01`, P0, knowledge) | U-01 (S1 semester 2, penulis tugas literatur) kesulitan memahami struktur paper dan mudah menerima ringkasan AI; U-02 (S1 semester 6, penyusun proposal) mencampur korelasi dan sebab-akibat. Temuan dari 3 wawancara: pengguna butuh peta baca, penanda klaim-bukti-keterbatasan, dan contoh kalimat aman. Bukti: [ringkasan kebutuhan](bukti/01-ringkasan-kebutuhan-pengguna.md). | Kezia Josephine Manik (18225001, penulis utama/koordinator); Rulyansyah Fajar Ramadhan (18225025, riset pengguna/contoh); Erin Cherryl Angela (18225003, review internal). | Issue #T03-02 "Perjelas batas klaim kausal" (23 Apr–4 Mei 2026); PR draft internal #T03-KR01 (28 Apr 2026, review Tim 04 2 Mei 2026). | Draft matang, siap review koordinator; sumber diverifikasi. |
+| S-R01 — Membaca dan meringkas paper berbantuan AI (`02.02.01`, P1, skills) | U-01 butuh langkah baca urut; U-03 (tutor sebaya) butuh template ringkasan terverifikasi yang bisa diajarkan ulang. Temuan: pengguna butuh prosedur, contoh output baik/buruk, dan log verifikasi AI. Bukti: [ringkasan kebutuhan](bukti/01-ringkasan-kebutuhan-pengguna.md), [catatan uji](bukti/03-catatan-uji-pengguna.md). | Putu Nasya Adfarizka Winarta (18225111, penulis utama/dokumentasi uji); Erin Cherryl Angela (18225003, quality check); Kezia Josephine Manik (18225001, sinkronisasi konsep). | Issue #T03-03 "Template ringkasan terverifikasi" (25 Apr–5 Mei 2026); PR draft internal #T03-SR01 (30 Apr 2026), revisi pasca uji 4 Mei 2026. | Draft matang, diuji ke 2 pengguna luar tim; siap review koordinator. |
+| P-R01 — Critical Paper Reader (`02.03.01`, P1, prompts) | U-02 butuh output AI yang memaksa klaim-bukti-keterbatasan; U-03 butuh prompt siap pakai yang aman. Temuan: baseline "ringkas paper ini" cepat tapi tidak bisa diaudit. Bukti: [ringkasan kebutuhan](bukti/01-ringkasan-kebutuhan-pengguna.md), [log pengujian prompt](bukti/04-log-pengujian-prompt.md). | Ahmad Ibrahim Alhakim (18225013, penulis utama/penguji prompt); Ammar Zharif Fakhrudin (18225007, verifikasi sumber); Kezia Josephine Manik (18225001, review kesesuaian). | Issue #T03-05 "Prompt menebak isi paper saat input minim" (2–3 Mei 2026); PR draft internal #T03-PR01 (2 Mei 2026), v0.2 setelah baseline. | Draft matang (v0.2), 2 baseline + 3 skenario uji tercatat. |
+| C-R01 — Sintesis lima paper yang terverifikasi (`02.04.01`, P2, cases, kolaborasi Tim 03+04) | Kebutuhan lintas tim: pengguna butuh contoh nyata menerapkan K-R01/S-R01/P-R01 pada beberapa paper sekaligus, dengan perbandingan antarstudi. Temuan: tanpa matriks, pengguna mencampur desain studi dan menggeneralisasi hasil. Bukti: [log rapat](bukti/02-log-rapat-dan-pembagian-kerja.md), [matriks verifikasi](bukti/05-matriks-verifikasi-klaim.md). | Tim 03: Kezia (lead kasus), Ammar (verifikasi sumber), Rulyansyah (konteks kebutuhan), Putu (dokumentasi), Ahmad (penerapan P-R01), Erin (review). Tim 04: K-R02/S-R02/P-R02 dan matriks sintesis lintas paper. | Issue #T03-07 "Integrasi artefak Tim 04 ke C-R01" (6–8 Mei 2026); PR draft internal #T03-CR01 kolaboratif (6 Mei 2026). | Draft integratif; menunggu review independen lintas tim dan uji eksternal penuh. |
+| Learning path literatur (dukungan tim) | U-01/U-03 butuh urutan belajar: pahami struktur paper → praktik ringkas → pakai prompt → sintesis. | Erin Cherryl Angela (18225003, susun alur showcase/path); Kezia Josephine Manik (18225001, validasi urutan konsep). | Dicatat pada log rapat 10 Mei 2026; tidak ada PR terpisah (path kelas dikelola koordinator). | Rancangan alur tercatat di portfolio dan showcase. |
 
 Cantumkan bagian yang Anda kerjakan dan tautkan perubahan yang dapat diperiksa. Status PR dan status review ditulis sesuai kenyataan.
+
+## Ringkasan pembagian kerja
+
+| Anggota | Peran utama | Kontribusi konkret | Bukti |
+|---|---|---|---|
+| Kezia Josephine Manik (18225001) | Koordinator, owner K-R01 | Memimpin kickoff/discovery, menulis K-R01, menetapkan batas klaim kausal, menyusun keputusan tim | [Log rapat](bukti/02-log-rapat-dan-pembagian-kerja.md), artefak K-R01 di repo Triune |
+| Rulyansyah Fajar Ramadhan (18225025) | Riset pengguna | Menjalankan wawancara U-01/U-03, merangkum kebutuhan, memberi konteks kebutuhan pada C-R01 | [Ringkasan kebutuhan](bukti/01-ringkasan-kebutuhan-pengguna.md) |
+| Putu Nasya Adfarizka Winarta (18225111) | Owner S-R01, dokumentasi | Menulis S-R01, menjalankan uji U-T1, merapikan bukti dan halaman portfolio UAS | S-R01, [catatan uji](bukti/03-catatan-uji-pengguna.md) |
+| Ahmad Ibrahim Alhakim (18225013) | Owner P-R01 | Menulis P-R01 v0.1-v0.2, menjalankan baseline dan uji prompt, menyusun kriteria validasi | P-R01, [log pengujian prompt](bukti/04-log-pengujian-prompt.md) |
+| Ammar Zharif Fakhrudin (18225007) | Verifikator sumber | Mengecek DOI/angka/metadata paper, mengisi matriks verifikasi klaim C-R01 | [Matriks verifikasi](bukti/05-matriks-verifikasi-klaim.md) |
+| Erin Cherryl Angela (18225003) | Quality check & showcase | Review internal artefak, checklist mutu, menyusun alur showcase TAIDA dan Q&A | [Review log](bukti/06-log-review-dan-revisi.md), [showcase](03-showcase.qmd) |
+
+## Alur kerja tim
+
+1. **Discovery (21–23 Apr):** wawancara 3 calon pengguna, rekap masalah, tetapkan target artefak.
+2. **Drafting (25–30 Apr):** menulis K-R01/S-R01/P-R01 paralel dengan template resmi.
+3. **Verifikasi & uji (2–4 Mei):** uji prompt, uji pengguna luar tim, catat temuan.
+4. **Revisi (4–8 Mei):** perbaiki bahasa, batasan klaim, format output, dan integrasi C-R01.
+5. **Showcase & finalisasi (9–11 Mei):** susun demo, kumpulkan refleksi, cek status siap dinilai.
+
+Semua status PR pada dokumen ini adalah catatan kerja internal tim; merge/publikasi akhir mengikuti koordinator repo Triune.

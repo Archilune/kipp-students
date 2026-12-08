@@ -1,8 +1,8 @@
 ---
 title: "Multi-Person Negotiation Challenge"
 week: 11
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "18/20"
 assessor_score: "—"
 description: "Stakeholder map, interests, options, trade-offs, dan agreement."
 categories: [Negotiation, Stakeholder]
@@ -22,4 +22,111 @@ Memfasilitasi beberapa person dengan objective, constraint, authority, dan state
 [Buka contoh fiktif Minggu 11](../examples/week-11.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Konteks performance
+
+**Tanggal dan setting:** 1 Mei 2026, rapat daring 30 menit (Zoom, 19.00–19.30 WIB) untuk merencanakan "Pilot Roadmap Belajar" dua mata kuliah (Kalkulus dan Fisika). Setting: negosiasi kecil multi-pihak sebelum pilot diperluas.
+
+**Persons dan relationship:** Saya (fasilitator/inisiator), Raka (pengguna), Dinda (kontributor catatan), dan Fajar (teman sekelas yang skeptis, khawatir roadmap jadi "contekan terstruktur"). Hubungan: sebaya mahasiswa STI. Tidak ada otoritas formal; keputusan butuh persetujuan sukarela.
+
+**Objective dan initial state:** Objective: mencapai agreement pilot 2 minggu yang adil beban dan kredibel isinya, atau mencatat dissent yang jelas. Initial state: Raka Desire, Dinda Interest dengan constraint waktu, Fajar Attention tapi skeptis.
+
+## Evidence
+
+::: {.evidence-block}
+- Agenda rapat (pesan grup, 1 Mei 2026).
+- Catatan negosiasi: stakeholder map, opsi, keberatan, keputusan.
+- Draft "Aturan Roadmap" (1 halaman): sumber, batas konten, larangan, mekanisme koreksi.
+- Kontribusi saya: memfasilitasi, merangkum interest, mencatat dissent, menyusun draft aturan.
+:::
+
+## Stakeholder person map dan multi-state TAIDA
+
+| Person | Position (yang dikatakan) | Interest/need | Constraint | Authority/power | State TAIDA |
+|---|---|---|---|---|---|
+| Raka (pengguna) | "Mau ada roadmap buat Kalkulus dan Fisika." | Belajar lebih terarah, tidak bingung H-2 | Waktu terbatas, malas format panjang | User power: mau/tidak pakai | Desire |
+| Dinda (kontributor) | "Aku bisa bantu, tapi jangan banyak." | Ingin membantu tanpa kelelahan | Tugas kuliah, waktu rapih terbatas | Content power: punya catatan | Interest |
+| Fajar (skeptis) | "Jangan sampai jadi contekan atau mislead." | Fairness, akurasi, reputasi bersama | Tidak mau ikut jika risikonya tinggi | Social veto: bisa mempengaruhi persepsi grup | Attention/skeptis |
+| Saya (fasilitator) | "Pilot kecil dulu, jelas aturan." | Pilot berjalan dan bisa dievaluasi | Waktu, kredibilitas | Process power: menyusun agenda/dokumen | Desire (untuk proses) |
+
+## Position–interest analysis dan common ground
+
+| Isu | Position | Interest di baliknya | Common ground |
+|---|---|---|---|
+| Cakupan | Raka ingin 2 mapel sekaligus | Butuh bantuan segera | Semua setuju mulai kecil tapi berguna |
+| Beban kontributor | Dinda tidak mau merapikan | Butuh batas waktu/effort | Kontribusi boleh mentah (poin topik) |
+| Risiko konten | Fajar menolak jika seperti contekan | Ingin batas etis dan akurasi | Semua setuju bukan bocoran dan sumber dicantumkan |
+| Keputusan | Saya ingin cepat mulai | Butuh kejelasan | Semua setuju perlu aturan tertulis sebelum dibagikan |
+
+**Common ground:** roadmap boleh ada jika (1) cakupan kecil, (2) sumber jelas, (3) bukan bocoran, (4) beban kontributor terbatas.
+
+## Options, trade-offs, dan negotiation
+
+Opsi yang dibahas:
+
+1. **Dua mata kuliah sekaligus, minggu ini.** Pro: cepat membantu Raka. Kontra: Dinda terbebani, risiko salah konten tinggi.
+2. **Satu mata kuliah dulu (Kalkulus), 2 minggu, dengan aturan tertulis.** Pro: feasible, bisa dievaluasi. Kontra: Raka belum dapat Fisika.
+3. **Hanya kumpulkan link materi tanpa roadmap prioritas.** Pro: aman. Kontra: tidak menjawab masalah prioritas.
+
+**Negosiasi (potongan percakapan):**
+
+> **Raka:** "Kalau cuma Kalkulus, aku tetap bingung pas Fisika."
+> **Dinda:** "Aku nggak sanggup bikin dua sekaligus minggu ini."
+> **Fajar:** "Aku juga nggak nyaman kalau isinya kayak jawaban kuis."
+> **Saya:** "Kalau kita pisah jadi dua hal: cakupan dan aturan konten, gimana? Cakupan kecil dulu, tapi aturan kontennya ketat supaya aman. Raka, yang paling mendesak mana?"
+> **Raka:** "Kalkulus dulu, soalnya kuis lebih dekat."
+> **Fajar:** "Kalau ada aturan 'bukan soal kuis, sumber jelas, dan ada label perlu cek', aku nggak keberatan."
+> **Dinda:** "Oke, aku kirim poin topik Kalkulus aja."
+
+## Agreement, dissent, dan next step
+
+**Agreement (sufficient, bukan consensus penuh pada cakupan):**
+
+- Pilot 1 mata kuliah: Kalkulus, 2 minggu.
+- Dinda mengirim poin topik mentah (maks. 15 menit kerja) paling lambat Sabtu 20.00.
+- Saya menyusun roadmap 1 halaman dengan kolom sumber dan label `[perlu cek]`.
+- Fajar berperan sebagai reviewer etika/akurasi sebelum dibagikan (cek 10 menit).
+- Raka mencoba dan memberi feedback.
+- Larangan: tidak memuat soal kuis, jawaban ujian, atau klaim "pasti keluar".
+
+**Dissent (dicatat):** Raka tetap ingin Fisika cepat; disepakati Fisika dievaluasi setelah review pilot Kalkulus.
+
+**Review:** 8 Mei 2026.
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & Character | Empat person dengan state berbeda; saya menjaga peran fasilitator, bukan pemilik kebenaran. |
+| Objective & state | Objective negosiasi tercapai: agreement pilot + aturan konten; state Fajar naik dari skeptis ke bersedia review dengan syarat. |
+| Repertoire & language | Position-interest separation, option framing, ringkasan common ground, explicit agreement. |
+| Response & adaptation | Keberatan Fajar (etika) dan Dinda (beban) mengubah opsi dari "2 mapel" menjadi "1 mapel + aturan + reviewer". |
+| Agreement/action | Agreement memuat owner, batas waktu, larangan, dan review; dissent Raka dicatat. |
+| Relationship outcome | Tidak ada pihak yang dipaksa; Fajar dilibatkan sebagai reviewer, sehingga skeptisismenya jadi kontribusi. |
+
+## Penggunaan AI
+
+- Alat dan peran AI: ChatGPT digunakan untuk merangkum opsi dari catatan rapat.
+- Prompt atau instruksi penting: "Ringkas 3 opsi dari catatan ini dan tampilkan trade-off tiap opsi dalam tabel."
+- Bagian output yang digunakan, diubah, atau ditolak: Saya memakai format tabel. Saya menolak opsi tambahan "buat bot AI otomatis" karena menambah risiko privasi/akurasi dan tidak sesuai kapasitas tim.
+- Pemeriksaan accuracy, privacy, dan authority: Catatan rapat dianonimkan sebelum dimasukkan; keputusan akhir tetap oleh peserta rapat.
+- Apa yang tetap saya pelajari sebagai manusia: membaca ketegangan saat Fajar menyebut "contekan", lalu merespons dengan aturan konkret bukan defensif.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** Fajar: "Aku lebih tenang kalau ada aturan tertulis." Dinda: "Terima kasih karena nggak langsung diminta bikin dua."
+
+**Adaptation/replay:** Draft aturan "bukan bocoran, sumber jelas, label perlu cek" dibuat sebelum pilot dibagikan.
+
+**Next practice:** Dalam negosiasi multi-pihak, selalu cek pihak paling skeptis dengan pertanyaan "syarat minimal apa yang bikin kamu bisa mendukung uji kecil ini?"
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | 4 stakeholder dengan interest/constraint/power berbeda dipetakan. |
+| Objective & State | 4 | Multi-state TAIDA dikelola; dissent Fajar/Raka ditangani eksplisit. |
+| Repertoire, Language & AI | 3 | Position-interest, option, common ground, agreement; AI hanya ringkas opsi. |
+| Response & Adaptation | 4 | Skeptisisme Fajar dan batas Dinda mengubah desain pilot. |
+| Agreement, Action & Relationship | 3 | Agreement jelas, dissent tercatat, review ditetapkan. |
+
+**Total:** 18/20

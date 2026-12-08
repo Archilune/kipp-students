@@ -1,8 +1,8 @@
 ---
 title: "Desire-State Communication"
 week: 9
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "17/20"
 assessor_score: "—"
 description: "Current state, desired state, value, evidence, dan risk."
 categories: [TAIDA, Desire]
@@ -22,4 +22,99 @@ Membangun desired state bersama target dan menghubungkannya dengan solution seca
 [Buka contoh fiktif Minggu 9](../examples/week-09.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Konteks performance
+
+**Tanggal dan setting:** 17 April 2026, diskusi WhatsApp call 20 menit (20.00–20.20 WIB) setelah Raka mencoba roadmap Fisika. Setting: follow-up Interest Minggu 7.
+
+**Persons dan relationship:** Raka (mahasiswa STI 2025, non-himpunan). Hubungan: teman sekelas; sudah dua kali interaksi terkait roadmap belajar (Minggu 6–7). Raka sudah menunjukkan Interest dengan meminta versi Fisika.
+
+**Objective dan initial state:** Objective: membangun Desire dengan merumuskan desired state milik Raka (bukan target saya), lalu menguji apakah solusi cukup layak dicoba dengan risiko kecil. Initial state: Interest (Raka mau mencoba roadmap Fisika), belum Desire karena belum ada komitmen memakai rutin atau memilih trade-off.
+
+## Evidence
+
+::: {.evidence-block}
+- Feedback Raka setelah kuis Fisika (6 April 2026, WA): "yang Fisika lumayan, tapi gue baru buka H-1 jadi kepake setengah."
+- Catatan panggilan 17 April 2026: current/desired state, risiko, dan threshold yang disepakati.
+- Prototype roadmap Fisika + Kalkulus (Google Doc) dengan kolom sumber, rentang waktu, dan status cek.
+- Kontribusi saya: memfasilitasi pertanyaan current-desired state, menyusun value chain, mencatat risiko, dan mengubah desain berdasarkan respons Raka.
+:::
+
+## Current state dan desired state
+
+| Elemen | Rumusan dari Raka (divalidasi dalam percakapan) |
+|---|---|
+| Current state | Belajar menjelang kuis masih lompat-lompat antar file; roadmap sempat dipakai tapi dibuka H-1 sehingga hanya sebagian topik yang sempat dikerjakan. |
+| Desired state | Punya rencana belajar 3 hari sebelum kuis yang realistis (30–45 menit/hari), tahu topik prioritas, dan tidak perlu mencari-cari materi di malam terakhir. |
+| Value yang diinginkan | Lebih tenang sebelum kuis, waktu belajar lebih terarah, usaha tidak habis di "mencari materi". |
+| Must-keep condition | Tidak menambah aplikasi/login baru; tidak memakan waktu setup lama; boleh dipakai sebagian (tidak harus sempurna). |
+| Acceptable risk | Coba 1 siklus kuis (2 minggu); boleh berhenti kalau tidak membantu. |
+| Evidence threshold | Raka membuka roadmap minimal 3 hari sebelum kuis dan menyelesaikan minimal 2 topik prioritas; merasa lebih siap (skala diri 1–5 naik minimal 1 poin). |
+
+## Feature–benefit–value–outcome chain
+
+`Roadmap 1 halaman dengan jadwal 3 hari` → Raka tahu topik mana yang dikerjakan tiap hari → waktu belajar tidak habis untuk memilih materi → beban mental sebelum kuis turun → Raka masuk kuis dengan persiapan minimal yang jelas.
+
+**Catatan kejujuran:** chain ini adalah hipotesis. "Lebih siap" bisa dipengaruhi faktor lain (kesulitan soal, waktu tidur, beban kuliah lain). Karena itu threshold memakai indikator perilaku (dibuka H-3, 2 topik selesai) dan laporan diri sederhana.
+
+## Risk, evidence, dan percakapan
+
+Pertanyaan yang saya ajukan:
+
+> "Kalau roadmap ini kepake, keadaan belajar yang kamu pengin itu kayak gimana? Terus hal apa yang bikin kamu ogah lanjut?"
+
+Respons Raka:
+
+> "Penginnya sih H-3 udah tahu mau ngapain. Tapi aku males kalau harus ngisi tracker ribet. Takutnya juga roadmap-nya sok benar, padahal topik yang keluar beda."
+
+**Risiko utama:**
+
+| Risiko | Dampak | Mitigasi/safeguard |
+|---|---|---|
+| Roadmap tidak sesuai topik kuis | Raka kehilangan kepercayaan | Tulis sumber (materi kuliah/latihan), beri label "prioritas latihan" bukan "bocoran", minta koreksi setelah kuis |
+| Terlalu banyak struktur (tracker) | Raka tidak mau pakai | Hanya checklist 3 hari, tanpa dashboard |
+| Overclaim manfaat | Relasi dan kredibilitas rusak | Gunakan bahasa "membantu prioritas", bukan "pasti nilai naik" |
+
+## Adaptation
+
+Respons Raka mengubah desain: saya menghapus ide "tracker mingguan" dan menggantinya dengan checklist 3 baris (H-3, H-2, H-1). Saya juga menambah kolom "sumber" dan "perlu cek dosen/asisten" agar risiko mismatch topik terlihat.
+
+Desired state Raka juga lebih spesifik daripada asumsi saya: ia tidak butuh "belajar lebih rajin", tetapi "tidak bingung mulai dari mana H-3". Objective saya saya sesuaikan dari "membuat Raka pakai rutin" menjadi "menguji 1 siklus kuis dengan checklist 3 hari".
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Raka sebagai mahasiswa pragmatis dengan must-keep "tanpa setup ribet"; saya sebagai fasilitator yang merumuskan desired state bersama, bukan memaksakan target. |
+| Objective & state | Current/desired state eksplisit. State bergerak ke Desire karena Raka menyatakan outcome yang diinginkan dan mau mencoba 1 siklus dengan syarat ringan. |
+| Repertoire & language | Pertanyaan current/desired/risk, value chain, dan threshold. Bahasa konkret (H-3, 30–45 menit, 2 topik). |
+| Response & adaptation | Kekhawatiran "tracker ribet" dan "sok benar" mengubah solusi menjadi checklist 3 hari + label sumber/disclaimer. |
+| Agreement/action | Raka setuju mencoba checklist 3 hari untuk kuis Kalkulus berikutnya dan mengirim feedback singkat setelah kuis. |
+| Relationship outcome | Relasi aman karena Raka boleh berhenti setelah 1 siklus; tidak ada tekanan komitmen jangka panjang. |
+
+## Penggunaan AI
+
+- Alat dan peran AI: ChatGPT digunakan untuk menguji apakah value chain saya melompati bukti.
+- Prompt atau instruksi penting: "Tandai lompatan logika dari 'roadmap 1 halaman' ke 'nilai lebih baik'. Usulkan indikator perilaku yang lebih realistis."
+- Bagian output yang digunakan, diubah, atau ditolak: Saya memakai saran indikator perilaku (dibuka H-3, topik selesai). Saya menolak saran "meningkatkan IPK" karena tidak relevan dan tidak terukur dalam 2 minggu.
+- Pemeriksaan accuracy, privacy, dan authority: Data yang dipakai hanya feedback belajar Raka yang ia sampaikan langsung; tidak ada data nilai resmi.
+- Apa yang tetap saya pelajari sebagai manusia: menilai apakah Raka benar-benar ingin mencoba atau hanya mengiakan; saya meminta syarat "boleh berhenti" agar persetujuan lebih jujur.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** Raka: "Kalau cuma 3 baris checklist, aku bisa coba. Jangan lebih dari itu."
+
+**Adaptation/replay:** Saya memangkas semua elemen tambahan dan menyisakan roadmap + checklist H-3/H-2/H-1.
+
+**Next practice:** Saat membangun Desire, selalu tanya "syarat apa yang bikin kamu mau coba?" agar komitmen realistis.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Desired state dirumuskan dari kata-kata Raka, termasuk must-keep condition. |
+| Objective & State | 4 | Current/desired/risk/threshold eksplisit; state bergeser ke Desire dengan syarat. |
+| Repertoire, Language & AI | 3 | Value chain dan indikator perilaku; AI dipakai untuk mengurangi lompatan klaim. |
+| Response & Adaptation | 3 | Kekhawatiran Raka mengubah tracker menjadi checklist 3 hari. |
+| Agreement, Action & Relationship | 3 | Uji 1 siklus kuis disepakati dengan opsi berhenti. |
+
+**Total:** 17/20

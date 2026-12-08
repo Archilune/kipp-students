@@ -1,8 +1,8 @@
 ---
 title: "AI-Mediated Communication Design"
 week: 14
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "18/20"
 assessor_score: "—"
 description: "AI role, prompt, output, human revision, boundary, dan risk."
 categories: [AI, Ethics]
@@ -22,4 +22,113 @@ Memilih dan membatasi peran AI sambil menjaga human competence, authority, dan r
 [Buka contoh fiktif Minggu 14](../examples/week-14.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Konteks performance
+
+**Tanggal dan setting:** 22 Mei 2026, kerja mandiri (60 menit) menyiapkan FAQ publik untuk pilot "Roadmap Belajar 1 Halaman" sebelum diposting di grup angkatan. Setting: desain komunikasi bermediasi AI.
+
+**Persons dan relationship:** Saya (inisiator/student contributor) sebagai pemilik keputusan publikasi; Dinda (kontributor) sebagai reviewer isi; Fajar (reviewer etik) sebagai pemeriksa batasan; pembaca publik (mahasiswa STI 2025) sebagai target. Hubungan: sebaya; publik tidak personal.
+
+**Objective dan initial state:** Objective: menghasilkan draft FAQ yang jelas, jujur, dan aman secara privasi untuk publikasi, dengan AI sebagai alat bantu bahasa/struktur—bukan pengambil keputusan. Initial state: pertanyaan publik mulai muncul (bocoran? siapa penulis? kalau salah?) tetapi belum ada FAQ terstruktur.
+
+## Evidence
+
+::: {.evidence-block}
+- Spesifikasi kopilot (tabel di bawah): peran AI, input, batasan, output.
+- Prompt yang digunakan (disamarkan, tanpa data pribadi).
+- Draft output AI dan versi revisi manusia (perbandingan).
+- Checklist risiko privasi/authority/akurasi.
+- Kontribusi saya: menyusun prompt, memilih data minimum, merevisi output, meminta review Dinda/Fajar.
+:::
+
+## Persons, characters, objective, dan state
+
+| Person | Character | Objective | State TAIDA |
+|---|---|---|---|
+| Saya | Inisiator/desainer komunikasi | Publikasi FAQ yang aman dan akurat | Desire to Action (siap publikasi jika aman) |
+| Dinda | Kontributor/reviewer isi | Memastikan konten tidak membebani/mislead | Interest |
+| Fajar | Reviewer etik/akurasi | Memastikan tidak melanggar integritas | Interest (skeptis sehat) |
+| Pembaca publik | Pengguna/pengamat | Paham batasan dan cara pakai | Unaware–Attention |
+
+## AI role, prompt/output, dan human revision
+
+### Spesifikasi peran AI (kopilot terbatas)
+
+| Aspek | Keputusan |
+|---|---|
+| Peran AI | **Kopilot bahasa/struktur** (merapikan FAQ), bukan mediator keputusan, bukan penjawab otomatis publik |
+| Tugas yang diberikan ke AI | Mengubah daftar pertanyaan-jawaban kasar menjadi FAQ ringkas, bahasa sederhana |
+| Tugas yang tidak diberikan ke AI | Menentukan kebijakan etika, memverifikasi fakta sumber, menjawab DM publik, menyimpan data pengguna |
+| Data minimum | Daftar 5 pertanyaan umum dan jawaban kasar yang sudah saya tulis; tanpa nama, NIM, chat privat, nilai |
+| Batasan prompt | "Jangan menambah klaim hasil belajar. Jangan pakai nada promosi. Tandai kalimat yang butuh verifikasi manusia." |
+| Kriteria terima output | Akurat, tidak menjanjikan hasil, menyebut batasan, bahasa jelas, tidak menyebut identitas pribadi |
+
+### Prompt (ringkas)
+
+> "Bantu rapikan teks FAQ ini untuk mahasiswa. Gunakan bahasa Indonesia sederhana dan netral. Jangan menambah klaim, statistik, atau janji hasil. Pertahankan kalimat 'bukan bocoran ujian' dan 'bukan pengganti kuliah'. Tandai bagian yang perlu verifikasi manusia. Input: [5 Q&A kasar]."
+
+### Output AI (cuplikan masalah)
+
+AI menghasilkan draft yang umumnya rapi, tetapi ada masalah:
+- Menambah kalimat: "Roadmap ini akan membuat belajarmu lebih cepat dan efektif." (klaim tidak dibuktikan)
+- Mengubah "pilot kecil dengan 1 pengguna awal" menjadi "sudah dicoba banyak mahasiswa". (faktual salah)
+- Menghapus label `[perlu cek]` karena dianggap "kurang meyakinkan". (menghilangkan batasan penting)
+
+### Revisi manusia
+
+| Output AI | Revisi saya | Alasan |
+|---|---|---|
+| "membuat belajarmu lebih cepat dan efektif" | "membantu menentukan prioritas topik sebelum kuis" | Klaim awal tidak terukur; diganti manfaat terbatas |
+| "sudah dicoba banyak mahasiswa" | "pilot kecil dengan 1 pengguna awal; format direvisi dari feedback" | Akurasi fakta |
+| Label `[perlu cek]` dihapus | Label dikembalikan + penjelasan singkat | Transparansi batas verifikasi |
+| Nada promosi "cobain sekarang!" | "Kalau relevan, kamu bisa coba 1 siklus kuis dan kirim feedback" | Non-memanipulatif, menghargai pilihan |
+
+## Privacy, authority, risk review
+
+| Risiko | Level | Mitigasi |
+|---|---|---|
+| Data pribadi masuk ke AI | Tinggi | Tidak memasukkan nama, NIM, DM, nilai, chat privat |
+| AI mengarang fakta | Sedang | Semua klaim dicek ke evidence pilot; fakta salah dikoreksi |
+| AI menghapus batasan etika | Tinggi | Fajar review; aturan "bukan bocoran/bukan pengganti kuliah" wajib ada |
+| Over-reliance pada AI | Sedang | Draft AI hanya titik awal; keputusan publikasi oleh saya + reviewer manusia |
+| Authority confusion | Sedang | FAQ menyatakan "inisiatif mahasiswa", bukan kanal resmi prodi |
+
+**Mengapa tidak menggunakan lebih banyak AI:** Saya tidak memakai AI untuk menjawab DM publik karena respons publik butuh konteks, empati, dan akuntabilitas manusia. Saya tidak memakai AI untuk menilai apakah konten melanggar etika ujian karena itu keputusan normatif yang harus dipertanggungjawabkan manusia. Saya juga tidak memakai AI untuk menganalisis chat komunitas mentah demi menjaga privasi.
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & Character | Saya tetap pemilik pesan; AI hanya kopilot bahasa. Reviewer manusia menjaga kualitas isi/etika. |
+| Objective & state | Objective: FAQ aman/akurat. State pembaca dituju dari unaware ke action kecil. |
+| Repertoire & language | Prompt dengan batasan, revisi berbasis evidence, checklist risiko. Bahasa publik sederhana. |
+| Response & adaptation | Output AI yang overclaim memicu revisi dan pengetatan prompt. |
+| Agreement/action | Dinda/Fajar menyetujui versi revisi untuk dipublikasi; saya bertanggung jawab atas publikasi. |
+| Relationship outcome | Kepercayaan publik dilindungi oleh transparansi dan koreksi, bukan oleh kelancaran bahasa AI. |
+
+## Penggunaan AI
+
+- Alat dan peran AI: ChatGPT sebagai kopilot perapihan bahasa FAQ.
+- Prompt atau instruksi penting: Batasan "jangan tambah klaim/statistik/janji hasil" dan "pertahankan batasan etika".
+- Bagian output yang digunakan, diubah, atau ditolak: Struktur FAQ dipakai sebagian; klaim palsu/berlebihan ditolak; label `[perlu cek]` dikembalikan.
+- Pemeriksaan accuracy, privacy, and authority: Fact-check manual, review manusia, data minimum, tanpa data pribadi.
+- Apa yang tetap saya pelajari sebagai manusia: menilai etika, konteks publik, dan dampak reputasi; memutuskan apa yang boleh/tidak boleh dipublikasikan.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** Fajar: "Bagus kamu balikin label perlu cek. Itu justru bikin lebih jujur." Dinda: "Kalimat 'banyak mahasiswa' harus dihapus karena belum benar."
+
+**Adaptation/replay:** Saya menambah aturan prompt tetap: "jangan ubah angka/fakta; jangan hapus disclaimer."
+
+**Next practice:** Membuat "AI output checklist" sebelum publikasi: fakta, privasi, klaim, nada, authority, disclaimer.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Peran manusia/AI dibedakan; authority tetap pada manusia. |
+| Objective & State | 4 | Objective publik jelas; state audiens dipetakan. |
+| Repertoire, Language & AI | 4 | Prompt, output, revisi, risiko, dan batas penggunaan AI terdokumentasi. |
+| Response & Adaptation | 3 | Kesalahan output AI dikoreksi; prompt diperbaiki, tapi belum diuji pada banyak kasus. |
+| Agreement, Action & Relationship | 3 | Reviewer manusia menyetujui; kanal feedback publik disiapkan. |
+
+**Total:** 18/20

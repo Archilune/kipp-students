@@ -1,8 +1,8 @@
 ---
 title: "Community Communication Challenge"
 week: 12
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "18/20"
 assessor_score: "—"
 description: "Framing, deliberation, sufficient agreement, dan collective action."
 categories: [Community, Deliberation]
@@ -22,4 +22,128 @@ Memfasilitasi community communication melintasi perbedaan dan power menuju actio
 [Buka contoh fiktif Minggu 12](../examples/week-12.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Konteks performance
+
+**Tanggal dan setting:** 8 Mei 2026, diskusi grup WhatsApp komunitas "Drive Akademik STI 2025" (20 peserta, 45 menit) + Google Form polling sederhana. Setting: merespons keluhan bahwa materi menumpuk dan sulit dipakai saat ujian.
+
+**Persons dan relationship:** Saya (inisiator/fasilitator), kontributor catatan (aktif), pengguna pasif (non-himpunan), dan mahasiswa yang khawatir soal etika berbagi materi. Hubungan: komunitas sebaya; tidak ada hierarki formal.
+
+**Objective dan initial state:** Objective: menyepakati aturan kurasi komunitas yang adil, etis, dan ringan dijalankan. Initial state: beragam—ada yang ingin semua materi dibuka cepat, ada yang takut melanggar etika, ada yang pasif.
+
+## Evidence
+
+::: {.evidence-block}
+- Ringkasan chat/polling 8 Mei 2026 (tanpa nama lengkap, disamarkan).
+- Daftar masalah: 7 keluhan "file susah dicari", 3 keluhan "takut salah share", 2 keluhan "kontributor capek".
+- Draft aturan komunitas v1 (Google Doc).
+- Kontribusi saya: memfasilitasi diskusi, memetakan person/isu, menyusun opsi, menulis hasil keputusan.
+:::
+
+## Community person map
+
+| Person/kelompok | Fact | Story/interpretasi | Value | Position awal |
+|---|---|---|---|---|
+| Pengguna non-himpunan | Sering cari materi H-1 ujian | "Materi ada tapi tersembunyi" | Akses/adil | "Buka semua file sekarang" |
+| Kontributor aktif | Upload catatan saat sempat | "Aku sudah bantu tapi diminta terus" | Kontribusi sukarela | "Yang penting ada, jangan ribet aturan" |
+| Mahasiswa peduli etika | Khawatir soal ujian/bocoran | "Kalau salah share bisa bahaya" | Integritas | "Batasi ketat, jangan asal upload" |
+| Anggota pasif | Jarang bicara di grup | Tidak diketahui penuh | Kenyamanan/akses | Diam (belum menyatakan posisi) |
+
+## Tiga frames
+
+1. **Frame ketertiban:** masalahnya kekacauan folder dan aturan upload.
+2. **Frame akses yang adil:** masalahnya mahasiswa non-himpunan kesulitan mendapat prioritas belajar.
+3. **Frame shared care:** masalahnya komunitas butuh cara berbagi yang membantu tanpa membebani kontributor atau melanggar etika.
+
+Saya memilih frame 3 untuk membuka deliberasi karena tidak menyalahkan kontributor atau pengguna.
+
+## Lima options
+
+| Opsi | Manfaat | Risiko/biaya |
+|---|---|---|
+| A. Buka semua file tanpa kurasi | Cepat, akses besar | Berantakan, risiko etika tinggi |
+| B. Tutup Drive, hanya bagi privat | Aman | Tidak adil, eksklusif |
+| C. Kurasi 1 halaman roadmap + folder arsip terpisah | Mudah dipakai, beban terkendali | Butuh 1–2 kurator sukarela |
+| D. Sistem request per mata kuliah | Sesuai kebutuhan | Respons lambat |
+| E. Pilot 2 minggu: roadmap kurasi + aturan upload + review etik | Seimbang, bisa dievaluasi | Butuh kesepakatan awal |
+
+## Deliberation evidence
+
+Saya memakai round-robin singkat via pertanyaan poll:
+
+1. "Apa yang paling kamu butuhkan: cepat akses, rapi, atau aman secara etika?"
+2. "Aturan minimal apa yang kamu mau?"
+3. "Beban apa yang tidak mau kamu tanggung?"
+
+Respons penting:
+- Kontributor: "Aku mau bantu, tapi maksimal kirim poin, bukan merapikan folder."
+- Pengguna: "Yang penting tahu mulai dari mana."
+- Anggota etika: "Jangan ada soal ujian/ jawaban ujian."
+- Anggota pasif (1 orang merespons privat): "Aku butuh, tapi nggak enak minta."
+
+Respons privat ini penting karena suara pasif bisa hilang jika hanya yang vokal dihitung.
+
+## Sufficient agreement dan safeguards
+
+**Agreement (sufficient, bukan unanimity):**
+- Pilot 2 minggu opsi E.
+- Struktur: "Roadmap 1 halaman" per mata kuliah + folder arsip.
+- Aturan upload: boleh catatan belajar/ringkasan/latihan; dilarang soal ujian bocoran, jawaban ujian, data pribadi.
+- Kontributor hanya kirim poin; kurator merapikan maksimal 30 menit/minggu.
+- Semua anggota boleh request lewat form sederhana.
+
+**Dissent:** 2 orang ingin buka semua file tanpa aturan. Dissent dicatat; safeguard dipilih untuk mencegah risiko etika.
+
+**Safeguards:**
+- Label sumber dan tanggal pada setiap roadmap.
+- Tombol "laporkan konten bermasalah".
+- Review etika sebelum dibagikan.
+- Data/identitas pengirim tidak dipublikasikan.
+
+## Collective action dan review
+
+| Action | Owner | Deadline | Bukti |
+|---|---|---|---|
+| Buat template roadmap | Saya | 9 Mei 2026 | Template Google Doc |
+| Buat form request/lapor | Saya | 9 Mei 2026 | Link form |
+| Kirim poin topik Kalkulus | Dinda | 10 Mei 2026 | Pesan WA |
+| Review etik | Fajar | 10 Mei 2026 | Checklist review |
+| Review pilot | Semua via poll | 22 Mei 2026 | Hasil poll |
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & Character | Kelompok dibedakan berdasarkan kebutuhan dan risiko; anggota pasif tetap dipertimbangkan. |
+| Objective & state | Dari posisi saling bertolak ke agreement pilot dengan aturan minimal. |
+| Repertoire & language | Framing, poll, round-robin, opsi, safeguard, action plan. Bahasa komunitas non-menghakimi. |
+| Response & adaptation | Kekhawatiran etika dan beban kontributor mengubah opsi "buka semua" menjadi pilot terkurasi. |
+| Agreement/action | Sufficient agreement + dissent + safeguards + owners. |
+| Relationship outcome | Kontributor tidak disalahkan; pengguna pasif mendapat jalur aman untuk minta bantuan. |
+
+## Penggunaan AI
+
+- Alat dan peran AI: ChatGPT digunakan untuk merangkum poin diskusi menjadi draft aturan.
+- Prompt atau instruksi penting: "Ringkas diskusi ini menjadi 5 aturan komunitas yang jelas dan non-menghakimi. Jangan sertakan nama."
+- Bagian output yang digunakan, diubah, atau ditolak: Saya memakai struktur aturan. Saya menolak kalimat yang terlalu formal/legalistik dan menggantinya dengan bahasa komunitas.
+- Pemeriksaan accuracy, privacy, dan authority: Semua nama disamarkan; isi aturan diverifikasi kembali ke peserta.
+- Apa yang tetap saya pelajari sebagai manusia: mendengar kekhawatiran etika dan menjaga agar suara pasif tidak hilang.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** Kontributor: "Aturan ini lebih ringan." Anggota etika: "Penting ada larangan soal ujian."
+
+**Adaptation/replay:** Menambah tombol lapor konten dan checklist review etik.
+
+**Next practice:** Memulai diskusi komunitas dengan pertanyaan nilai ("apa yang ingin kita jaga?") sebelum membahas aturan.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Kelompok, termasuk suara pasif, dipetakan dengan fact/story/value/position. |
+| Objective & State | 4 | Tujuan komunitas bergeser ke pilot yang realistis. |
+| Repertoire, Language & AI | 3 | 3 frame, 5 opsi, poll, safeguard; AI hanya merangkum anonim. |
+| Response & Adaptation | 4 | Kekhawatiran etika/beban mengubah opsi menjadi pilot terkurasi. |
+| Agreement, Action & Relationship | 3 | Sufficient agreement, dissent, safeguard, action, review jelas. |
+
+**Total:** 18/20

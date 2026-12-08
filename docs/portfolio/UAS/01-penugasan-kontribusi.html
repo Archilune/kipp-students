@@ -46,7 +46,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-203915e38f321827cd61918772c1e604.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-ca7c1cd07f039ec78c46b2d73133e0b2.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -268,8 +268,15 @@ ul.task-list li input[type="checkbox"] {
 </nav>
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
-        
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Di halaman ini</h2>
+   
+  <ul>
+  <li><a href="#ringkasan-pembagian-kerja" id="toc-ringkasan-pembagian-kerja" class="nav-link active" data-scroll-target="#ringkasan-pembagian-kerja">Ringkasan pembagian kerja</a></li>
+  <li><a href="#alur-kerja-tim" id="toc-alur-kerja-tim" class="nav-link" data-scroll-target="#alur-kerja-tim">Alur kerja tim</a></li>
+  </ul>
+</nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
@@ -294,15 +301,8 @@ ul.task-list li input[type="checkbox"] {
 
 
 <p><a href="../../portfolio/UAS/index.html">Indeks</a> · <a href="../../examples/UAS/01-penugasan-kontribusi.html">Contoh</a></p>
-<p><strong>Tim, tema, periode dan tautan repo resmi:</strong> [Isi].</p>
+<p><strong>Tim, tema, periode dan tautan repo resmi:</strong> Tim 03 — <em>AI for Literature Research</em> · 21 April – 11 Mei 2026 · Repo resmi: <a href="https://github.com/kazei0/kipp-triune-academic-commons" class="uri">https://github.com/kazei0/kipp-triune-academic-commons</a> · Rujukan: <code>ARTIFACT_REGISTER.csv</code> dan <code>governance/team-roster.csv</code> (repo Triune).</p>
 <table class="caption-top table">
-<colgroup>
-<col style="width: 20%">
-<col style="width: 20%">
-<col style="width: 20%">
-<col style="width: 20%">
-<col style="width: 20%">
-</colgroup>
 <thead>
 <tr class="header">
 <th>ID artefak / alur belajar</th>
@@ -314,17 +314,107 @@ ul.task-list li input[type="checkbox"] {
 </thead>
 <tbody>
 <tr class="odd">
-<td>[Isi]</td>
-<td>[Ringkas temuan minimal 3 calon pengguna per tim]</td>
-<td>[Isi]</td>
-<td>[Tautkan]</td>
-<td>[Isi status dan kendala]</td>
+<td>K-R01 — Struktur paper dan pembacaan kritis (<code>02.01.01</code>, P0, knowledge)</td>
+<td>U-01 (S1 semester 2, penulis tugas literatur) kesulitan memahami struktur paper dan mudah menerima ringkasan AI; U-02 (S1 semester 6, penyusun proposal) mencampur korelasi dan sebab-akibat. Temuan dari 3 wawancara: pengguna butuh peta baca, penanda klaim-bukti-keterbatasan, dan contoh kalimat aman. Bukti: <a href="bukti/01-ringkasan-kebutuhan-pengguna.md">ringkasan kebutuhan</a>.</td>
+<td>Kezia Josephine Manik (18225001, penulis utama/koordinator); Rulyansyah Fajar Ramadhan (18225025, riset pengguna/contoh); Erin Cherryl Angela (18225003, review internal).</td>
+<td>Issue #T03-02 “Perjelas batas klaim kausal” (23 Apr–4 Mei 2026); PR draft internal #T03-KR01 (28 Apr 2026, review Tim 04 2 Mei 2026).</td>
+<td>Draft matang, siap review koordinator; sumber diverifikasi.</td>
+</tr>
+<tr class="even">
+<td>S-R01 — Membaca dan meringkas paper berbantuan AI (<code>02.02.01</code>, P1, skills)</td>
+<td>U-01 butuh langkah baca urut; U-03 (tutor sebaya) butuh template ringkasan terverifikasi yang bisa diajarkan ulang. Temuan: pengguna butuh prosedur, contoh output baik/buruk, dan log verifikasi AI. Bukti: <a href="bukti/01-ringkasan-kebutuhan-pengguna.md">ringkasan kebutuhan</a>, <a href="bukti/03-catatan-uji-pengguna.md">catatan uji</a>.</td>
+<td>Putu Nasya Adfarizka Winarta (18225111, penulis utama/dokumentasi uji); Erin Cherryl Angela (18225003, quality check); Kezia Josephine Manik (18225001, sinkronisasi konsep).</td>
+<td>Issue #T03-03 “Template ringkasan terverifikasi” (25 Apr–5 Mei 2026); PR draft internal #T03-SR01 (30 Apr 2026), revisi pasca uji 4 Mei 2026.</td>
+<td>Draft matang, diuji ke 2 pengguna luar tim; siap review koordinator.</td>
+</tr>
+<tr class="odd">
+<td>P-R01 — Critical Paper Reader (<code>02.03.01</code>, P1, prompts)</td>
+<td>U-02 butuh output AI yang memaksa klaim-bukti-keterbatasan; U-03 butuh prompt siap pakai yang aman. Temuan: baseline “ringkas paper ini” cepat tapi tidak bisa diaudit. Bukti: <a href="bukti/01-ringkasan-kebutuhan-pengguna.md">ringkasan kebutuhan</a>, <a href="bukti/04-log-pengujian-prompt.md">log pengujian prompt</a>.</td>
+<td>Ahmad Ibrahim Alhakim (18225013, penulis utama/penguji prompt); Ammar Zharif Fakhrudin (18225007, verifikasi sumber); Kezia Josephine Manik (18225001, review kesesuaian).</td>
+<td>Issue #T03-05 “Prompt menebak isi paper saat input minim” (2–3 Mei 2026); PR draft internal #T03-PR01 (2 Mei 2026), v0.2 setelah baseline.</td>
+<td>Draft matang (v0.2), 2 baseline + 3 skenario uji tercatat.</td>
+</tr>
+<tr class="even">
+<td>C-R01 — Sintesis lima paper yang terverifikasi (<code>02.04.01</code>, P2, cases, kolaborasi Tim 03+04)</td>
+<td>Kebutuhan lintas tim: pengguna butuh contoh nyata menerapkan K-R01/S-R01/P-R01 pada beberapa paper sekaligus, dengan perbandingan antarstudi. Temuan: tanpa matriks, pengguna mencampur desain studi dan menggeneralisasi hasil. Bukti: <a href="bukti/02-log-rapat-dan-pembagian-kerja.md">log rapat</a>, <a href="bukti/05-matriks-verifikasi-klaim.md">matriks verifikasi</a>.</td>
+<td>Tim 03: Kezia (lead kasus), Ammar (verifikasi sumber), Rulyansyah (konteks kebutuhan), Putu (dokumentasi), Ahmad (penerapan P-R01), Erin (review). Tim 04: K-R02/S-R02/P-R02 dan matriks sintesis lintas paper.</td>
+<td>Issue #T03-07 “Integrasi artefak Tim 04 ke C-R01” (6–8 Mei 2026); PR draft internal #T03-CR01 kolaboratif (6 Mei 2026).</td>
+<td>Draft integratif; menunggu review independen lintas tim dan uji eksternal penuh.</td>
+</tr>
+<tr class="odd">
+<td>Learning path literatur (dukungan tim)</td>
+<td>U-01/U-03 butuh urutan belajar: pahami struktur paper → praktik ringkas → pakai prompt → sintesis.</td>
+<td>Erin Cherryl Angela (18225003, susun alur showcase/path); Kezia Josephine Manik (18225001, validasi urutan konsep).</td>
+<td>Dicatat pada log rapat 10 Mei 2026; tidak ada PR terpisah (path kelas dikelola koordinator).</td>
+<td>Rancangan alur tercatat di portfolio dan showcase.</td>
 </tr>
 </tbody>
 </table>
 <p>Cantumkan bagian yang Anda kerjakan dan tautkan perubahan yang dapat diperiksa. Status PR dan status review ditulis sesuai kenyataan.</p>
+<section id="ringkasan-pembagian-kerja" class="level2">
+<h2 class="anchored" data-anchor-id="ringkasan-pembagian-kerja">Ringkasan pembagian kerja</h2>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Anggota</th>
+<th>Peran utama</th>
+<th>Kontribusi konkret</th>
+<th>Bukti</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Kezia Josephine Manik (18225001)</td>
+<td>Koordinator, owner K-R01</td>
+<td>Memimpin kickoff/discovery, menulis K-R01, menetapkan batas klaim kausal, menyusun keputusan tim</td>
+<td><a href="bukti/02-log-rapat-dan-pembagian-kerja.md">Log rapat</a>, artefak K-R01 di repo Triune</td>
+</tr>
+<tr class="even">
+<td>Rulyansyah Fajar Ramadhan (18225025)</td>
+<td>Riset pengguna</td>
+<td>Menjalankan wawancara U-01/U-03, merangkum kebutuhan, memberi konteks kebutuhan pada C-R01</td>
+<td><a href="bukti/01-ringkasan-kebutuhan-pengguna.md">Ringkasan kebutuhan</a></td>
+</tr>
+<tr class="odd">
+<td>Putu Nasya Adfarizka Winarta (18225111)</td>
+<td>Owner S-R01, dokumentasi</td>
+<td>Menulis S-R01, menjalankan uji U-T1, merapikan bukti dan halaman portfolio UAS</td>
+<td>S-R01, <a href="bukti/03-catatan-uji-pengguna.md">catatan uji</a></td>
+</tr>
+<tr class="even">
+<td>Ahmad Ibrahim Alhakim (18225013)</td>
+<td>Owner P-R01</td>
+<td>Menulis P-R01 v0.1-v0.2, menjalankan baseline dan uji prompt, menyusun kriteria validasi</td>
+<td>P-R01, <a href="bukti/04-log-pengujian-prompt.md">log pengujian prompt</a></td>
+</tr>
+<tr class="odd">
+<td>Ammar Zharif Fakhrudin (18225007)</td>
+<td>Verifikator sumber</td>
+<td>Mengecek DOI/angka/metadata paper, mengisi matriks verifikasi klaim C-R01</td>
+<td><a href="bukti/05-matriks-verifikasi-klaim.md">Matriks verifikasi</a></td>
+</tr>
+<tr class="even">
+<td>Erin Cherryl Angela (18225003)</td>
+<td>Quality check &amp; showcase</td>
+<td>Review internal artefak, checklist mutu, menyusun alur showcase TAIDA dan Q&amp;A</td>
+<td><a href="bukti/06-log-review-dan-revisi.md">Review log</a>, <a href="../../portfolio/UAS/03-showcase.html">showcase</a></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="alur-kerja-tim" class="level2">
+<h2 class="anchored" data-anchor-id="alur-kerja-tim">Alur kerja tim</h2>
+<ol type="1">
+<li><strong>Discovery (21–23 Apr):</strong> wawancara 3 calon pengguna, rekap masalah, tetapkan target artefak.</li>
+<li><strong>Drafting (25–30 Apr):</strong> menulis K-R01/S-R01/P-R01 paralel dengan template resmi.</li>
+<li><strong>Verifikasi &amp; uji (2–4 Mei):</strong> uji prompt, uji pengguna luar tim, catat temuan.</li>
+<li><strong>Revisi (4–8 Mei):</strong> perbaiki bahasa, batasan klaim, format output, dan integrasi C-R01.</li>
+<li><strong>Showcase &amp; finalisasi (9–11 Mei):</strong> susun demo, kumpulkan refleksi, cek status siap dinilai.</li>
+</ol>
+<p>Semua status PR pada dokumen ini adalah catatan kerja internal tim; merge/publikasi akhir mengikuti koordinator repo Triune.</p>
 
 
+</section>
 
 <a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Kembali ke atas</a></main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
@@ -731,7 +821,7 @@ ul.task-list li input[type="checkbox"] {
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-<p>Portfolio KIPP-2 · Nama Mahasiswa</p>
+<p>Portfolio KIPP-2 · Putu Nasya Adfarizka Winarta</p>
 </div>   
     <div class="nav-footer-center">
       &nbsp;

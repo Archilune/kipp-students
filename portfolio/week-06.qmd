@@ -1,8 +1,8 @@
 ---
 title: "Target–Attention Challenge"
 week: 6
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "16/20"
 assessor_score: "—"
 description: "Target map, attention pitch, response, dan state assessment."
 categories: [TAIDA, Attention]
@@ -22,4 +22,85 @@ Memilih target person yang tepat dan membuat issue diakui relevan melalui eviden
 [Buka contoh fiktif Minggu 6](../examples/week-06.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Konteks performance
+
+**Tanggal dan setting:** 27 Maret 2026, percakapan luring 12 menit setelah kelas di lorong Labtek V dan tindak lanjut pesan WhatsApp pada hari yang sama. Bentuk kegiatan: attention pitch untuk inisiatif "Roadmap Belajar Non-Himpunan" (kurasi materi kuliah STI).
+
+**Persons dan relationship:** Raka (nama samaran), mahasiswa STI angkatan 2025, non-himpunan, sering belajar mandiri sebelum kuis. Hubungan: teman sekelas yang saling mengenal tetapi belum pernah bekerja proyek bersama. Tidak ada hubungan atasan-bawahan.
+
+**Objective dan initial state:** Objective saya adalah membuat Raka mengakui bahwa masalah prioritas belajar sebelum kuis relevan baginya (state Attention), bukan langsung meminta ia memakai atau mempromosikan Drive. Initial state Raka: *unaware/problem-aware samar*; ia tahu belajar kadang kacau, tetapi belum menganggap ada masalah yang perlu ditangani.
+
+## Evidence
+
+::: {.evidence-block}
+- Target map (tabel di bawah) disusun sebelum percakapan.
+- Naskah pitch 45 detik dan catatan observasi pascapercakapan (catatan pribadi, 27 Maret 2026).
+- Cuplikan WhatsApp tindak lanjut (parafrase): Raka mengirim "kalau ada daftar topik kuis minggu depan boleh sih" dan saya membalas dengan usulan daftar prioritas 1 halaman.
+- Kontribusi saya: memilih target, menyusun target map, menulis pitch, melakukan percakapan, mencatat respons, dan menentukan adaptasi.
+:::
+
+## Target map
+
+| Person | Relevance terhadap masalah | Authority/pengaruh | Akses saya | Current state (dugaan) | Alasan pilih/tidak |
+|---|---|---|---|---|---|
+| Raka (teman sekelas non-himpunan) | Tinggi: sering belajar mandiri sebelum kuis | Rendah-formal, tinggi-personal (pengguna awal) | Tinggi: sering bertemu | Unaware/samar | **Dipilih** sebagai target awal karena merasakan masalah langsung dan bisa memberi validasi attention |
+| Dinda (kontributor catatan, aktif himpunan) | Sedang: punya materi | Sedang (penyedia konten) | Sedang | Problem aware | Belum dipilih; ia bukan pengguna yang kesulitan mencari prioritas |
+| Asisten tutor mata kuliah | Tinggi: tahu pola kesalahan mahasiswa | Tinggi (kredibilitas) | Rendah | Unknown | Belum dipilih; perlu evidence awal sebelum meminta waktu |
+| Mahasiswa publik angkatan 2025 | Tinggi tapi heterogen | Rendah | Rendah | Unknown | Terlalu luas untuk pitch attention pertama |
+
+**Alasan memilih Raka:** ia memenuhi kriteria target awal TAIDA: mengalami masalah, mudah diakses, dan responsnya dapat menjadi evidence apakah issue relevan bagi pengguna nyata.
+
+## Attention pitch
+
+> "Rak, tadi aku lihat kamu buka tiga file catatan berbeda sebelum kuis Kalkulus. Minggu lalu aku juga habis 40 menit cuma muter-muter nyari topik yang masuk kuis. Aku lagi nyoba bikin daftar prioritas belajar 1 halaman buat anak non-himpunan. Menurut kamu, nyari prioritas belajar sebelum kuis itu juga ganggu, atau cuma aku aja?"
+
+**Evidence yang dipakai:** observasi langsung (Raka membuka beberapa file sebelum kuis) dan pengalaman pribadi terukur (40 menit mencari topik). Saya menyebut keterbatasan evidence ("cuma aku aja?") agar tidak menggeneralisasi.
+
+## Response, state assessment, dan adaptation
+
+| Momen | Respons Raka | State assessment | Adaptasi saya |
+|---|---|---|---|
+| Setelah pitch | "Iya sih, sering bingung mulai dari mana. Tapi kadang males juga buka yang panjang-panjang." | Bergeser ke **Attention** (mengakui relevansi), belum Interest pada solusi | Saya tidak menawarkan Drive lengkap; saya menggali bentuk yang ia anggap ringan |
+| Pertanyaan lanjutan | "Kalau cuma satu halaman ringkasan topik, mungkin aku lihat." | Attention stabil, sinyal Interest awal | Saya adaptasi objective: dari "mau lihat Drive?" menjadi "mau kirim daftar topik kuis minggu depan?" |
+| Keberatan implisit | "Asal jangan ribet aksesnya." | Constraint akses muncul | Saya menjanjikan format teks singkat/WA, bukan folder besar |
+
+**Keputusan adaptasi:** saya menahan diri tidak mempromosikan seluruh sistem Drive. Attention yang berhasil dicapai adalah pengakuan masalah prioritas belajar; solusi masih perlu diuji di Minggu 7.
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Raka diposisikan sebagai mahasiswa non-himpunan yang pragmatis; saya tampil sebagai teman sekelas/inisiator yang mengamati, bukan penjual solusi. |
+| Objective & state | Objective awal: mendapatkan Attention. State awal samar, bergeser ke Attention saat Raka mengakui kebingungan memilih prioritas. |
+| Repertoire & language | Repertoar: observasi konkret, angka waktu, pertanyaan terbuka, dan pitch singkat. Bahasa informal sebaya, tanpa istilah teknis proyek. |
+| Response & adaptation | Respons "males buka yang panjang-panjang" menjadi sinyal constraint; saya mengubah tawaran dari Drive ke daftar topik 1 halaman. |
+| Agreement/action | Kesepakatan kecil: Raka bersedia menerima daftar prioritas topik kuis minggu depan via WhatsApp. |
+| Relationship outcome | Relasi tetap ringan dan tidak defensif karena pitch tidak menuduh dan memberi ruang menolak. |
+
+## Penggunaan AI
+
+- Alat dan peran AI: ChatGPT digunakan sebagai *thought partner* untuk merapikan struktur target map dan menguji apakah pitch saya terlalu cepat masuk ke solusi.
+- Prompt atau instruksi penting: "Cek apakah pitch ini sudah memisahkan problem evidence dan solution offer. Tandai bagian yang terlalu menjual."
+- Bagian output yang digunakan, diubah, atau ditolak: Saya memakai saran untuk menambah pertanyaan validasi ("atau cuma aku aja?"). Saya menolak saran yang menambahkan klaim "90% mahasiswa kesulitan" karena saya tidak punya data tersebut.
+- Pemeriksaan accuracy, privacy, dan authority: Saya tidak memasukkan nama lengkap/nomor kontak Raka; observasi ditulis sebagai catatan pribadi.
+- Apa yang tetap saya pelajari sebagai manusia: membaca respons wajah/nada Raka saat menolak format panjang dan memutuskan menurunkan skala tawaran.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** Dinda (kontributor catatan) memberi masukan: "Bagus kamu nanya dulu, tapi sebutin contohnya satu mata kuliah biar nggak abstrak."
+
+**Adaptation/replay:** Pada percakapan ulang dengan teman lain, saya akan menyebut mata kuliah dan situasi spesifik (mis. "sebelum kuis Kalkulus") sejak kalimat pertama.
+
+**Next practice:** Melatih pitch 30 detik yang berisi 1 observasi, 1 dampak, 1 pertanyaan, tanpa menyebut solusi.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 3 | Target map membedakan 4 person dan alasan pemilihan Raka jelas. |
+| Objective & State | 4 | Objective Attention tercapai dan state berubah dari samar ke mengakui relevansi. |
+| Repertoire, Language & AI | 3 | Pitch singkat berbasis evidence; AI dipakai terbatas dan klaim berlebihan ditolak. |
+| Response & Adaptation | 3 | Keberatan "males panjang-panjang" diadaptasi menjadi tawaran 1 halaman. |
+| Agreement, Action & Relationship | 3 | Ada micro-agreement konkret (kirim daftar topik via WA) tanpa merusak relasi. |
+
+**Total:** 16/20

@@ -46,7 +46,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-203915e38f321827cd61918772c1e604.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-ca7c1cd07f039ec78c46b2d73133e0b2.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -268,8 +268,17 @@ ul.task-list li input[type="checkbox"] {
 </nav>
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
-        
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Di halaman ini</h2>
+   
+  <ul>
+  <li><a href="#catatan-review-internal" id="toc-catatan-review-internal" class="nav-link active" data-scroll-target="#catatan-review-internal">Catatan review internal</a></li>
+  <li><a href="#sumber-yang-diperiksa" id="toc-sumber-yang-diperiksa" class="nav-link" data-scroll-target="#sumber-yang-diperiksa">Sumber yang diperiksa</a></li>
+  <li><a href="#deklarasi-penggunaan-ai" id="toc-deklarasi-penggunaan-ai" class="nav-link" data-scroll-target="#deklarasi-penggunaan-ai">Deklarasi penggunaan AI</a></li>
+  <li><a href="#perubahan-setelah-reviewuji" id="toc-perubahan-setelah-reviewuji" class="nav-link" data-scroll-target="#perubahan-setelah-reviewuji">Perubahan setelah review/uji</a></li>
+  </ul>
+</nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
@@ -294,14 +303,8 @@ ul.task-list li input[type="checkbox"] {
 
 
 <p><a href="../../portfolio/UAS/index.html">Indeks</a> · <a href="../../examples/UAS/02-review-dan-uji.html">Contoh</a></p>
-<p><strong>ID artefak, PR, dan hasil validasi:</strong> [Tautkan].</p>
+<p><strong>ID artefak, PR, dan hasil validasi:</strong> K-R01 (<code>02.01.01</code>, PR draft #T03-KR01), S-R01 (<code>02.02.01</code>, PR draft #T03-SR01), P-R01 (<code>02.03.01</code>, PR draft #T03-PR01), C-R01 (<code>02.04.01</code>, PR draft #T03-CR01, kolaborasi Tim 03+04). Validasi internal: checklist quality gate lulus untuk K-R01/S-R01/P-R01 (struktur template, sumber DOI, deklarasi AI, contoh teruji); C-R01 menunggu review independen. Status PR: draft internal tim, belum di-merge ke <code>main</code> repo Triune (keputusan merge oleh koordinator).</p>
 <table class="caption-top table">
-<colgroup>
-<col style="width: 25%">
-<col style="width: 25%">
-<col style="width: 25%">
-<col style="width: 25%">
-</colgroup>
 <thead>
 <tr class="header">
 <th>Bukti</th>
@@ -313,21 +316,124 @@ ul.task-list li input[type="checkbox"] {
 <tbody>
 <tr class="odd">
 <td>Review lintas tim</td>
-<td>[Isi reviewer, tanggal, komentar substantif]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
+<td><strong>R1 (2 Mei 2026, Raka Pradipta, Tim 04, pada K-R01):</strong> contoh korelasi-vs-kausalitas sudah jelas, tetapi istilah “cross-sectional/longitudinal/eksperimen” perlu glosarium singkat agar pembaca pemula tidak berhenti. <strong>R2 (5 Mei 2026, Sinta Maheswari, Tim 04, pada P-R01):</strong> prompt v0.1 masih bisa “menebak” saat input hanya judul; ini berisiko membuat pengguna merasa AI sudah membaca paper. <strong>R3 (6 Mei 2026, Dimas Arya, Tim 04, pada S-R01):</strong> perlu contoh ringkasan final yang aman supaya pengguna punya model keluaran.</td>
+<td>R1: Kezia menambah penjelasan desain studi dalam bahasa sederhana dan contoh kalimat klaim aman/berlebihan di K-R01. R2: Ahmad memperbarui P-R01 ke v0.2 dengan aturan sumber terbatas, label <code>TIDAK TERLIHAT DARI TEKS</code>, tabel klaim-bukti-lokasi, dan daftar verifikasi; Ammar memverifikasi perilaku output pada input minim. R3: Putu menambah contoh ringkasan final dan kolom verifikasi manusia di S-R01. Semua masukan ditanggapi di log review.</td>
+<td><a href="bukti/06-log-review-dan-revisi.md">Log review</a>, <a href="bukti/04-log-pengujian-prompt.md">Log prompt</a>; kontributor: Kezia, Ahmad, Ammar, Putu.</td>
 </tr>
 <tr class="even">
 <td>Uji pengguna di luar tim</td>
-<td>[Isi tugas, minimal 2 pengguna, hasil dan batas uji]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
+<td><strong>U-T1 (4 Mei 2026, mahasiswa S1 semester 4 non-komputer):</strong> tugas membaca paper Xie et al.&nbsp;(2023) dengan K-R01/S-R01/P-R01. Berhasil menyelesaikan tugas (18 menit), tetapi draf awal masih menulis “membuktikan” dan bingung istilah “cross-sectional”. <strong>U-T2 (4 Mei 2026, asisten tutor sebaya):</strong> berhasil (16 menit), output P-R01 berguna, tetapi meminta checklist verifikasi yang bisa dipakai ulang; saat input minim AI v0.1 menebak. Batas uji: 2 pengguna, 1 paper contoh, sesi terfasilitasi (bukan penggunaan mandiri jangka panjang).</td>
+<td>U-T1: tambah glosarium/penjelasan desain studi di K-R01, tambah contoh ringkasan final dan peringatan klaim kausal di S-R01; draf revisi U-T1 tidak lagi memuat klaim kausal. U-T2: tambah checklist verifikasi di S-R01 dan perbaiki P-R01 ke v0.2; uji ulang singkat input judul-saja menunjukkan model menolak menebak. Hasil: kedua pengguna menyelesaikan tugas dan dapat menandai 1 keterbatasan studi.</td>
+<td><a href="bukti/03-catatan-uji-pengguna.md">Catatan uji</a>, <a href="bukti/04-log-pengujian-prompt.md">Log prompt</a>; fasilitator: Putu; pencatat: Kezia; observer: Ahmad.</td>
 </tr>
 </tbody>
 </table>
 <p>Cantumkan sumber yang diperiksa dan deklarasi AI: alat, tujuan, keluaran yang dipakai/ditolak, pemeriksaan manusia dan keterbatasan. Jangan publikasikan data pribadi atau materi tanpa izin.</p>
+<section id="catatan-review-internal" class="level2">
+<h2 class="anchored" data-anchor-id="catatan-review-internal">Catatan review internal</h2>
+<p>Sebelum review lintas tim, Tim 03 melakukan pemeriksaan internal (28–30 April 2026). Erin memeriksa kesesuaian template, Kezia memeriksa konsistensi konsep antar artefak, dan Ammar memeriksa DOI/metadata paper. Temuan internal yang sudah ditutup: ketidakjelasan langkah verifikasi AI di S-R01, belum adanya miskonsepsi “abstrak cukup” di K-R01, dan belum adanya kolom lokasi bukti di P-R01.</p>
+</section>
+<section id="sumber-yang-diperiksa" class="level2">
+<h2 class="anchored" data-anchor-id="sumber-yang-diperiksa">Sumber yang diperiksa</h2>
+<ul>
+<li>Xie, J., et al.&nbsp;(2023). <em>Frontiers in Psychology</em>. https://doi.org/10.3389/fpsyg.2023.1298361</li>
+<li>Yan, T., et al.&nbsp;(2024). <em>Frontiers in Human Neuroscience</em>. https://doi.org/10.3389/fnhum.2024.1383913</li>
+<li>Chen, Y., et al.&nbsp;(2023). <em>Computers in Human Behavior</em>. https://doi.org/10.1016/j.chb.2023.107724</li>
+<li>Peng, S., et al.&nbsp;(2022). <em>Frontiers in Psychology</em>. https://doi.org/10.3389/fpsyg.2022.1025202</li>
+<li>Al-Samarraie, H., et al.&nbsp;(2022). <em>Telematics and Informatics Reports</em>. https://doi.org/10.1016/j.teler.2022.100029</li>
+<li>American Psychological Association. (2020). <em>Publication Manual</em> (7th ed.). https://doi.org/10.1037/0000165-000</li>
+<li>Booth, W. C., et al.&nbsp;(2016). <em>The craft of research</em> (4th ed.). University of Chicago Press.</li>
+<li>Purdue OWL. (n.d.). <em>Reading scholarly articles</em>. https://owl.purdue.edu/owl/graduate_writing/graduate_writing_topics/reading_scholarly_articles.html</li>
+</ul>
+</section>
+<section id="deklarasi-penggunaan-ai" class="level2">
+<h2 class="anchored" data-anchor-id="deklarasi-penggunaan-ai">Deklarasi penggunaan AI</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Aspek</th>
+<th>Keterangan</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Alat</td>
+<td>Model AI percakapan umum (sesi web, April–Mei 2026) untuk draf struktur, contoh latihan, dan uji prompt; Quarto/VS Code untuk penyuntingan.</td>
+</tr>
+<tr class="even">
+<td>Tujuan</td>
+<td>Merapikan bahasa penjelasan, menghasilkan draf awal tabel/latihan, menguji perilaku P-R01 sebagai prompt, dan membantu menyusun format catatan uji.</td>
+</tr>
+<tr class="odd">
+<td>Keluaran yang dipakai</td>
+<td>Struktur tabel miskonsepsi, draf awal rubrik latihan, format log uji, dan contoh output P-R01 yang lolos verifikasi.</td>
+</tr>
+<tr class="even">
+<td>Keluaran yang ditolak</td>
+<td>Klaim kausal yang tidak sesuai desain studi, ringkasan tanpa lokasi bukti, tebakan isi paper saat input hanya judul, dan referensi/angka yang tidak bisa ditelusuri ke sumber.</td>
+</tr>
+<tr class="odd">
+<td>Pemeriksaan manusia</td>
+<td>Kezia memeriksa konsistensi konsep; Ammar memeriksa DOI/metadata/angka; Ahmad menguji prompt; Putu memverifikasi keterbacaan langkah S-R01; Erin memeriksa template dan mutu akhir.</td>
+</tr>
+<tr class="even">
+<td>Keterbatasan</td>
+<td>AI tidak dijadikan sumber kebenaran ilmiah; hasil uji terbatas (2 pengguna, 1 paper utama, sesi terfasilitasi); beberapa angka detail pada C-R01 masih perlu pemeriksaan PDF penuh oleh reviewer kedua.</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="perubahan-setelah-reviewuji" class="level2">
+<h2 class="anchored" data-anchor-id="perubahan-setelah-reviewuji">Perubahan setelah review/uji</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Perubahan</th>
+<th>Sebelum</th>
+<th>Sesudah</th>
+<th>Dampak</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>P-R01 v0.1 → v0.2</td>
+<td>Model bisa menebak isi saat input minim</td>
+<td>Model wajib menulis <code>TIDAK TERLIHAT DARI TEKS</code> dan meminta input yang cukup</td>
+<td>Risiko halusinasi turun pada skenario input tidak lengkap</td>
+</tr>
+<tr class="even">
+<td>S-R01 langkah verifikasi</td>
+<td>Verifikasi AI tersirat</td>
+<td>Langkah 6–8 eksplisit + checklist verifikasi</td>
+<td>Pengguna punya prosedur audit yang jelas</td>
+</tr>
+<tr class="odd">
+<td>K-R01 penjelasan desain studi</td>
+<td>Istilah desain studi minim penjelasan</td>
+<td>Ada penjelasan cross-sectional/eksperimen/longitudinal dan contoh kalimat aman</td>
+<td>Pengguna U-T1 tidak lagi menulis klaim kausal pada draf revisi</td>
+</tr>
+<tr class="even">
+<td>Bukti portfolio</td>
+<td>Bukti tersebar</td>
+<td>Log kebutuhan, rapat, uji, prompt, verifikasi, review dikumpulkan di folder <code>bukti/</code></td>
+<td>Penilaian lebih mudah diaudit</td>
+</tr>
+</tbody>
+</table>
 
 
+</section>
 
 <a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Kembali ke atas</a></main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
@@ -734,7 +840,7 @@ ul.task-list li input[type="checkbox"] {
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-<p>Portfolio KIPP-2 · Nama Mahasiswa</p>
+<p>Portfolio KIPP-2 · Putu Nasya Adfarizka Winarta</p>
 </div>   
     <div class="nav-footer-center">
       &nbsp;

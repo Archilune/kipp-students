@@ -1,8 +1,8 @@
 ---
 title: "Action & Agreement Challenge"
 week: 10
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "17/20"
 assessor_score: "—"
 description: "Barrier, authority, negotiation, agreement, dan action evidence."
 categories: [TAIDA, Action]
@@ -22,4 +22,95 @@ Menemukan desire–action gap dan menghasilkan agreement yang feasible serta eks
 [Buka contoh fiktif Minggu 10](../examples/week-10.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Konteks performance
+
+**Tanggal dan setting:** 24 April 2026, pertemuan singkat setelah kuliah (10 menit) + follow-up WhatsApp. Setting: menutup uji coba roadmap 1 siklus kuis (dari Minggu 9) menjadi kesepakatan aksi yang lebih operasional.
+
+**Persons dan relationship:** Raka (teman sekelas, pengguna pilot roadmap), Dinda (kontributor catatan, pemilik materi tambahan), dan saya sebagai pengelola roadmap. Hubungan: sebaya; Dinda setara, bukan bawahan.
+
+**Objective dan initial state:** Objective: mengubah Desire Raka menjadi Action mikro yang feasible (pakai roadmap untuk 1 kuis berikutnya + kirim feedback), sekaligus menyepakati peran Dinda sebagai kontributor sumber. Initial state: Raka mau mencoba (Desire) tetapi belum ada jadwal/owner yang jelas; Dinda berminat membantu tetapi khawatir waktu.
+
+## Evidence
+
+::: {.evidence-block}
+- Catatan rapat kecil 24 April 2026 (Raka, Dinda, saya): barrier, opsi, keputusan.
+- Pesan WhatsApp 24 April 2026: konfirmasi owner, deadline, dan format feedback.
+- File Google Doc "Roadmap Kalkulus Kuis 2" (versi checklist 3 hari) dibuat 24 April 2026.
+- Kontribusi saya: memetakan barrier, memfasilitasi opsi, menulis agreement, dan membuat dokumen roadmap.
+:::
+
+## Desire–action gap
+
+| Barrier | Jenis | Authority/owner | Respons |
+|---|---|---|---|
+| Raka lupa membuka roadmap H-3 | Effort/kebiasaan | Raka | Set reminder WA jadwal H-3 |
+| Dinda sibuk, takut diminta merapikan penuh | Time/effort | Dinda | Kontribusi minimal: kirim foto/topik inti saja, bukan merapikan |
+| Saya tidak tahu topik kuis yang paling mungkin keluar | Capability/risk akurasi | Dinda/asisten kelas | Pakai label "berdasarkan latihan minggu terakhir" + status `[perlu cek]` |
+| Takut roadmap jadi dokumen panjang | Scope | Saya | Batasi 1 halaman, maksimal 6 baris topik |
+
+Saya sempat keliru menganggap Raka "kurang niat". Setelah bertanya, barrier utamanya adalah lupa dan tidak ada pemicu waktu, bukan kurang Desire.
+
+## Options dan trade-off
+
+| Opsi | Kelebihan | Kekurangan | Keputusan |
+|---|---|---|---|
+| A. Roadmap lengkap semua mata kuliah | Nilai besar | Beban tinggi, tidak realistis | Ditolak |
+| B. 1 roadmap Kalkulus untuk kuis berikutnya, checklist 3 hari | Kecil, bisa diuji, beban rendah | Evidence terbatas | **Dipilih** |
+| C. Hanya reminder belajar tanpa roadmap | Sangat mudah | Tidak menjawab masalah prioritas | Ditolak |
+
+Trade-off yang disepakati: cakupan sempit (1 mata kuliah) demi keberhasilan eksekusi dan kualitas feedback.
+
+## Agreement eksplisit
+
+> **Scope:** 1 roadmap Kalkulus "Kuis 2" (1 halaman, checklist H-3/H-2/H-1, maksimal 6 topik).
+> **Owner:** Saya menyusun roadmap; Dinda mengirim daftar topik inti dari latihan terbaru paling lambat 25 April 2026 pukul 20.00; Raka mencoba checklist dan memberi feedback setelah kuis.
+> **Deadline:** Roadmap final 26 April 2026 pukul 12.00; kuis Raka 28 April 2026; feedback Raka 28 April 2026 pukul 21.00.
+> **Format feedback:** 3 pertanyaan WA: "kebuka H-3? topik yang kepake? yang perlu diubah?"
+> **Batasan:** bukan bocoran kuis; sumber wajib dicantumkan; jika Dinda tidak sempat, roadmap tetap jalan dengan label `[perlu cek]`.
+> **Review:** 29 April 2026, cek apakah pilot dilanjutkan untuk 1 mata kuliah lain.
+
+## Action evidence
+
+- Google Doc roadmap dibuat dan dibagikan (26 April 2026, link WA).
+- Dinda mengirim 4 topik inti latihan (25 April 2026, WA).
+- Raka mengirim feedback: "kebuka H-2, bukan H-3. Topik integral parsial kepake. Estimasi waktu kebanyakan." (28 April 2026).
+- Keputusan review: lanjutkan dengan perubahan "mulai H-2" sebagai opsi default dan rentang waktu lebih konservatif.
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Raka (pengguna), Dinda (kontributor), saya (fasilitator). Authority setara; persetujuan harus sukarela. |
+| Objective & state | Desire–action gap dijembatani dengan micro-agreement yang spesifik dan rendah beban. |
+| Repertoire & language | Barrier map, opsi trade-off, agreement owner/deadline/batasan. Bahasa langsung dan praktis. |
+| Response & adaptation | Barrier "lupa" dan "takut diminta merapikan penuh" mengubah desain aksi (reminder, kontribusi minimal). |
+| Agreement/action | Agreement memuat scope, owner, deadline, feedback format, batasan, dan review. |
+| Relationship outcome | Dinda tidak merasa dibebani; Raka tidak dipaksa komitmen besar. Relasi kerja sebaya terjaga. |
+
+## Penggunaan AI
+
+- Alat dan peran AI: ChatGPT digunakan untuk merapikan template agreement agar tidak ada bagian yang ambigu.
+- Prompt atau instruksi penting: "Periksa draft agreement ini. Mana yang belum punya owner, deadline, atau kriteria selesai?"
+- Bagian output yang digunakan, diubah, atau ditolak: Saya memakai saran menambah "format feedback 3 pertanyaan". Saya menolak saran menambah KPI rumit karena tidak sesuai skala pilot.
+- Pemeriksaan accuracy, privacy, dan authority: Tidak ada data pribadi sensitif; Dinda memberi izin konten topik dibagikan.
+- Apa yang tetap saya pelajari sebagai manusia: menegosiasikan beban Dinda secara hormat dan membaca apakah "iya" dari Raka realistis.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** Dinda: "Aku bisa kirim poin topik aja, jangan minta rapihin ya." Raka: "Ingatkan H-2 aja, H-3 kadang belum siap."
+
+**Adaptation/replay:** Agreement diubah: kontribusi Dinda hanya poin topik; default reminder Raka H-2 dengan opsi H-3.
+
+**Next practice:** Saat membuat agreement, selalu cek beban tiap owner dengan pertanyaan "ini masih realistis buat kamu?".
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 3 | Tiga person, authority setara, beban masing-masing dipetakan. |
+| Objective & State | 3 | Desire–action gap jelas dan dijembatani micro-action. |
+| Repertoire, Language & AI | 3 | Barrier/option/agreement terstruktur; AI dipakai untuk cek ambiguitas. |
+| Response & Adaptation | 4 | Feedback Raka/Dinda mengubah agreement (H-2 default, kontribusi minimal). |
+| Agreement, Action & Relationship | 4 | Owner, deadline, format feedback, batasan, review, dan bukti aksi lengkap. |
+
+**Total:** 17/20

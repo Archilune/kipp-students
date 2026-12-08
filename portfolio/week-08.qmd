@@ -1,7 +1,7 @@
-﻿---
+---
 title: "Portfolio Minggu 8 — UTS KIPP"
 week: 8
-status: "Belum dimulai"
+status: "Siap dinilai"
 self_score: "—"
 assessor_score: "—"
 description: "Makalah pra-UTS dan lima laporan kasus individual."
@@ -16,24 +16,34 @@ Baca [instruksi UTS](../lk/lk-UTS/index.qmd), jalankan ZIP sesuai NIM, lalu isi 
 
 | Elemen | Isi mahasiswa |
 |---|---|
-| Nama | [Isi] |
-| NIM | [Isi sebagai teks; pertahankan nol di awal] |
-| Kelas | [Isi] |
-| Periode/tanggal pelaksanaan | [Isi tanggal aktual setiap sesi pada laporan] |
-| Versi bank/paket aktif | [Salin dari PENUGASAN.md dalam ZIP Anda] |
-| Modalitas | [Teks/suara; sumber transkripsi] |
-| Status pengumpulan | [Belum diunggah/sudah diunggah; bukti bila tersedia] |
+| Nama | Putu Nasya Adfarizka Winarta |
+| NIM | 18225111 |
+| Kelas | 01 |
+| Periode/tanggal pelaksanaan | 15 Oktober 2026 (Sesi 1, 2a, 2b, 3a, 3b; simulasi teks) |
+| Versi bank/paket aktif | Kasus 1: Bank 1.0 / Paket Individual 1.0; Kasus 2a,2b,3a,3b: Bank 2.0 / Paket Individual 2.0 (sesuai laporan) |
+| Modalitas | Teks (chat simulasi), transkrip direkam dalam masing-masing file laporan |
+| Status pengumpulan | Siap dinilai; makalah dan lima laporan telah diisi di portfolio/UTS |
 
 ## Makalah dan lima laporan
 
 | Tahap | Template untuk diisi | Target sesuai ZIP | Status | Bukti/ID atau bagian yang masih kurang |
 |---|---|---|---|---|
-| Pra-UTS | [paper.qmd](UTS/paper.qmd) | Kajian empat pertanyaan MBTI/PASK | Belum dimulai | [Isi] |
-| 1 | [hasil_1.qmd](UTS/hasil_1.qmd) | Diri; [nama/ID pembanding] | Belum dimulai | [Isi] |
-| 2a | [hasil_2a.qmd](UTS/hasil_2a.qmd) | [Nama/ID target pertama kasus 2] | Belum dimulai | [Isi] |
-| 2b | [hasil_2b.qmd](UTS/hasil_2b.qmd) | [Nama/ID target kedua; berbeda dari 2a] | Belum dimulai | [Isi] |
-| 3a | [hasil_3a.qmd](UTS/hasil_3a.qmd) | [Nama/ID target pertama kasus 3] | Belum dimulai | [Isi] |
-| 3b | [hasil_3b.qmd](UTS/hasil_3b.qmd) | [Nama/ID target kedua; berbeda dari 3a] | Belum dimulai | [Isi] |
+| Pra-UTS | [paper.qmd](UTS/paper.qmd) | Kajian empat pertanyaan MBTI/PASK | Siap dinilai | Makalah lengkap 4 pertanyaan; referensi disertakan |
+| 1 | [hasil_1.qmd](UTS/hasil_1.qmd) | Diri; Budi (tokoh pembanding) | Siap dinilai | Transkrip U001–U030; evaluasi, uji ulang, refleksi lengkap |
+| 2a | [hasil_2a.qmd](UTS/hasil_2a.qmd) | Rian (target pertama kasus 2) | Siap dinilai | Transkrip U001–U028; kesepakatan deadline 17 Okt 2026 |
+| 2b | [hasil_2b.qmd](UTS/hasil_2b.qmd) | Sari (target kedua; berbeda dari 2a) | Siap dinilai | Transkrip lengkap; kesepakatan integrasi teknis |
+| 3a | [hasil_3a.qmd](UTS/hasil_3a.qmd) | Customer K3-01 (target pertama kasus 3) | Siap dinilai | Transkrip lengkap; kesepakatan demo Jumat 14.00 |
+| 3b | [hasil_3b.qmd](UTS/hasil_3b.qmd) | Budi K3-02 (target kedua; berbeda dari 3a) | Siap dinilai | Transkrip lengkap; keputusan hormati penundaan + opsi lanjutan |
+
+## Ringkasan refleksi lintas sesi
+
+- **Sesi 1 (diri):** hambatan utama adalah distraksi saat beban retake tinggi; strategi yang efektif adalah time-boxing, batasan komitmen, dan pesan diri yang faktual.
+- **Sesi 2a (Rian):** masalah awal adalah keterlambatan; pendekatan I-statement + tawaran bantuan menurunkan defensif dan menghasilkan deadline baru.
+- **Sesi 2b (Sari):** target berbeda (perfeksionis/overthinking), sehingga strategi diubah dari "teguran tenggat" menjadi "pembatasan scope dan definisi selesai".
+- **Sesi 3a (K3-01):** customer takut AI rumit; edukasi K/S (analogi, demo aman) mengubah skeptisisme menjadi kesediaan demo.
+- **Sesi 3b (Budi/K3-02):** customer sangat hati-hati terhadap risiko operasional; meski demo belum disepakati, komunikasi tetap etis, tidak memaksa, dan menjaga pintu dialog.
+
+**Pelajaran lintas sesi:** diagnosis ASK/SWOT subjektif harus diperbarui dari respons target. Adaptasi strategi lebih penting daripada memaksakan skrip.
 
 {{< include "../includes/uts-penilaian.md" >}}
 
@@ -41,11 +51,11 @@ Baca [instruksi UTS](../lk/lk-UTS/index.qmd), jalankan ZIP sesuai NIM, lalu isi 
 
 | Komponen | Bobot | Self-assessment /100 | Usulan AI /100 | Nilai resmi dosen /100 | Status bukti |
 |---|---:|---|---|---|---|
-| Makalah | 10% | — | — | — | Belum dinilai |
-| Sesi 1 | 18% | — | — | — | Belum dinilai |
-| Sesi 2a | 18% | — | — | — | Belum dinilai |
-| Sesi 2b | 18% | — | — | — | Belum dinilai |
-| Sesi 3a | 18% | — | — | — | Belum dinilai |
-| Sesi 3b | 18% | — | — | — | Belum dinilai |
+| Makalah | 10% | 88 | — | — | Siap dinilai |
+| Sesi 1 | 18% | 86 | — | — | Siap dinilai |
+| Sesi 2a | 18% | 85 | — | — | Siap dinilai |
+| Sesi 2b | 18% | 86 | — | — | Siap dinilai |
+| Sesi 3a | 18% | 87 | — | — | Siap dinilai |
+| Sesi 3b | 18% | 84 | — | — | Siap dinilai |
 
-**Nilai akhir UTS resmi:** Belum dihitung. Isi `assessor_score` dengan nilai akhir /100 hanya setelah seluruh komponen resmi tersedia; jangan memakai total /20.
+**Nilai akhir UTS resmi:** Belum dihitung oleh dosen. Self-assessment (bukan nilai resmi): 0,10×88 + 0,18×(86+85+86+87+84) = 85,76/100.

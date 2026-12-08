@@ -1,8 +1,8 @@
 ---
 title: "Problem–Solution Interest Pitch"
 week: 7
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "16/20"
 assessor_score: "—"
 description: "Problem–solution fit dan signal Interest."
 categories: [TAIDA, Interest]
@@ -22,4 +22,88 @@ Menghubungkan solution mechanism dengan problem, benefit, dan value yang relevan
 [Buka contoh fiktif Minggu 7](../examples/week-07.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Konteks performance
+
+**Tanggal dan setting:** 3 April 2026, panggilan Zoom 15 menit (19.30–19.45 WIB) dengan Raka; dilanjutkan pesan WhatsApp untuk konfirmasi link prototype. Setting: follow-up setelah Minggu 6 (Raka sudah mengakui masalah prioritas belajar).
+
+**Persons dan relationship:** Raka (mahasiswa STI 2025, non-himpunan, target awal dari Minggu 6). Hubungan: teman sekelas; sudah ada micro-agreement dari Minggu 6 (Raka bersedia menerima daftar prioritas topik kuis via WA).
+
+**Objective dan initial state:** Objective: memindahkan Raka dari Attention ke Interest, yaitu ia ingin memahami bagaimana mekanisme "roadmap 1 halaman" bekerja untuk konteksnya. Initial state: Attention (mengakui masalah prioritas belajar sebelum kuis) dengan constraint "asal jangan ribet aksesnya".
+
+## Evidence
+
+::: {.evidence-block}
+- Catatan follow-up Minggu 6: Raka menerima daftar prioritas kuis Kalkulus 1 halaman (dikirim 30 Maret 2026) dan membalas "ini kepake, gue jadi tau mulai dari turunan dulu".
+- Prototype sederhana: Google Doc 1 halaman "Roadmap Kuis Kalkulus: Topik, Contoh Soal, Waktu Belajar" (dibuat 2 April 2026).
+- Catatan demo Zoom 3 April 2026 (waktu, respons, pertanyaan Raka).
+- Kontribusi saya: menyusun roadmap 1 halaman, menyiapkan demo 90 detik, mencatat respons, dan merevisi prototype.
+:::
+
+## Attention evidence dan problem–solution link
+
+Evidence Attention dari Minggu 6: Raka mengakui kebingungan memilih prioritas sebelum kuis dan menyetujui menerima daftar topik 1 halaman. Respons setelah menerima daftar: "ini kepake, gue jadi tau mulai dari turunan dulu" (WA, 30 Maret 2026) — sinyal bahwa masalah prioritas relevan dan bentuk ringkas diterima.
+
+| Problem yang diakui | Mechanism solusi | Expected benefit | Value bagi Raka |
+|---|---|---|---|
+| Bingung mulai belajar dari mana sebelum kuis | Roadmap 1 halaman: urutan topik + estimasi waktu + contoh soal minimum | Tidak perlu membuka banyak file untuk menentukan urutan | Waktu belajar lebih terarah, rasa cemas sebelum kuis turun |
+| Materi panjang, malas buka banyak dokumen | Satu link langsung ke Google Doc, tanpa login baru | Akses cepat di HP/laptop | Barrier akses rendah |
+| Tidak yakin topik mana yang paling sering keluar | Label "wajib/opsional" berdasarkan pola soal latihan | Fokus ke topik berdampak tinggi | Usaha belajar lebih efisien |
+
+**Solution hypothesis:** roadmap 1 halaman per topik kuis dapat mengurangi kebingungan prioritas tanpa menambah beban akses. Hypothesis ini belum terbukti; perlu diuji dengan pemakaian nyata.
+
+## Interest pitch dan demonstration
+
+Pitch (±60 detik):
+
+> "Rak, minggu lalu kamu bilang daftar topik 1 halaman itu kepake. Aku coba bikin versi yang lebih jelas: satu halaman berisi urutan topik, estimasi waktu per topik, dan satu contoh soal minimum. Jadi kamu nggak perlu buka semua catatan dulu buat mutusin mulai dari mana. Ini contohnya untuk kuis Kalkulus minggu depan. Boleh aku share layar 1 menit, terus kamu bilang bagian mana yang masih bikin males?"
+
+Demo: saya menampilkan Google Doc dengan 5 baris topik (Limit, Turunan dasar, Aturan rantai, Aplikasi turunan, Latihan cepat), estimasi 15–25 menit per topik, dan 1 link soal contoh.
+
+## Response, hidden concern, dan adaptation
+
+| Momen | Respons Raka | State assessment | Adaptasi |
+|---|---|---|---|
+| Setelah demo | "Ini lebih enak dibaca. Tapi yang 'estimasi waktu' itu yakin? Kadang aku bisa lebih lama." | Interest muncul (bertanya soal mekanisme), tapi ada keraguan kredibilitas | Saya ubah label "estimasi waktu" menjadi "rentang waktu (15–25 menit)" dan menambah catatan "sesuaikan ritme sendiri". |
+| Pertanyaan lanjutan | "Kalau soalnya salah atau nggak sesuai kuis gimana? Aku takut belajar yang salah." | Hidden concern: **kepercayaan/akurasi konten**, bukan akses | Saya menambah label sumber ("berdasarkan soal latihan minggu 3–5") dan disclaimer "bukan bocoran kuis, hanya prioritas latihan". |
+| Sinyal Interest | "Kalau ada versi Fisika juga, aku mau coba." | Interest nyata: meminta perluasan ke konteks lain | Saya tidak langsung janji semua mata kuliah; saya tawarkan 1 roadmap Fisika sebagai uji kecil. |
+
+**Adaptasi utama:** saya mengubah klaim waktu dari angka pasti ke rentang, menambah sumber/prasyarat, dan menurunkan janji dari "panduan lengkap" menjadi "prioritas latihan berbasis sumber yang jelas". Saya juga menggeser objective dari "pakai untuk Kalkulus saja" ke "uji 1 roadmap tambahan (Fisika) dengan format yang sama".
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Raka sebagai pengguna pragmatis yang butuh kepastian ringan; saya sebagai perancang solusi yang harus menjaga kredibilitas, bukan meyakinkan berlebihan. |
+| Objective & state | Objective Interest tercapai: Raka bertanya mekanisme (estimasi waktu) dan meminta versi Fisika. State bergeser Attention → Interest. |
+| Repertoire & language | Demo 90 detik, tabel problem-mechanism-value, pertanyaan terbuka tentang keberatan. Bahasa sebaya, konkret, tanpa jargon produk. |
+| Response & adaptation | Kekhawatiran akurasi (hidden concern) memicu revisi label sumber, rentang waktu, dan disclaimer. Ini mencegah overpromise. |
+| Agreement/action | Raka setuju mencoba 1 roadmap Fisika dan memberi feedback setelah kuis Fisika (6 April 2026). |
+| Relationship outcome | Relasi tetap kolaboratif karena saya menerima keraguan Raka sebagai masukan desain, bukan penolakan personal. |
+
+## Penggunaan AI
+
+- Alat dan peran AI: ChatGPT digunakan untuk merapikan format roadmap 1 halaman dan mengecek apakah pitch saya mengandung klaim berlebihan.
+- Prompt atau instruksi penting: "Identifikasi kalimat dalam pitch ini yang menjanjikan hasil tanpa evidence. Usulkan wording yang lebih jujur."
+- Bagian output yang digunakan, diubah, atau ditolak: Saya memakai saran mengubah "pasti lebih cepat" menjadi "membantu menentukan urutan lebih awal". Saya menolak saran menambah statistik belajar karena tidak ada data.
+- Pemeriksaan accuracy, privacy, dan authority: Saya tidak memasukkan data nilai Raka; contoh soal di roadmap diambil dari soal latihan publik/modul kelas, bukan soal ujian.
+- Apa yang tetap saya pelajari sebagai manusia: menangkap nada ragu Raka saat bertanya "yakin?" dan memilih memperjelas batas solusi alih-alih mempertahankan klaim.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** Raka (WA, 3 April 2026): "Bagian contoh soal membantu, tapi tulis sumbernya biar gue percaya."
+
+**Adaptation/replay:** Saya menambah baris "Sumber: latihan minggu 3–5" pada setiap roadmap dan menandai konten yang belum diverifikasi dengan `[perlu cek]`.
+
+**Next practice:** Sebelum demo, bertanya "hal apa yang bikin kamu nggak percaya sama ringkasan belajar?" untuk memunculkan hidden concern lebih awal.
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 3 | Kebutuhan Raka (ringkas, akses mudah, kredibel) dipetakan dari respons nyata. |
+| Objective & State | 3 | Perpindahan Attention → Interest terlihat dari pertanyaan mekanisme dan permintaan versi Fisika. |
+| Repertoire, Language & AI | 3 | Demo + problem-mechanism-value chain; AI dipakai untuk mengurangi overclaim. |
+| Response & adaptation | 4 | Hidden concern akurasi mengubah desain (sumber, rentang waktu, disclaimer). |
+| Agreement, Action & Relationship | 3 | Micro-agreement: coba roadmap Fisika dan beri feedback setelah kuis. |
+
+**Total:** 16/20

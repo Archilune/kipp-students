@@ -1,8 +1,8 @@
 ---
 title: "Public Contribution Challenge"
 week: 13
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "17/20"
 assessor_score: "—"
 description: "Public artifact, evidence, context, response, dan reputation."
 categories: [Public, Contribution]
@@ -22,4 +22,105 @@ Mengomunikasikan core meaning kepada public secara sederhana, benar, dan bertang
 [Buka contoh fiktif Minggu 13](../examples/week-13.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Konteks performance
+
+**Tanggal dan setting:** 15 Mei 2026, publikasi poster digital di grup angkatan STI 2025 dan channel komunitas belajar (publik semi-terbuka). Setting: mengumumkan pilot "Roadmap Belajar 1 Halaman" secara bertanggung jawab.
+
+**Persons dan relationship:** Saya sebagai student contributor/inisiator; target publik adalah mahasiswa STI 2025 (terutama non-himpunan) yang butuh prioritas belajar; audiens tak terduga: dosen/asisten, mahasiswa angkatan lain. Hubungan: publik tidak personal.
+
+**Objective dan initial state:** Objective: membuat target memahami apa itu roadmap, batasannya, dan cara mencoba/mengirim feedback (Action kecil). Initial state publik: heterogen—sebagian unaware, sebagian skeptis terhadap materi komunitas.
+
+## Evidence
+
+::: {.evidence-block}
+- Artefak: poster digital 1 halaman (teks diringkas di bawah) + caption publik.
+- Sumber evidence: hasil pilot kecil Minggu 10 (feedback Raka) dan aturan komunitas Minggu 12.
+- Catatan respons: 5 pertanyaan DM/komentar (disamarkan), 2 koreksi bahasa.
+- Kontribusi saya: menulis copy, desain struktur poster, memeriksa klaim, menjawab respons.
+:::
+
+## Public character, target, TAIDA map
+
+- **Character publik:** mahasiswa inisiator komunitas belajar; bukan perwakilan resmi prodi/himpunan.
+- **Target:** mahasiswa STI 2025 yang belajar mandiri sebelum kuis.
+- **Objective:** Awareness + Action kecil (mencoba 1 roadmap dan memberi feedback).
+
+| TAIDA | Penerapan |
+|---|---|
+| Target | Mahasiswa STI 2025 non-himpunan/pengguna belajar mandiri |
+| Attention | "Bingung mulai belajar dari mana sebelum kuis?" |
+| Interest | Contoh roadmap 1 halaman: topik prioritas, rentang waktu, sumber |
+| Desire | Ingin belajar lebih terarah tanpa buka banyak file |
+| Action | Buka link roadmap, coba 1 siklus kuis, isi form feedback 3 pertanyaan |
+
+## Public artifact (copy)
+
+**Judul:** "Roadmap Belajar 1 Halaman (Pilot)"
+
+**Isi inti:**
+- Apa ini: ringkasan prioritas topik belajar untuk 1 kuis, berbasis latihan/materi kelas.
+- Apa ini bukan: bukan bocoran soal ujian, bukan jawaban ujian, bukan pengganti kuliah.
+- Cara pakai: pilih 1 mata kuliah → ikuti checklist H-2/H-1 → cek sumber.
+- Batasan: konten bisa belum lengkap; label `[perlu cek]` berarti belum diverifikasi.
+- Aksi: coba roadmap Kalkulus, lalu isi feedback 3 pertanyaan.
+- Kontak/kanal: form feedback; laporan konten bermasalah via form.
+
+**Sumber/klaim:** "Pilot kecil dengan 1 pengguna awal; format direvisi berdasarkan feedback." Tidak ada klaim "terbukti menaikkan nilai".
+
+## Context-collapse dan reputation check
+
+| Risiko | Pemeriksaan | Keputusan |
+|---|---|---|
+| Dibaca sebagai bocoran ujian | Apakah ada soal/jawaban ujian? | Hapus semua konten soal ujian; tulis "bukan bocoran" eksplisit |
+| Dibaca sebagai akun resmi prodi | Apakah ada logo/klaim institusi? | Pakai identitas "inisiatif mahasiswa" |
+| Klaim berlebihan | Apakah ada bukti efek nilai? | Hanya klaim "membantu prioritas belajar" dengan batas pilot kecil |
+| Privasi | Apakah ada nama/nilai orang lain? | Semua testimoni disamarkan |
+| Aksesibilitas | Apakah terbaca di HP? | Font besar, kontras, teks alt/caption |
+
+## Response dan correction
+
+Respons publik:
+- Pertanyaan 1: "Ini bocoran kuis bukan?" Jawab: bukan, hanya prioritas topik dari latihan/materi; tidak memuat soal/jawaban ujian.
+- Pertanyaan 2: "Siapa yang nulis?" Jawab: kontributor mahasiswa; ada label sumber dan status cek.
+- Pertanyaan 3: "Kalau salah gimana?" Jawab: ada form laporan koreksi; konten diberi label `[perlu cek]`.
+
+**Correction:** Draft awal menulis "bikin belajar lebih cepat". Saya ubah menjadi "membantu menentukan prioritas lebih awal" karena klaim kecepatan tidak terukur.
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & Character | Karakter publik: inisiator mahasiswa, bukan otoritas resmi. |
+| Objective & state | Dari unaware/skeptis ke memahami batasan dan mencoba aksi kecil. |
+| Repertoire & language | Poster + caption + FAQ singkat; bahasa sederhana, non-sensasional. |
+| Response & adaptation | Pertanyaan "bocoran?" ditangani dengan batasan eksplisit; klaim "lebih cepat" dikoreksi. |
+| Agreement/action | CTA kecil: coba 1 roadmap + isi feedback 3 pertanyaan. |
+| Relationship outcome | Kepercayaan publik dijaga dengan transparansi batasan dan kanal koreksi. |
+
+## Penggunaan AI
+
+- Alat dan peran AI: ChatGPT digunakan untuk mengecek kejelasan kalimat poster.
+- Prompt atau instruksi penting: "Tandai kalimat yang bisa disalahpahami sebagai klaim resmi atau janji hasil belajar."
+- Bagian output yang digunakan, diubah, atau ditolak: Saya memakai saran koreksi klaim. Saya menolak saran menambah slogan promosi berlebihan.
+- Pemeriksaan accuracy, privacy, dan authority: Semua klaim dicek terhadap evidence pilot; tidak ada data pribadi.
+- Apa yang tetap saya pelajari sebagai manusia: memutuskan batas etis publik dan nada yang menjaga kepercayaan.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** Teman komunitas: "Tambahkan kalimat 'bukan pengganti kuliah'."
+
+**Adaptation/replay:** Kalimat batasan ditambahkan di bagian atas poster.
+
+**Next practice:** Sebelum publikasi, lakukan "screenshot test": jika poster dibaca tanpa konteks, apakah masih aman dan tidak menyesatkan?
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 3 | Karakter publik jelas dan tidak mengaku otoritas resmi. |
+| Objective & State | 3 | TAIDA dipetakan; CTA kecil dan realistis. |
+| Repertoire, Language & AI | 4 | Artefak publik + caption + batasan + koreksi klaim; AI dipakai untuk cek ambiguitas. |
+| Response & Adaptation | 4 | Pertanyaan publik memicu koreksi kalimat dan penjelasan batasan. |
+| Agreement, Action & Relationship | 3 | CTA dan kanal koreksi tersedia; trust dijaga. |
+
+**Total:** 17/20

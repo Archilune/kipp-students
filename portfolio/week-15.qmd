@@ -1,8 +1,8 @@
 ---
 title: "Capstone Performance Portfolio"
 week: 15
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "19/20"
 assessor_score: "—"
 description: "Integrated person-centered communication performance."
 categories: [Assessment, Capstone]
@@ -24,4 +24,118 @@ Halaman ini mencatat capstone perkuliahan Minggu 15 beserta feedback dan replay.
 [Buka contoh fiktif Minggu 15](../examples/week-15.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
 :::
 
-{{< include ../includes/evidence-template.md >}}
+## Konteks performance
+
+**Tanggal dan setting:** 29 Mei 2026, simulasi capstone 12 menit (kelas KIPP) + 5 menit observer feedback + 3 menit replay. Setting: rapat keputusan lanjutan pilot "Roadmap Belajar 1 Halaman".
+
+**Persons dan relationship:** Saya (fasilitator/student contributor), Raka (pengguna), Dinda (kontributor), Fajar (reviewer etik), dan "observer" teman kelas (Nia, nama samaran). Hubungan: sebaya; tidak ada otoritas formal.
+
+**Objective dan initial state:** Objective: memutuskan apakah pilot dilanjutkan, diubah, atau dihentikan berdasarkan evidence 2 minggu, dengan agreement yang menjaga beban, etika, dan relasi. Initial states: Raka Desire (ingin lanjut), Dinda Interest tapi lelah, Fajar Attention/skeptis (ingin aturan lebih ketat), saya Desire untuk proses yang adil.
+
+## Evidence
+
+::: {.evidence-block}
+- Person/character/state map (tabel).
+- Transkrip simulasi (potongan inti) + catatan waktu.
+- Observer feedback Nia (tertulis).
+- Replay: 1 momen adaptasi ulang (menanggapi keberatan Fajar).
+- Artefak keputusan: "Pilot Decision Log" (scope, owner, aturan, review).
+- Kontribusi saya: fasilitasi, ringkasan evidence, agreement, dokumentasi.
+:::
+
+## Person/character/state map dan performance plan
+
+| Person | Character | State awal | Kebutuhan/concern | Repertoar yang saya siapkan |
+|---|---|---|---|---|
+| Raka | Pengguna | Desire | Ingin lanjut ke Fisika | Tanyakan prioritas, beri opsi cakupan |
+| Dinda | Kontributor | Interest tapi terbebani | Tidak mau kerja ekstra | Tawarkan kontribusi minimal/rotasi |
+| Fajar | Reviewer etik | Skeptis sehat | Takut konten melampaui batas | Tampilkan aturan, sumber, mekanisme laporan |
+| Nia | Observer | Netral | Melihat proses | Minta feedback berbasis evidence |
+| Saya | Fasilitator | Desire | Keputusan adil dan feasible | Ringkasan data, framing, option, agreement |
+
+**Rencana:** buka dengan ringkasan evidence (1 menit) → cek kebutuhan tiap pihak (3 menit) → opsi (3 menit) → negosiasi/agreement (4 menit) → konfirmasi (1 menit).
+
+## Transkrip potongan (inti)
+
+> **Saya:** "Kita punya dua minggu pilot Kalkulus. Evidence-nya: Raka pakai H-2, bukan H-3; topik integral parsial kepake; Dinda butuh batas 15 menit; Fajar minta aturan lebih ketat. Tujuan hari ini: putuskan lanjut, ubah, atau berhenti."
+> **Raka:** "Aku mau lanjut, tapi penginnya ada Fisika juga."
+> **Dinda:** "Aku bisa bantu, tapi jangan dua mapel sekaligus."
+> **Fajar:** "Aku oke lanjut cuma kalau tetap ada label sumber dan bukan soal kuis."
+> **Saya:** "Aku dengar dua kebutuhan: Raka butuh bantuan Fisika, Dinda butuh beban ringan. Fajar butuh batas etika. Kalau kita lanjut satu mapel per siklus bergiliran, dengan aturan yang sama, itu masuk akal?"
+> **Fajar:** "Kalau 'bergiliran' bikin orang bingung, siapa yang pastikan?"
+> **Saya (adaptasi):** "Poin bagus. Jadi bukan cuma bergiliran, tapi ada owner jadwal. Aku bisa pegang jadwal, Dinda kirim poin topik, Fajar review sebelum publish. Setuju?"
+> **Dinda:** "Kalau cuma poin topik, oke."
+> **Raka:** "Oke Kalkulus dulu siklus ini, Fisika berikutnya."
+> **Fajar:** "Setuju selama checklist etik dipakai."
+
+## Observer feedback
+
+Nia (observer): "Kamu bagus merangkum evidence di awal dan mengundang Fajar bicara. Tapi waktu Raka minta Fisika, kamu hampir langsung kompromi. Untung kamu balik tanya beban Dinda. Di replay, coba validasi keberatan Fajar lebih eksplisit sebelum menawarkan solusi."
+
+## Decisive adaptation dan replay
+
+**Momen decisive:** ketika Fajar bertanya "siapa yang pastikan?" saya sadar opsi "bergiliran" belum operasional (tidak ada owner). Saya berhenti mempertahankan ide, lalu mengubahnya menjadi agreement dengan owner.
+
+**Replay (perbaikan):**
+
+> "Fajar, kamu khawatir aturan etiknya hilang saat kita ganti mata kuliah. Betul? Kalau iya, syarat minimumnya apa: reviewer tetap sama, checklist wajib, atau jeda publish sampai review selesai?"
+
+Fajar menjawab: "Checklist wajib dan jeda publish sampai review selesai." Ini memperkuat safeguard.
+
+## Agreement/action atau specific disagreement
+
+**Agreement:**
+- Pilot dilanjutkan 2 minggu berikutnya untuk 1 mata kuliah per siklus (Kalkulus siklus ini, Fisika berikutnya).
+- Owner: saya (jadwal/publikasi), Dinda (poin topik mentah), Fajar (review etik wajib), Raka (feedback pengguna).
+- Safeguard: bukan bocoran soal/jawaban ujian; sumber wajib; label `[perlu cek]`; jeda publish sampai Fajar review.
+- Deadline: publish setelah review; feedback Raka maksimal H+1 kuis.
+- Review: 12 Juni 2026.
+
+**Specific disagreement:** Raka ingin dua mapel sekaligus; tim tidak menyetujui karena beban Dinda dan risiko akurasi. Dissent dicatat, bukan dipaksa.
+
+## Relationship outcome
+
+Dinda merasa bebannya dihormati. Fajar mendapat safeguard konkret. Raka menerima prioritas bertahap. Relasi kelompok tetap kooperatif karena keputusan menjelaskan alasan dan memberi jalur review.
+
+## AI critique
+
+AI (ChatGPT) saya pakai setelah simulasi untuk mengkritik transkrip: "apakah saya terlalu cepat menawarkan solusi?" AI menandai momen saya hampir kompromi tanpa validasi beban. Kritik ini berguna, tetapi AI tidak melihat ekspresi wajah/ketegangan ruang; observer manusia (Nia) memberi konteks sosial yang lebih akurat. Saya menolak saran AI untuk "meyakinkan Fajar dengan data" karena data yang disebut AI tidak ada.
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & Character | Saya beralih dari inisiator ke fasilitator; Fajar diberi peran reviewer, bukan lawan. |
+| Objective & State | Multi-state (Desire/Interest/Skeptis) dikelola menuju keputusan pilot. |
+| Repertoire, Language & AI | Evidence summary, pertanyaan validasi, framing, opsi, agreement, replay; AI untuk refleksi pasca-sesi. |
+| Response & Adaptation | Pertanyaan Fajar "siapa yang pastikan?" memicu perubahan dari ide ke agreement operasional. |
+| Agreement/action | Agreement + dissent + safeguard + owner + review. |
+| Relationship outcome | Beban, etika, dan kebutuhan pengguna diakomodasi tanpa memaksa consensus palsu. |
+
+## Penggunaan AI
+
+- Alat dan peran AI: ChatGPT sebagai cermin refleksi pasca-simulasi (critique transkrip).
+- Prompt atau instruksi penting: "Identifikasi momen di transkrip ini ketika saya terlalu cepat memberi solusi. Beri 1 pertanyaan validasi yang lebih baik."
+- Bagian output yang digunakan, diubah, atau ditolak: Saran pertanyaan validasi dipakai. Saran "gunakan data persentase" ditolak karena tidak ada data.
+- Pemeriksaan accuracy, privacy, and authority: Transkrip disamarkan; tidak ada data sensitif.
+- Apa yang tetap saya pelajari sebagai manusia: membaca emosi/ketegangan, menjaga martabat pihak skeptis, dan mengambil keputusan etis.
+
+## Feedback dan tindak lanjut
+
+**Feedback yang diterima:** Nia: "Validasi dulu sebelum solusi." Fajar: "Checklist wajib bikin aman." Dinda: "Batas 15 menit itu penting."
+
+**Adaptation/replay:** Menambah pertanyaan syarat minimal ke Fajar sebelum menyusun opsi.
+
+**Next practice:** Dalam rapat multi-pihak, gunakan urutan "ringkas evidence → validasi concern → opsi → owner → konfirmasi".
+
+## Self-assessment
+
+| Dimensi | Skor 1–4 | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | 4 person + observer dipetakan; peran fasilitator konsisten. |
+| Objective & State | 4 | Multi-state dikelola; dissent Raka dicatat; keputusan tidak dipaksakan. |
+| Repertoire, Language & AI | 4 | Integrasi evidence, framing, opsi, agreement, replay, dan AI critique. |
+| Response & Adaptation | 4 | Pertanyaan Fajar mengubah ide menjadi agreement operasional dengan safeguard. |
+| Agreement, Action & Relationship | 3 | Agreement lengkap; uji implementasi nyata masih perlu follow-up. |
+
+**Total:** 19/20

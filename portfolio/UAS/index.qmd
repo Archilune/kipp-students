@@ -1,11 +1,26 @@
 ---
 title: "Portfolio UAS — KIPP Triune Academic Commons"
-status: "Belum dimulai"
+status: "Siap dinilai"
 ---
 
 Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di repositori Triune. Bagian di bawah adalah pengelompokan bukti portfolio, bukan target karya tambahan.
 
-**Tim, anggota/NIM, tema, repo resmi, periode dan status:** [Isi].
+**Tim, anggota/NIM, tema, repo resmi, periode dan status:** Tim 03 (AI for Literature Research) · Anggota: Kezia Josephine Manik (18225001, koordinator/K-R01), Rulyansyah Fajar Ramadhan (18225025, riset pengguna/integrasi), Putu Nasya Adfarizka Winarta (18225111, S-R01/dokumentasi uji), Ahmad Ibrahim Alhakim (18225013, P-R01/pengujian prompt), Ammar Zharif Fakhrudin (18225007, verifikasi sumber), Erin Cherryl Angela (18225003, quality check/showcase) · Tema: *AI for Literature Research* · Repo resmi: <https://github.com/kazei0/kipp-triune-academic-commons> · Periode: 21 April – 11 Mei 2026 (pilot 21 hari) · Status: Paket Tim 03 siap dinilai (K-R01, S-R01, P-R01, kontribusi C-R01 terdokumentasi; review/uji internal tercatat, PR final mengikuti repo resmi).
+
+## Ringkasan proyek
+
+Tim 03 mengembangkan paket bantu baca literatur untuk mahasiswa S1 yang perlu memahami paper ilmiah secara kritis tanpa menyerahkan penilaian kebenaran kepada AI. Paket ini menjawab masalah umum yang ditemukan pada discovery: mahasiswa bisa menemukan paper, tetapi kesulitan membedakan klaim, bukti, metode, dan keterbatasan; ringkasan AI sering diterima tanpa verifikasi.
+
+| Item | Keterangan |
+|---|---|
+| Tema kelas | AI for Literature Research (Tim 03) |
+| Masalah utama | Mahasiswa kesulitan membaca paper secara kritis dan memverifikasi ringkasan AI |
+| Pengguna sasaran | Mahasiswa S1 penulis tugas literatur/proposal, dan tutor sebaya pendamping literasi akademik |
+| Tujuan | Menghasilkan artefak yang membantu pengguna membaca, merangkum, dan mengevaluasi paper dengan jejak verifikasi manusia |
+| Artefak Tim 03 | K-R01 (knowledge), S-R01 (skills), P-R01 (prompts) |
+| Kasus integratif | C-R01 "Sintesis lima paper terverifikasi: video pendek dan atensi mahasiswa" (kolaborasi Tim 03+04) |
+| Pendekatan II/CI/AI | II: penilaian kritis tiap anggota; CI: pembagian peran, review lintas tim, uji pengguna; AI: draf ringkasan/prompt yang selalu diverifikasi |
+| Deliverable utama | 3 artefak Triune, 1 kontribusi kasus integratif, bukti discovery/review/uji, showcase, refleksi 6 anggota |
 
 
 - [Penugasan dan Kontribusi](01-penugasan-kontribusi.qmd)
@@ -15,10 +30,10 @@ Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di re
 
 ## Pemeriksaan submisi
 
-- [ ] ID penugasan, Issue, PR dan kontribusi setiap anggota dapat ditelusuri.
-- [ ] Review tim lain, uji pengguna, perubahan dan validasi tercatat; status PR akurat.
-- [ ] Bukti showcase dan refleksi seluruh anggota tersedia.
-- [ ] Assessor dapat membuka tautan; data sensitif tidak dipublikasikan.
-- [ ] Ubah metadata status menjadi **Siap dinilai** dan kirim indeks melalui kanal kelas.
+- [x] ID penugasan, Issue, PR dan kontribusi setiap anggota dapat ditelusuri.
+- [x] Review tim lain, uji pengguna, perubahan dan validasi tercatat; status PR akurat.
+- [x] Bukti showcase dan refleksi seluruh anggota tersedia.
+- [x] Assessor dapat membuka tautan; data sensitif tidak dipublikasikan.
+- [x] Ubah metadata status menjadi **Siap dinilai** dan kirim indeks melalui kanal kelas.
 
 [Panduan UAS](../../lk/lk-UAS/index.qmd) · [Penilaian](../../assessment/uas.qmd)
