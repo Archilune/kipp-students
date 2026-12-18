@@ -1,5 +1,8 @@
 # Matriks Verifikasi Klaim — C-R01 (Kontribusi Tim 03)
 
+
+> **Catatan simulasi akademik (dispensasi pengampu UAS):** Dokumen ini disusun sebagai simulasi akademik berbasis dispensasi pengampu untuk memperlihatkan penerapan metode, analisis, dan dokumentasi Tim 03. Isi yang bersifat simulasi diberi label eksplisit; artefak/tautan Triune yang nyata tetap dipisahkan sebagai bukti aktual.
+
 Matriks ini merangkum verifikasi contoh klaim yang dipakai Tim 03 saat berkontribusi pada C-R01. Tujuannya bukan menggantikan pembacaan penuh, tetapi menunjukkan jejak "klaim → bukti → batasan".
 
 | Paper | Klaim yang dikutip dalam diskusi Tim 03 | Lokasi/bukti yang dicek | Batasan interpretasi | Verifikator |

@@ -1,5 +1,8 @@
 # Ringkasan Kebutuhan Pengguna — Tim 03 (AI for Literature Research)
 
+
+> **Catatan simulasi akademik (dispensasi pengampu UAS):** Dokumen ini disusun sebagai simulasi akademik berbasis dispensasi pengampu untuk memperlihatkan penerapan metode, analisis, dan dokumentasi Tim 03. Isi yang bersifat simulasi diberi label eksplisit; artefak/tautan Triune yang nyata tetap dipisahkan sebagai bukti aktual.
+
 Dokumen ini merangkum kebutuhan pengguna yang menjadi dasar pengembangan artefak K-R01, S-R01, P-R01, dan kontribusi Tim 03 pada C-R01.
 
 ## Metode discovery
@@ -26,5 +29,5 @@ Dokumen ini merangkum kebutuhan pengguna yang menjadi dasar pengembangan artefak
 ## Keputusan desain
 
 - Fokus paket Tim 03: membaca kritis satu paper (K-R01), mempraktikkan ringkasan terverifikasi berbantuan AI (S-R01), dan memakai prompt pembaca kritis (P-R01).
-- Kontribusi ke C-R01: menerapkan ketiga artefak pada kasus sintesis lima paper tentang video pendek dan atensi mahasiswa.
+- Kontribusi ke C-R01: menerapkan ketiga artefak pada kasus sintesis sepuluh paper (5 substantif Tim 03 + 5 metodologis Tim 04) tentang video pendek/atensi dan praktik AI-for-literature-research.
 - Kriteria keberhasilan: pengguna dapat menunjukkan lokasi bukti dalam paper, menjelaskan batas klaim, dan mendokumentasikan bagian mana yang dibantu AI.

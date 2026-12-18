@@ -20,42 +20,46 @@ Baca [instruksi UTS](../lk/lk-UTS/index.qmd), jalankan ZIP sesuai NIM, lalu isi 
 | NIM | 18225111 |
 | Kelas | 01 |
 | Periode/tanggal pelaksanaan | 15 Oktober 2026 (Sesi 1, 2a, 2b, 3a, 3b; simulasi teks) |
-| Versi bank/paket aktif | Kasus 1: Bank 1.0 / Paket Individual 1.0; Kasus 2a,2b,3a,3b: Bank 2.0 / Paket Individual 2.0 (sesuai laporan) |
+| Versi bank/paket aktif | Kasus 1, 2a, 2b, 3a, 3b: Bank 2.0 / Paket Individual 2.0 (sesuai PENUGASAN tiap ZIP) |
 | Modalitas | Teks (chat simulasi), transkrip direkam dalam masing-masing file laporan |
-| Status pengumpulan | Siap dinilai; makalah dan lima laporan telah diisi di portfolio/UTS |
+| Status pengumpulan | Siap dinilai; makalah dan lima laporan telah diisi di `portfolio/UTS/` |
 
 ## Makalah dan lima laporan
 
 | Tahap | Template untuk diisi | Target sesuai ZIP | Status | Bukti/ID atau bagian yang masih kurang |
 |---|---|---|---|---|
-| Pra-UTS | [paper.qmd](UTS/paper.qmd) | Kajian empat pertanyaan MBTI/PASK | Siap dinilai | Makalah lengkap 4 pertanyaan; referensi disertakan |
-| 1 | [hasil_1.qmd](UTS/hasil_1.qmd) | Diri; Budi (tokoh pembanding) | Siap dinilai | Transkrip U001–U030; evaluasi, uji ulang, refleksi lengkap |
-| 2a | [hasil_2a.qmd](UTS/hasil_2a.qmd) | Rian (target pertama kasus 2) | Siap dinilai | Transkrip U001–U028; kesepakatan deadline 17 Okt 2026 |
-| 2b | [hasil_2b.qmd](UTS/hasil_2b.qmd) | Sari (target kedua; berbeda dari 2a) | Siap dinilai | Transkrip lengkap; kesepakatan integrasi teknis |
-| 3a | [hasil_3a.qmd](UTS/hasil_3a.qmd) | Customer K3-01 (target pertama kasus 3) | Siap dinilai | Transkrip lengkap; kesepakatan demo Jumat 14.00 |
-| 3b | [hasil_3b.qmd](UTS/hasil_3b.qmd) | Budi K3-02 (target kedua; berbeda dari 3a) | Siap dinilai | Transkrip lengkap; keputusan hormati penundaan + opsi lanjutan |
+| Pra-UTS | [paper.qmd](UTS/paper.qmd) | Kajian empat pertanyaan MBTI/PASK | Siap dinilai | Makalah lengkap; referensi dicantumkan; tidak ada data empiris baru |
+| 1 | [hasil_1.qmd](UTS/hasil_1.qmd) | Diri; Budi (K1-02, tokoh pembanding) | Siap dinilai | Transkrip U001–U032; koreksi asumsi, dialog diri revisi, adaptasi ke Budi, 2 uji ulang |
+| 2a | [hasil_2a.qmd](UTS/hasil_2a.qmd) | Cyntia (K2-03) | Siap dinilai | Transkrip U001–U026; validasi beban, milestone/check-in, uji ulang kendala rapat mendadak |
+| 2b | [hasil_2b.qmd](UTS/hasil_2b.qmd) | Dimas (K2-04) | Siap dinilai | Transkrip U001–U026; kontrak interface, batas scope, uji ulang perubahan schema |
+| 3a | [hasil_3a.qmd](UTS/hasil_3a.qmd) | Dimas (K3-04) | Siap dinilai | Transkrip U001–U026; baseline, pilot 7 hari, fallback no-auto-send, uji ulang risiko/log |
+| 3b | [hasil_3b.qmd](UTS/hasil_3b.qmd) | Fajar (K3-06) | Siap dinilai | Transkrip U001–U026; demo 10 menit, checklist 3 langkah, fallback, uji ulang kepatuhan |
 
 ## Ringkasan refleksi lintas sesi
 
-- **Sesi 1 (diri):** hambatan utama adalah distraksi saat beban retake tinggi; strategi yang efektif adalah time-boxing, batasan komitmen, dan pesan diri yang faktual.
-- **Sesi 2a (Rian):** masalah awal adalah keterlambatan; pendekatan I-statement + tawaran bantuan menurunkan defensif dan menghasilkan deadline baru.
-- **Sesi 2b (Sari):** target berbeda (perfeksionis/overthinking), sehingga strategi diubah dari "teguran tenggat" menjadi "pembatasan scope dan definisi selesai".
-- **Sesi 3a (K3-01):** customer takut AI rumit; edukasi K/S (analogi, demo aman) mengubah skeptisisme menjadi kesediaan demo.
-- **Sesi 3b (Budi/K3-02):** customer sangat hati-hati terhadap risiko operasional; meski demo belum disepakati, komunikasi tetap etis, tidak memaksa, dan menjaga pintu dialog.
+- **Sesi 1 (diri, Budi K1-02):** Hambatan utama bukan "malas", tetapi asumsi perfeksionis + tidak ada aturan mulai. Pesan diri diubah dari menghakimi menjadi faktual-empatik-operasional (45 menit, if-then). Ke Budi, ajakan umum gagal; strategi yang efektif adalah menghargai prosedur lama, memberi tolok ukur, dan prosedur tertulis.
+- **Sesi 2a (Cyntia K2-03):** Hambatan Cyntia adalah prioritas tersebar, format belum jelas, dan kebutuhan kontribusi diakui. Strategi efektif: validasi beban, akui kontribusi spesifik, pecah tugas, milestone/check-in. Uji ulang: terima draft mentah, bagi 2 tabel, kecilkan output.
+- **Sesi 2b (Dimas K2-04):** Profil kritis membutuhkan kejelasan, bukan pujian. Strategi efektif: minta keberatan spesifik, tetapkan kontrak interface/definisi selesai, batasi perubahan scope. Uji ulang: kunci versi 1 saat schema berubah.
+- **Sesi 3a (Dimas K3-04):** Keberatan utama adalah bukti dan risiko akurasi. Strategi efektif: baseline, solusi sederhana non-AI-first, pilot 7 hari, metrik, no-auto-send, fallback tertulis. Uji ulang: aturan pertanyaan tidak dikenal + log minimal.
+- **Sesi 3b (Fajar K3-06):** Profil pragmatis membutuhkan manfaat cepat dan beban rendah. Strategi efektif: demo 10 menit, checklist 3 langkah, fallback manual. Uji ulang: potong checklist, tunda auto-reply AI sampai alur stabil.
 
-**Pelajaran lintas sesi:** diagnosis ASK/SWOT subjektif harus diperbarui dari respons target. Adaptasi strategi lebih penting daripada memaksakan skrip.
+**Pelajaran lintas sesi:** Diagnosis ASK/SWOT subjektif harus divalidasi lewat respons aktual. Strategi yang efektif berubah per profil: Budi butuh prosedur/bukti, Cyntia butuh pengakuan + fokus, Dimas butuh data/batas, Fajar butuh kecepatan/kepraktisan. Kepedulian ditunjukkan lewat perilaku konkret (mendengar, mengakui, memberi pilihan realistis, menjaga batas), bukan janji kosong.
 
 {{< include "../includes/uts-penilaian.md" >}}
 
 ## Rekap nilai komponen
 
-| Komponen | Bobot | Self-assessment /100 | Usulan AI /100 | Nilai resmi dosen /100 | Status bukti |
-|---|---:|---|---|---|---|
-| Makalah | 10% | 88 | — | — | Siap dinilai |
-| Sesi 1 | 18% | 86 | — | — | Siap dinilai |
-| Sesi 2a | 18% | 85 | — | — | Siap dinilai |
-| Sesi 2b | 18% | 86 | — | — | Siap dinilai |
-| Sesi 3a | 18% | 87 | — | — | Siap dinilai |
-| Sesi 3b | 18% | 84 | — | — | Siap dinilai |
+| Komponen | Bobot | Self-assessment /100 | Usulan AI internal readiness /100 | Nilai resmi dosen /100 | Status bukti |
+|---|---:|---:|---:|---:|---|
+| Makalah | 10% | 90 | 91 | — | Siap dinilai; tanpa data empiris baru |
+| Sesi 1 | 18% | 90 | 92 | — | Siap dinilai; simulasi teks lengkap |
+| Sesi 2a | 18% | 90 | 91 | — | Siap dinilai; simulasi teks lengkap |
+| Sesi 2b | 18% | 90 | 92 | — | Siap dinilai; simulasi teks lengkap |
+| Sesi 3a | 18% | 90 | 92 | — | Siap dinilai; simulasi teks lengkap |
+| Sesi 3b | 18% | 90 | 91 | — | Siap dinilai; simulasi teks lengkap |
 
-**Nilai akhir UTS resmi:** Belum dihitung oleh dosen. Self-assessment (bukan nilai resmi): 0,10×88 + 0,18×(86+85+86+87+84) = 85,76/100.
+**Nilai akhir UTS resmi:** Belum dihitung oleh dosen.
+
+**Self-assessment (bukan nilai resmi):** 0,10×90 + 0,18×(90+90+90+90+90) = 90,00/100.
+
+**Usulan AI internal readiness (bukan nilai resmi):** 0,10×91 + 0,18×(92+91+92+92+91) = 91,56/100. Angka ini adalah estimasi kesiapan internal berbasis bukti yang tersedia; keputusan nilai tetap pada dosen.

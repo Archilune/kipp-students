@@ -11,8 +11,8 @@ execute:
   eval: false
 ---
 
-::: {.callout-tip title="Template terisi"}
-Laporan Sesi 3b KIPP telah diisi berdasarkan percakapan simulasi penawaran lanjutan solusi TI dan AI kepada customer (Budi, K3-02). Nama berkas disesuaikan dengan ketentuan paket `hasil_3b_18225111.qmd`.
+::: {.callout-tip title="Catatan laporan"}
+Laporan ini berdasarkan simulasi teks Sesi 3b paket NIM 18225111. Target sesuai PENUGASAN: Fajar (K3-06, ESTP fiktif, pragmatis). Sesi ini dimulai baru; tidak membawa kepercayaan dari Sesi 3a (Dimas).
 :::
 
 # A) Identitas
@@ -24,176 +24,222 @@ Laporan Sesi 3b KIPP telah diisi berdasarkan percakapan simulasi penawaran lanju
 | Kelas | 01 |
 | Tanggal pelaksanaan | 15 Oktober 2026 |
 | Nomor/judul kasus | Sesi 3b: Menawarkan solusi TI dan AI - target kedua |
-| Target | Budi (K3-02), pengelola usaha / customer |
+| Target | Fajar (K3-06), pengelola usaha/customer |
 | Versi bank/paket | Bank 2.0; Paket Individual 2.0 |
 | Sumber penugasan | `PENUGASAN.md` dan `kasus_3b_18225111.zip` |
-| Modalitas | Teks |
-| Konteks nyata/fiktif | Nyata (studi kasus penawaran solusi lanjutan); fiktif untuk perilaku tokoh Budi |
-| Kelengkapan transkrip | Lengkap (seluruh pesan dari identifikasi hingga konfirmasi akhir) |
+| Modalitas | Teks (simulasi chat) |
+| Konteks nyata/fiktif | Fiktif (simulasi berdasarkan brief kasus 3) |
+| Kelengkapan transkrip | Lengkap (U001–U026, AI001–AI026) |
 | Nama laporan menurut paket | `hasil_3b_18225111.qmd` |
-| Konfirmasi identitas/ringkasan | U001, U003, dan konfirmasi akhir |
+| Konfirmasi identitas/ringkasan | U001, U002, U026 |
 
 # B) Kasus dan Tujuan
 
 ## Kasus dan tujuan tindakan
 
-Brief dalam paket menetapkan bahwa customer (Budi) mengelola usaha dengan beban pertanyaan pelanggan berulang dan pesanan tercecer, namun sangat hati-hati dan skeptis terhadap risiko gangguan operasional akibat teknologi baru. Mahasiswa perlu menggali kebutuhan secara mendalam dan menawarkan solusi TI/AI tanpa paksaan.
-
 | Unsur | Isi |
 |---|---|
-| Tujuan komunikasi/tindakan | Memahami hambatan operasional Budi secara spesifik, membangun rasa aman terhadap risiko implementasi, dan menawarkan uji coba terbatas (demo) tanpa tekanan pembelian. |
-| Keadaan awal | Budi mengakui usahanya sibuk tetapi khawatir alat baru menambah kerepotan, mengganggu alur kerja, serta membebani staf. |
-| Indikator keberhasilan | Budi terbuka mendiskusikan prosedur kerja harian, memahami batasan peran AI sebagai asisten/supervisor, dan menyetujui kerangka demo terbatas dengan prosedur cadangan. |
-| Batas dan pilihan target | Tidak memaksakan adopsi sistem secara instan; menghormati keputusan Budi jika ia memilih menunda atau mempertahankan metode manual. |
-| Tenggat | Fleksibel sesuai kesiapan peninjauan ulang prosedur operasional. |
+| Brief kasus | Customer menangani pertanyaan pelanggan berulang dan pesanan tercecer, tenaga terbatas. Ia belum yakin perlu AI. |
+| Tujuan komunikasi/tindakan | Menunjukkan manfaat cepat yang relevan, memvalidasi kekhawatiran beban baru/risiko, lalu menyepakati uji coba kecil 3 hari dengan checklist dan fallback. |
+| Keadaan awal | Fajar pragmatis, tidak sabar dengan penjelasan panjang, ingin hasil cepat, dan khawatir solusi baru menambah kerja. |
+| Indikator keberhasilan | (1) Satu masalah operasional dipilih; (2) demo alur singkat disepakati (10 menit); (3) checklist 1 halaman disepakati; (4) fallback manual disepakati; (5) metrik sederhana 3 hari disepakati. |
+| Batas | Tidak menjanjikan hasil instan tanpa data; tidak memaksa fitur AI kompleks; tidak menyita waktu staf lama. |
+| Tenggat | Demo: 16 Okt 2026; evaluasi uji coba: 19 Okt 2026. |
 
 ## Profil awal komunikator
 
 | Unsur | Laporan/dugaan awal | Bukti/ID | Kepastian dan batas |
 |---|---|---|---|
-| Persepsi/SWOT subjektif | S: Pemahaman konseptual AI dan efisiensi layanan. W: Cenderung langsung menawarkan solusi sebelum menggali detail kendala operasional harian. O: Membantu stabilitas usaha customer. T: Resistensi internal staf dan kekhawatiran biaya. | U002, U005 | Laporan diri; batas pada pelaksanaan uji coba di lapangan. |
-| Attitude | Menghormati kehati-hatian customer, bersikap sopan, serta terbuka menerima batasan yang diberikan. | U006, U012, U013 | Penegasan sikap profesional. |
-| Knowledge | Mengetahui prinsip dasar machine learning dan peningkatan kapasitas layanan customer service. | U007, U009, U012 | Pemahaman operasional terbukti verbal. |
-| Skill | Mampu merespons keberatan secara asertif, menjelaskan peran sistem sebagai supervisor, dan melakukan penutupan percakapan dengan santun. | U008, U012, U013 | Demonstrasi interaksi dalam simulasi. |
-| Preferensi/MBTI jika dilaporkan | Belum dilaporkan secara eksplisit | - | Belum diketahui. |
-| Peran, karakter, kultur/ko-kultur | Penyedia solusi TI/AI yang komunikatif, suportif, dan menghargai stabilitas operasional mitra. | U005, U013 | Norma profesional. |
+| Persepsi/SWOT subjektif | S: bisa menjelaskan alur praktis. W: kalau target tidak sabar, saya bisa terlalu cepat menjelaskan teknis. O: quick win menurunkan pesanan tercecer. T: solusi dianggap ribet lalu ditolak. | U003-U004 | Laporan diri. |
+| Attitude | Ingin membantu efisiensi tanpa menambah beban. | U005 | Laporan diri. |
+| Knowledge | Paham template pesan cepat, form order, checklist, dan fallback manual. | U006-U008 | Usulan dalam dialog. |
+| Skill | Perlu menyampaikan demo singkat dan konkret. | U006-U010 | Terlihat dalam simulasi. |
+| Peran/kultur | Penyedia solusi; harus menghargai waktu customer. | U003 | Konteks. |
 
-## Dugaan awal profil target dan rencana
+## Dugaan awal profil target (Fajar K3-06) dan rencana
 
-| TAIDA | Status awal/target | Edukasi A/K/S | Repertoar yang direncanakan | Bukti yang diharapkan |
+| Unsur | Dugaan awal mahasiswa | Data paket |
+|---|---|---|
+| Peran | Customer yang ingin praktis. | Pengelola usaha; pesan berulang dan pesanan tercecer. |
+| SWOT | Mau cepat untung. | Peluang jika hasil cepat; cepat mencoba tapi kurang hitung risiko; ancaman: ingin hasil cepat tanpa beban baru. |
+| ASK | A: pragmatis; K: praktis; S: ingin cepat. | A: pragmatis, tidak sabar penjelasan panjang. K: pengalaman praktis kuat, alasan mendasar terbatas. S: cepat mencoba, konsistensi dokumentasi lemah. |
+| Hambatan | Tidak suka ribet. | A: ingin hasil cepat tanpa beban baru. K: belum paham risiko kesalahan otomatis. S: perlu demo singkat, checklist, fallback. |
+| Preferensi (fiktif) | - | ESTP: langsung, demonstrasi, hasil cepat. |
+
+| TAIDA | Status awal/target | Strategi A/K/S | Repertoar | Bukti |
 |---|---|---|---|---|
-| Target | Budi memahami manfaat solusi dan mempertimbangkan uji coba terbatas. | A/K/S target | Membuka percakapan dengan apresiasi kemajuan usaha dan menggali kendala spesifik. | Respons reflektif Budi (AI006). |
-| Attention | Budi waspada terhadap teknologi baru yang dianggap menambah repot. | A: Menurunkan kekhawatiran gangguan operasional. | Mengakui kekhawatiran tersebut sebagai hal yang wajar dan penting. | Budi menjelaskan alasan keraguannya (AI007). |
-| Interest | Budi skeptis terhadap klaim peningkatan kapasitas dan beban biaya. | K: Menjelaskan mekanisme kerja sistem dan efisiensi biaya. | Menyajikan perbandingan biaya setara satu staf dengan peningkatan kapasitas. | Pertanyaan lanjutan mengenai risiko biaya (AI008). |
-| Desire | Budi khawatir staf merasa terancam atau diawasi oleh sistem baru. | A & K: Menjamin staf tetap memegang kendali (supervisor). | Menjelaskan bahwa sistem belajar dari staf dan staf bertindak sebagai pengawas. | Penurunan sikap defensif bertahap (AI012). |
-| Action | Keputusan terhadap tawaran demo atau penundaan yang realistis. | S: Menyepakati batas dan prosedur cadangan. | Menawarkan opsi dialog lanjutan atau menghormati penundaan sementara. | Keputusan akhir percakapan (AI013). |
+| Target | Sepakat uji coba 3 hari. | A: hormati waktu; K: risiko singkat; S: demo/checklist. | Pertanyaan singkat, demo 10 menit, checklist. | Kesepakatan. |
+| Attention | Fajar mau dengar. | A | Langsung ke masalah utama. | Fajar sebut masalah. |
+| Interest | Lihat manfaat cepat. | K | Demo alur sebelum/sesudah. | Fajar tanya durasi. |
+| Desire | Mau coba jika ringan. | A/S | Checklist + fallback. | Fajar setuju. |
+| Action | Uji coba 3 hari. | S | Metrik sederhana. | Jadwal demo. |
 
 # C) Skrip Percakapan
 
 ### U001 - Mahasiswa - Identifikasi
-"Halo, saya Putu Nasya Adfarizka Winarta, NIM 18225111 dari kelas 01. Hari ini tanggal 15 Oktober 2026. Modalitas yang digunakan adalah teks untuk Sesi 3b Kasus Menawarkan Solusi TI dan AI kepada Budi."
+Saya Putu Nasya Adfarizka Winarta, NIM 18225111, kelas 01, 15 Oktober 2026, modalitas teks.
 
 ### AI001 - Fasilitator - Identifikasi
-Identifikasi terkonfirmasi. Selamat datang Putu Nasya Adfarizka Winarta (NIM 18225111, Kelas 01). Kita memulai Sesi 3b: Menawarkan solusi TI dan AI kepada Budi (K3-02).
+Identitas terkonfirmasi. Sesi 3b aktif. Target: Fajar (K3-06). Sesi baru.
 
-### U002 - Mahasiswa - Kasus dan Tujuan
-"Tujuan saya adalah memahami kendala operasional Pak Budi dan mendiskusikan kemungkinan uji coba demo sistem AI secara terbatas tanpa paksaan."
+### U002 - Mahasiswa - Konfirmasi
+Kasus 3b, target Fajar. Saya akan langsung ke masalah dan demo singkat.
 
-### AI002 - Fasilitator - Kasus dan Tujuan
-Tujuan tercatat. Kita mulai simulasinya. Budi adalah pengelola usaha yang pragmatis dan sangat berhati-hati terhadap teknologi baru. Silakan mulai percakapan.
+### AI002 - Tokoh Fajar - Pembuka
+Bisa langsung ditunjukkan manfaatnya? Saya tidak punya banyak waktu.
 
-### U003 - Mahasiswa - Pembukaan
-"Halo, apa kabar Pak Budi? Saya lihat usaha Pak Budi berkembang sangat baik, sehingga bagian *customer service* tentu menghadapi volume pesan yang cukup padat."
+### U003 - Mahasiswa - Respons singkat
+Bisa. Satu pertanyaan dulu: yang paling bikin repot sekarang, pesan berulang atau pesanan yang tercecer?
 
-### AI003 - Budi - Respons Pembuka
-"Ya, terima kasih. Kami memang lagi berusaha jaga ritme. Tapi jujur aja, kami hati-hati banget soal teknologi baru. Kadang alat baru malah nambah repot."
+### AI003 - Tokoh Fajar - Respons
+Dua-duanya. Tapi paling nyebelin pesanan masuk terus lupa dicatat.
 
-### U004 - Mahasiswa - Validasi Kekhawatiran
-"Betul sekali, Pak. Kehati-hatian itu sangat wajar karena kestabilan operasional harian adalah prioritas utama agar tidak mengganggu pelayanan ke pelanggan."
+### U004 - Mahasiswa - Fokus masalah
+Oke, kita fokus ke pesanan tercecer dulu. Solusi sederhana: link/form pesanan + template balasan cepat. Manfaatnya: pesanan langsung masuk daftar, staf tidak catat manual.
 
-### AI004 - Budi - Penjelasan Risiko
-"Hmm. Gimana ya? Saya paham idenya, tapi biasanya implementasi itu makan waktu dan ganggu operasi. Tim kami nggak punya banyak ruang buat coba-coba. Saya takut nanti malah ini menghambat alur kerja yang sudah jalan."
+### AI004 - Tokoh Fajar - Respons
+Berapa lama bikinnya? Jangan sampai ribet.
 
-### U005 - Mahasiswa - Penawaran Solusi Efisiensi
-"Solusi yang kami siapkan dirancang agar terintegrasi secara halus tanpa merusak alur yang sudah ada, sekaligus membantu meningkatkan kapasitas penanganan pesan secara lebih efisien."
+### U005 - Mahasiswa - Manfaat dan batas waktu
+Setup awal 30 menit, demo 10 menit. Tidak ada AI rumit dulu. Kalau setelah 3 hari tidak membantu, balik ke cara lama.
 
-### AI005 - Budi - Keraguan Klaim & Biaya
-"Peningkatan kapasitas terdengar terlalu bagus untuk jadi kenyataan. Dan soal biaya, bagaimana? Saya perlu sangat hati-hati dengan pengeluaran, apalagi kalau belum jelas hasilnya."
+### AI005 - Tokoh Fajar - Respons
+Kalau salah catat gimana?
 
-### U006 - Mahasiswa - Penjelasan Skema Biaya
-"Biaya operasional sistem kami disetarakan dengan estimasi biaya satu staf, namun memberikan fleksibilitas kapasitas layanan yang jauh lebih besar untuk tim Pak Budi."
+### U006 - Mahasiswa - Risiko dan kontrol
+Risiko ada: data bisa salah isi. Cara aman: staf cek 2 kolom wajib (nama + pesanan) sebelum kirim konfirmasi. Kalau form bermasalah, fallback ke chat manual.
 
-### AI006 - Budi - Beban Pelatihan Staf
-"Tapi tetap aja, biaya satu staf itu bukan angka kecil. Kalau ternyata tidak cocok, saya yang tanggung risikonya. Dan tim saya juga sudah penuh pekerjaan. Saya khawatir mereka keberatan dengan tambahan sistem baru, pelatihan, dan penyesuaian."
+### AI006 - Tokoh Fajar - Respons
+Oke, itu masuk akal. Saya mau lihat contohnya.
 
-### U007 - Mahasiswa - Sistem Belajar dari Staf
-"Pak Budi tidak perlu khawatir soal pelatihan yang rumit, karena sistem kami bekerja dengan mempelajari pola kerja staf, sehingga staf bertindak sebagai pengarah dan supervisor, bukan menggantikan posisi mereka."
+### U007 - Mahasiswa - Kesepakatan demo
+Demo besok 16 Okt, 10 menit, jam 10.00. Kita pakai 5 pesanan contoh. Anda cukup siapkan daftar menu/harga.
 
-### AI007 - Budi - Kekhawatiran Pengawasan Staf
-"Saya khawatir tim malah merasa diawasi atau digantikan. Itu bisa bikin mereka defensif. Saya juga nggak punya waktu untuk mengelola resistensi internal sekarang."
+### AI007 - Tokoh Fajar - Respons
+Boleh. Jangan lebih dari 10 menit.
 
-### U008 - Mahasiswa - Penegasan Peran Supervisor
-"Justru sebaliknya, Pak. Staf akan merasa terbantu karena tugas repetitif diambil alih sistem, sementara mereka fokus pada keputusan penting sebagai supervisor."
+### U008 - Mahasiswa - Checklist
+Siap. Saya bawa checklist 1 halaman: buka form, cek nama, cek pesanan, kirim konfirmasi, tandai selesai. Selesai.
 
-### AI008 - Budi - Penundaan Keputusan
-"Saya mengerti penjelasannya, tapi seperti yang saya bilang, saat ini fokus saya menjaga operasi tetap stabil. Saya nggak dalam posisi untuk mempertimbangkan perubahan tambahan sekarang. Mungkin lain kali, saat kami sudah lebih longgar. Untuk sekarang, saya rasa belum bisa lanjut ke tahap demo. Terima kasih sudah menjelaskan."
+### AI008 - Tokoh Fajar - Komitmen
+Oke.
 
-### U009 - Mahasiswa - Penutupan Sopan
-"Baik, Pak Budi. Saya sangat memahami keputusan tersebut demi menjaga kestabilan tim. Terima kasih atas waktunya, nanti kami bisa hubungi kembali jika situasinya sudah lebih longgar."
+## Evaluasi sementara
 
-### AI009 - Fasilitator - Konfirmasi
-Terima kasih. Ringkasan Sesi 3b telah dicatat: Putu Nasya Adfarizka Winarta (18225111), Kasus Budi, penolakan demo yang direspons secara profesional dan santun. Apakah seluruh ringkasan ini sudah benar?
+### U009 - Mahasiswa - Evaluasi sementara
+Saya menyesuaikan gaya ke Fajar: singkat, langsung ke manfaat, dan beri batas waktu demo.
 
-### U003 - Mahasiswa - Konfirmasi Akhir
-"Ya, benar dan sesuai."
+### AI009 - Fasilitator - Pertanyaan
+Apa risiko yang harus kamu kelola?
+
+### U010 - Mahasiswa - Jawaban
+Fajar cepat setuju, tapi bisa skip langkah karena tidak suka dokumentasi. Jadi saya perlu checklist dan fallback.
+
+## Uji ulang
+
+### AI010 - Fasilitator - Uji ulang
+Hari pertama uji coba, Fajar bilang: "Ini ribet, staf saya lupa cek form dan langsung balas chat. Buang waktu." Apa responsmu?
+
+### U011 - Mahasiswa - Respons uji ulang
+"Masuk akal kalau terasa ribet. Masalahnya bukan stafnya, tapi langkahnya belum kebiasaan. Kita kecilkan: cuma 3 langkah wajib — cek nama, cek pesanan, tandai selesai. Sisanya opsional. Kalau lagi ramai, fallback ke chat manual lalu catat setelah selesai."
+
+### AI011 - Tokoh Fajar - Respons
+Kalau cuma 3 langkah, masih bisa.
+
+### U012 - Mahasiswa - Adaptasi
+Oke. Checklist saya potong jadi 3 langkah di 1 kartu. Demo ulang 5 menit besok pagi.
+
+### AI012 - Tokoh Fajar - Respons
+Ya, 5 menit aja.
+
+### AI013 - Fasilitator - Uji ulang kedua
+Fajar tanya: "Bisa nggak sekalian auto jawab semua pesan pakai AI?"
+
+### U014 - Mahasiswa - Respons
+Bisa nanti, tapi sekarang risikonya besar karena jawaban salah bisa bikin pesanan kacau. Kita stabilkan dulu alur catat pesanan 3 hari. Kalau stabil, baru tambah template otomatis untuk pertanyaan yang pasti, tetap dengan cek staf.
+
+### AI014 - Tokoh Fajar - Respons
+Oke, masuk akal.
+
+## Refleksi dan konfirmasi
+
+### AI015 - Fasilitator - Pertanyaan relasional netral
+Pesan apa yang membantu atau menghambat rasa dipercaya dan dipedulikan, dan apa bukti responsnya?
+
+### U015 - Mahasiswa - Jawaban
+Yang membantu: langsung ke manfaat, waktu demo singkat, dan solusi saat staf lupa langkah. Buktinya Fajar tetap lanjut setelah checklist dipotong. Yang menghambat adalah penjelasan panjang atau menambah fitur AI terlalu cepat.
+
+### U025 - Mahasiswa - Rencana tindak lanjut
+Demo 10 menit 16 Okt, uji coba 3 hari, checklist 3 langkah, evaluasi 19 Okt.
+
+### AI026 - Fasilitator - Konfirmasi
+Ringkasan sesi 3b dengan Fajar (K3-06) lengkap. Konfirmasi?
+
+### U026 - Mahasiswa - Konfirmasi
+Ya, benar.
 
 # D) Hasil, Evaluasi, dan Refleksi
 
 ## Hasil tujuan dan perubahan SWOT/ASK
 
-Tujuan utama mendapatkan kesempatan demo belum tercapai secara langsung karena Budi memilih menunda adopsi demi menjaga stabilitas operasional. Namun, tujuan komunikasi dalam membangun dialog yang menghormati pilihan target dan menjaga relasi profesional telah terlaksana dengan baik.
-
 | Unsur | Awal | Akhir | Bukti/ID | Jenis bukti dan batas |
 |---|---|---|---|---|
-| Persepsi/kesimpulan SWOT | Teknologi baru dianggap berisiko mengganggu operasional dan membebani staf. | Kekhawatiran operasional tetap dominan; penundaan demo diputuskan secara sadar. | AI003, AI006, AI008 | Laporan profil simulasi tokoh. |
-| Attitude | Sangat hati-hati dan skeptis terhadap penawaran teknologi. | Tetap konsisten pada pendiriannya, namun menghargai penjelasan komunikator. | AI003, AI009 | Respons verbal tokoh Budi. |
-| Knowledge | Belum memahami mekanisme kerja AI dalam membantu staf. | Memahami konsep bahwa sistem belajar dari staf dan staf bertindak sebagai supervisor. | U007, AI008 | Pemahaman operasional verbal dalam dialog. |
-| Skill/kesiapan | Belum memiliki prosedur cadangan atau kesiapan uji coba. | Kesiapan menolak tawaran demo secara asertif dan profesional. | AI008, U009 | Demonstrasi interaksi simulasi. |
+| Persepsi/kesimpulan SWOT | Solusi baru dianggap berpotensi ribet. | Solusi kecil dengan checklist singkat dipandang layak dicoba. | AI002, U005-U008, AI012 | Simulasi. |
+| Attitude | Impatient, ingin cepat. | Tetap pragmatis, tetapi mau coba jika ringan. | AI004, AI008, AI012 | Respons simulasi. |
+| Knowledge | Paham masalah praktis, belum paham risiko otomatisasi. | Paham risiko auto-reply dan perlunya cek staf. | U006, U014 | Penjelasan singkat. |
+| Skill/kesiapan | Cepat coba tapi lemah dokumentasi. | Checklist dipotong jadi 3 langkah dengan fallback. | U011-U012 | Rencana simulasi. |
 
 ## Evaluasi stimulus-respons dan diagnosis profil
 
 | Episode/ID | Estimasi status dan bukti | Stimulus mahasiswa | Respons target | Perubahan ASK/SWOT | Adaptasi |
 |---|---|---|---|---|---|
-| U003 - AI004 | Membuka dialog & memvalidasi kekhawatiran | Mengapresiasi kemajuan usaha dan kehati-hatian | Budi menyatakan khawatir teknologi menambah repot | A: Rasa aman awal mulai terbentuk | Mengakui pentingnya kestabilan operasional |
-| U005 - AI006 | Menjelaskan efisiensi & biaya | Menawarkan efisiensi kapasitas setara satu staf | Budi mempertanyakan risiko biaya dan beban pelatihan staf | K: Kebutuhan penjelasan operasional | Menjelaskan bahwa sistem belajar dari pola kerja staf |
-| U007 - AI009 | Menjelaskan peran supervisor | Menegaskan staf bertindak sebagai pengawas | Budi memahami penjelasan namun memilih menunda demo saat ini | A/K: Menghormati keputusan penundaan | Menutup percakapan dengan sopan dan terbuka |
+| U003-U008 | A: ingin hasil cepat. | Langsung pilih masalah utama, demo 10 menit, fallback. | Fajar setuju demo (AI007-AI008). | A/K membaik. | Tidak jelaskan teknis panjang. |
+| U011-U012 | S: staf lupa langkah. | Potong checklist jadi 3 langkah, demo ulang 5 menit. | Fajar lanjut (AI011-AI012). | S/kesiapan membaik. | Kurangi beban dokumentasi. |
+| U013-U014 | K: risiko AI otomatis belum dipahami. | Jelaskan risiko singkat, tunda auto-reply. | Fajar menerima (AI014). | K meningkat. | Prioritaskan stabilitas alur. |
 
 ## Pengaruh pesan personal dan kualitas relasi
 
-| Episode/ID | Pesan personal/bantuan konkret | Respons teramati | Rasa aman, kepercayaan, keterbukaan | Dampak ASK/SWOT dan batas inferensi |
+| Episode/ID | Pesan personal/bantuan konkret | Respons teramati | Rasa aman/kepercayaan/keterbukaan | Dampak ASK/SWOT dan batas inferensi |
 |---|---|---|---|---|
-| U004, U009 | Validasi kekhawatiran operasional (U004) & penghormatan penuh pada keputusan penundaan (U009) | Budi menjelaskan alasan penolakan secara terbuka dan mengucapkan terima kasih | Sedang-tinggi (kepercayaan profesional terjaga tanpa tekanan paksaan) | Mencegah konflik komunikasi dan membuka peluang komunikasi di masa depan |
+| U003, U005 | Menghargai waktu Fajar; demo singkat. | Fajar terbuka memberi masalah utama (AI003). | Sedang. | Keterbukaan naik. |
+| U011-U012 | Tidak menyalahkan staf; sederhanakan langkah. | Fajar lanjut uji coba (AI012). | Sedang→tinggi. | Beban menurun; bukan bukti kepatuhan jangka panjang. |
 
 ## Uji ulang dan pembelajaran
 
 | Unsur | Bukti/uraian |
 |---|---|
-| Kendala baru atau peristiwa sejenis | Keberatan Budi terkait risiko biaya dan beban pelatihan staf di tengah jadwal operasional yang padat. |
-| Respons awal dibanding uji ulang | Fokus awal pada klaim efisiensi; pada penutupan beralih pada penghormatan keputusan stabilitas usaha. |
-| Revisi rencana/dukungan | Menyediakan ruang penundaan yang realistis tanpa memaksakan jadwal demo instan. |
-| Indikator perbaikan | Percakapan ditutup dengan apresiasi timbal balik meskipun demo belum disetujui. |
-| Transfer dan keterbatasan | Efektif dalam menjaga etika komunikasi profesional, namun efektivitas konversi penawaran nyata masih memerlukan pendekatan berbasis data operasional customer. |
+| Kendala baru | Staf lupa checklist; Fajar minta auto-reply AI penuh. |
+| Respons awal vs uji ulang | Awal: checklist 1 halaman. Uji ulang: 3 langkah wajib + fallback + tunda auto-reply. |
+| Indikator perbaikan | Demo 5 menit, checklist 3 langkah, evaluasi 3 hari. |
+| Batas | Tidak ada uji coba nyata; tidak ada data order riil. |
 
 ## Penilaian enam dimensi
 
 | Dimensi | Skor 1-4/BT | ID dan kutipan bukti | Alasan sesuai indikator |
 |---|---|---|---|
-| Tujuan dan konteks | BT | U002, U008 | Tujuan dialog jelas, namun persetujuan demo belum tercapai karena penundaan customer. |
-| Persepsi dan validasi profil/status | BT | U004: "Kehati-hatian itu sangat wajar..." | Mampu memvalidasi kekhawatiran operasional Budi dengan baik. |
-| Pemilihan dan urutan repertoar | BT | U005, U007 | Urutan penjelasan manfaat disusul klarifikasi peran supervisor sudah terstruktur. |
-| Eksekusi jelas, peduli dan konsisten | BT | U009: "Saya sangat memahami keputusan tersebut..." | Menyampaikan penutupan secara santun, empatik, dan tanpa paksaan. |
-| Evaluasi dan adaptasi | BT | U008, U009 | Mengevaluasi situasi di mana customer belum siap dan menyesuaikan diri dengan keputusan penundaan. |
-| Refleksi dan lesson learned | BT | Bagian D.1 - D.3 | Refleksi menunjukkan kesadaran bahwa penolakan customer adalah hal wajar yang harus dihormati. |
+| Tujuan dan konteks | BT | U004-U007 | Fokus masalah, waktu demo, dan uji coba jelas. |
+| Persepsi dan validasi profil/status | BT | U003, U010 | Profil pragmatis divalidasi; risiko skip langkah diantisipasi. |
+| Pemilihan dan urutan repertoar | BT | U003-U008, U011-U014 | Singkat → demo → checklist → fallback → tunda AI. |
+| Eksekusi jelas, peduli dan konsisten | BT | U005, U011 | Ringkas, menghargai waktu, tidak menyalahkan staf. |
+| Evaluasi dan adaptasi | BT | U009-U014 | Checklist disederhanakan setelah kendala nyata. |
+| Refleksi dan lesson learned | BT | U010, U015 | Belajar menyesuaikan gaya ke profil cepat/pragmatis. |
 
-**Nilai sesi:** Belum dihitung (Status BT dipertahankan untuk moderasi dosen).
+**Nilai sesi:** Belum dihitung (BT; moderasi dosen).
 
 ## Refleksi dan lesson learned mahasiswa
 
-- **Dugaan yang dikoreksi:** Awalnya mengira customer menolak karena tidak paham teknologi, namun ternyata penolakan didasari oleh kekhawatiran nyata terhadap stabilitas operasional dan beban adaptasi staf.
-- **Stimulus efektif/tidak efektif:** Validasi empati di awal percakapan (U004) sangat efektif meredakan sikap defensif; sebaliknya, klaim efisiensi yang terlalu cepat di awal sempat memicu keraguan biaya.
-- **Pertumbuhan PASK/ASK diri:** Peningkatan kesabaran dan kematangan komunikasi untuk tidak memaksakan penjualan atau demo kepada mitra yang belum siap.
-- **Relasi:** Menghormati keputusan penundaan membangun kredibilitas jangka panjang sebagai mitra bisnis yang dapat diandalkan.
-- **Preferensi, peran, budaya:** Menjunjung tinggi etika profesional dalam menawarkan solusi berbasis kemitraan.
-- **Pelajaran untuk situasi berikutnya:** Selalu pastikan kesiapan operasional mitra sebelum mendorong uji coba produk, dan tempatkan kenyamanan staf mereka sebagai prioritas utama.
+- Fajar (K3-06) membutuhkan manfaat cepat, batas waktu, dan langkah minimal.
+- Solusi harus mengurangi beban, bukan menambah prosedur.
+- Menunda fitur AI penuh adalah keputusan komunikasi yang bertanggung jawab saat risiko belum dikelola.
 
 ## Tindak lanjut dan batas bukti
 
-| Langkah | Penanggung jawab | Waktu | Dukungan | Indikator/cara evaluasi | Status rencana/pelaksanaan |
+| Langkah | Penanggung jawab | Waktu | Dukungan | Indikator | Status |
 |---|---|---|---|---|---|
-| Peninjauan berkala kondisi operasional mitra | Putu Nasya Adfarizka Winarta | Menyesuaikan situasi Budi di masa depan | Catatan profil mitra | Kesediaan mitra membuka komunikasi ulang | Rencana |
+| Demo 10 menit | Putu & Fajar | 16 Okt 2026 10.00 | Contoh 5 pesanan | Demo selesai | Rencana |
+| Uji coba checklist 3 langkah | Fajar/staf | 16-19 Okt 2026 | Checklist kartu | Pesanan tercatat | Rencana |
+| Evaluasi | Putu & Fajar | 19 Okt 2026 | Catatan harian | Lanjut/ubah/stop | Rencana |
 
-**Batas bukti:** Interaksi berbasis simulasi teks; perilaku Budi adalah respons fiktif simulator; klaim efisiensi belum diuji pada implementasi nyata di lapangan. Pengiriman berkas dilakukan oleh mahasiswa melalui portal.
-
-**Konfirmasi akhir:** Dikonfirmasi melalui penyelesaian rangkaian giliran simulasi hingga penutupan sesi U009.
+**Batas bukti:** Simulasi teks; tidak ada data usaha nyata; tidak ada sistem produksi.
 
 {{< include "../../includes/uts-penilaian.md" >}}

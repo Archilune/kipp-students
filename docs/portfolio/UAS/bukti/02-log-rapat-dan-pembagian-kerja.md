@@ -1,5 +1,8 @@
 # Log Rapat dan Pembagian Kerja — Tim 03
 
+
+> **Catatan simulasi akademik (dispensasi pengampu UAS):** Dokumen ini disusun sebagai simulasi akademik berbasis dispensasi pengampu untuk memperlihatkan penerapan metode, analisis, dan dokumentasi Tim 03. Isi yang bersifat simulasi diberi label eksplisit; artefak/tautan Triune yang nyata tetap dipisahkan sebagai bukti aktual.
+
 ## Identitas tim
 
 - Tim: Tim 03 — AI for Literature Research

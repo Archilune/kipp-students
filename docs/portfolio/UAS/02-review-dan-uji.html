@@ -303,7 +303,7 @@ ul.task-list li input[type="checkbox"] {
 
 
 <p><a href="../../portfolio/UAS/index.html">Indeks</a> · <a href="../../examples/UAS/02-review-dan-uji.html">Contoh</a></p>
-<p><strong>ID artefak, PR, dan hasil validasi:</strong> K-R01 (<code>02.01.01</code>, PR draft #T03-KR01), S-R01 (<code>02.02.01</code>, PR draft #T03-SR01), P-R01 (<code>02.03.01</code>, PR draft #T03-PR01), C-R01 (<code>02.04.01</code>, PR draft #T03-CR01, kolaborasi Tim 03+04). Validasi internal: checklist quality gate lulus untuk K-R01/S-R01/P-R01 (struktur template, sumber DOI, deklarasi AI, contoh teruji); C-R01 menunggu review independen. Status PR: draft internal tim, belum di-merge ke <code>main</code> repo Triune (keputusan merge oleh koordinator).</p>
+<p><strong>ID artefak, PR, dan hasil validasi:</strong> K-R01 (<code>02.01.01</code>, ID kerja internal (simulasi, bukan PR GitHub) #T03-KR01), S-R01 (<code>02.02.01</code>, ID kerja internal (simulasi, bukan PR GitHub) #T03-SR01), P-R01 (<code>02.03.01</code>, ID kerja internal (simulasi, bukan PR GitHub) #T03-PR01), C-R01 (<code>02.04.01</code>, ID kerja internal (simulasi, bukan PR GitHub) #T03-CR01, kolaborasi Tim 03+04). Validasi internal: checklist quality gate lulus untuk K-R01/S-R01/P-R01 (struktur template, sumber DOI, deklarasi AI, contoh teruji); C-R01 menunggu review independen. Status PR: draft internal tim, belum di-merge ke <code>main</code> repo Triune (keputusan merge oleh koordinator).</p>
 <table class="caption-top table">
 <thead>
 <tr class="header">
@@ -316,7 +316,7 @@ ul.task-list li input[type="checkbox"] {
 <tbody>
 <tr class="odd">
 <td>Review lintas tim</td>
-<td><strong>R1 (2 Mei 2026, Raka Pradipta, Tim 04, pada K-R01):</strong> contoh korelasi-vs-kausalitas sudah jelas, tetapi istilah “cross-sectional/longitudinal/eksperimen” perlu glosarium singkat agar pembaca pemula tidak berhenti. <strong>R2 (5 Mei 2026, Sinta Maheswari, Tim 04, pada P-R01):</strong> prompt v0.1 masih bisa “menebak” saat input hanya judul; ini berisiko membuat pengguna merasa AI sudah membaca paper. <strong>R3 (6 Mei 2026, Dimas Arya, Tim 04, pada S-R01):</strong> perlu contoh ringkasan final yang aman supaya pengguna punya model keluaran.</td>
+<td><strong>R1 (2 Mei 2026, Reviewer-S1, Tim 04, pada K-R01):</strong> contoh korelasi-vs-kausalitas sudah jelas, tetapi istilah “cross-sectional/longitudinal/eksperimen” perlu glosarium singkat agar pembaca pemula tidak berhenti. <strong>R2 (5 Mei 2026, Reviewer-S2, Tim 04, pada P-R01):</strong> prompt v0.1 masih bisa “menebak” saat input hanya judul; ini berisiko membuat pengguna merasa AI sudah membaca paper. <strong>R3 (6 Mei 2026, Reviewer-S3, Tim 04, pada S-R01):</strong> perlu contoh ringkasan final yang aman supaya pengguna punya model keluaran.</td>
 <td>R1: Kezia menambah penjelasan desain studi dalam bahasa sederhana dan contoh kalimat klaim aman/berlebihan di K-R01. R2: Ahmad memperbarui P-R01 ke v0.2 dengan aturan sumber terbatas, label <code>TIDAK TERLIHAT DARI TEKS</code>, tabel klaim-bukti-lokasi, dan daftar verifikasi; Ammar memverifikasi perilaku output pada input minim. R3: Putu menambah contoh ringkasan final dan kolom verifikasi manusia di S-R01. Semua masukan ditanggapi di log review.</td>
 <td><a href="bukti/06-log-review-dan-revisi.md">Log review</a>, <a href="bukti/04-log-pengujian-prompt.md">Log prompt</a>; kontributor: Kezia, Ahmad, Ammar, Putu.</td>
 </tr>
@@ -329,6 +329,19 @@ ul.task-list li input[type="checkbox"] {
 </tbody>
 </table>
 <p>Cantumkan sumber yang diperiksa dan deklarasi AI: alat, tujuan, keluaran yang dipakai/ditolak, pemeriksaan manusia dan keterbatasan. Jangan publikasikan data pribadi atau materi tanpa izin.</p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Catatan</span>Catatan simulasi akademik (dispensasi pengampu)
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Review lintas tim, uji pengguna U-T1/U-T2, dan log internal pada folder <code>bukti/</code> adalah <strong>simulasi akademik</strong> untuk memperlihatkan metode review/uji/revisi. Bukti aktual yang dapat diverifikasi adalah artefak Triune (K-R01/S-R01/P-R01/C-R01/learning path), catatan PR/Issue yang tertulis di artefak Triune, dan isi sumber primer yang dirujuk.</p>
+</div>
+</div>
 <section id="catatan-review-internal" class="level2">
 <h2 class="anchored" data-anchor-id="catatan-review-internal">Catatan review internal</h2>
 <p>Sebelum review lintas tim, Tim 03 melakukan pemeriksaan internal (28–30 April 2026). Erin memeriksa kesesuaian template, Kezia memeriksa konsistensi konsep antar artefak, dan Ammar memeriksa DOI/metadata paper. Temuan internal yang sudah ditutup: ketidakjelasan langkah verifikasi AI di S-R01, belum adanya miskonsepsi “abstrak cukup” di K-R01, dan belum adanya kolom lokasi bukti di P-R01.</p>

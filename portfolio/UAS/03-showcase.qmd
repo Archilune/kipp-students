@@ -4,6 +4,11 @@ title: "Showcase dan Hasil"
 
 [Indeks](index.qmd) · [Contoh](../../examples/UAS/03-showcase.qmd)
 
+::: {.callout-note}
+## Catatan simulasi akademik (dispensasi pengampu)
+Sebagian bukti proses (wawancara, rapat, review lintas tim, uji pengguna, Q&A showcase) disajikan sebagai simulasi akademik berbasis dispensasi pengampu untuk memperlihatkan penerapan metode. Bukti aktual yang dapat diverifikasi dipisahkan secara eksplisit (artefak Triune, sumber primer, catatan verifikasi, dan keterbatasan yang belum diuji).
+:::
+
 
 **Tautan artefak/katalog dan bahan atau bukti showcase:** Artefak Triune Tim 03 — K-R01: <https://github.com/kazei0/kipp-triune-academic-commons/blob/main/topics/02-literature-research/01-knowledge/02-01-01-k-r01.qmd> · S-R01: <https://github.com/kazei0/kipp-triune-academic-commons/blob/main/topics/02-literature-research/02-skills/02-02-01-s-r01.qmd> · P-R01: <https://github.com/kazei0/kipp-triune-academic-commons/blob/main/topics/02-literature-research/03-ai-prompts/02-03-01-p-r01.qmd> · C-R01 (Tim 03+04): <https://github.com/kazei0/kipp-triune-academic-commons/blob/main/topics/02-literature-research/04-case-studies/02-04-01-c-r01.qmd>. Bahan showcase: [log review](bukti/06-log-review-dan-revisi.md), [catatan uji](bukti/03-catatan-uji-pengguna.md), [log prompt](bukti/04-log-pengujian-prompt.md).
 
@@ -38,7 +43,7 @@ Showcase Tim 03 disusun sebagai presentasi 8 menit + 4 menit tanya jawab. Fokusn
 | Memahami struktur paper dan bagian yang harus dibaca dulu | K-R01 | Peta anatomi paper, urutan screening-pemetaan-baca kritis, tabel klaim-bukti-keterbatasan |
 | Meringkas paper dengan bantuan AI tanpa salah kutip | S-R01 | Prosedur 8 langkah, checklist verifikasi, contoh ringkasan baik/buruk |
 | Mendapat draf analisis paper yang bisa diaudit | P-R01 | Prompt dengan batasan sumber, label `TIDAK TERLIHAT DARI TEKS`, tabel klaim-bukti-lokasi |
-| Melihat penerapan pada kasus nyata multi-paper | C-R01 | Sintesis 5 paper video pendek dan atensi, dengan verifikasi sumber dan batasan klaim |
+| Melihat penerapan pada kasus nyata multi-paper | C-R01 | Sintesis 10 paper (5 substantif Tim 03 + 5 metodologis Tim 04) dengan verifikasi sumber dan batasan klaim |
 
 ## Demo penggunaan (skenario)
 
@@ -74,6 +79,6 @@ Showcase Tim 03 disusun sebagai presentasi 8 menit + 4 menit tanya jawab. Fokusn
 | Penanya | Pertanyaan/saran | Jawaban tim | Tindak lanjut |
 |---|---|---|---|
 | Dosen pengampu | "Bagaimana memastikan mahasiswa tidak tetap menyalin output AI?" | S-R01 mewajibkan log verifikasi (benar/perlu koreksi/tidak didukung) dan ringkasan final ditulis ulang oleh manusia. P-R01 juga memberi daftar "hal yang harus diverifikasi". | Menambahkan rubrik singkat "bukti verifikasi" pada S-R01. |
-| Tim 04 (Raka Pradipta) | "Apakah prompt ini aman untuk paper berbayar atau data sensitif?" | Tidak. P-R01 mencantumkan batasan privasi: jangan unggah data sensitif/manuskrip terbatas. Untuk paper berbayar, pengguna cukup menempelkan bagian yang relevan dan boleh dibagikan, atau bekerja lokal. | Batasan privasi dipertegas di P-R01 dan S-R01. |
-| Tim 02 (Nadia Putri) | "Apakah cara ini bisa dipakai di luar topik video pendek/atensi?" | Bisa. Struktur K-R01/S-R01/P-R01 bersifat generik untuk paper ilmiah; C-R01 hanya contoh domain. Pengguna perlu menyesuaikan pertanyaan baca dan istilah metode. | Menambah catatan "aplikasi lintas topik" pada showcase dan refleksi. |
-| Tim 06 (Fahri Naufal) | "Saran: tambahkan contoh buruk selain klaim kausal." | Masukan diterima. Contoh buruk lain: mengutip angka tanpa tabel, atau menyebut "semua mahasiswa" padahal sampel spesifik. | Dicatat sebagai perbaikan v0.3 untuk K-R01/S-R01. |
+| Tim 04 (Reviewer-S1) | "Apakah prompt ini aman untuk paper berbayar atau data sensitif?" | Tidak. P-R01 mencantumkan batasan privasi: jangan unggah data sensitif/manuskrip terbatas. Untuk paper berbayar, pengguna cukup menempelkan bagian yang relevan dan boleh dibagikan, atau bekerja lokal. | Batasan privasi dipertegas di P-R01 dan S-R01. |
+| Tim 02 (Penanya-S1 (Tim 02, simulasi)) | "Apakah cara ini bisa dipakai di luar topik video pendek/atensi?" | Bisa. Struktur K-R01/S-R01/P-R01 bersifat generik untuk paper ilmiah; C-R01 hanya contoh domain. Pengguna perlu menyesuaikan pertanyaan baca dan istilah metode. | Menambah catatan "aplikasi lintas topik" pada showcase dan refleksi. |
+| Tim 06 (Penanya-S2 (Tim 06, simulasi)) | "Saran: tambahkan contoh buruk selain klaim kausal." | Masukan diterima. Contoh buruk lain: mengutip angka tanpa tabel, atau menyebut "semua mahasiswa" padahal sampel spesifik. | Dicatat sebagai perbaikan v0.3 untuk K-R01/S-R01. |

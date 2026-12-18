@@ -1,5 +1,8 @@
 # Log Pengujian Prompt P-R01 (Critical Paper Reader)
 
+
+> **Catatan simulasi akademik (dispensasi pengampu UAS):** Dokumen ini disusun sebagai simulasi akademik berbasis dispensasi pengampu untuk memperlihatkan penerapan metode, analisis, dan dokumentasi Tim 03. Isi yang bersifat simulasi diberi label eksplisit; artefak/tautan Triune yang nyata tetap dipisahkan sebagai bukti aktual.
+
 ## Metadata
 
 - Artefak: P-R01 (`02.03.01`)

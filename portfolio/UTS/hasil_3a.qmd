@@ -11,8 +11,8 @@ execute:
   eval: false
 ---
 
-::: {.callout-tip title="Template terisi"}
-Laporan Sesi 3a KIPP telah diisi berdasarkan percakapan simulasi penawaran solusi TI dan AI kepada customer. Nama berkas disesuaikan dengan ketentuan paket `hasil_3a_18225111.qmd`.
+::: {.callout-tip title="Catatan laporan"}
+Laporan ini berdasarkan simulasi teks Sesi 3a paket NIM 18225111. Target sesuai PENUGASAN: Dimas (K3-04, profil skeptis-analitis). Transkrip adalah bukti simulasi, bukan bukti implementasi sistem nyata.
 :::
 
 # A) Identitas
@@ -24,167 +24,222 @@ Laporan Sesi 3a KIPP telah diisi berdasarkan percakapan simulasi penawaran solus
 | Kelas | 01 |
 | Tanggal pelaksanaan | 15 Oktober 2026 |
 | Nomor/judul kasus | Sesi 3a: Menawarkan solusi TI dan AI - target pertama |
-| Target | Pengelola usaha / Customer (K3-01) |
+| Target | Dimas (K3-04), pengelola usaha/customer |
 | Versi bank/paket | Bank 2.0; Paket Individual 2.0 |
 | Sumber penugasan | `PENUGASAN.md` dan `kasus_3a_18225111.zip` |
-| Modalitas | Teks |
-| Konteks nyata/fiktif | Nyata (studi kasus penawaran solusi); fiktif untuk perilaku tokoh customer |
-| Kelengkapan transkrip | Lengkap (seluruh pesan dari identifikasi hingga konfirmasi akhir) |
+| Modalitas | Teks (simulasi chat) |
+| Konteks nyata/fiktif | Fiktif (simulasi berdasarkan brief kasus 3) |
+| Kelengkapan transkrip | Lengkap (U001–U026, AI001–AI026) |
 | Nama laporan menurut paket | `hasil_3a_18225111.qmd` |
-| Konfirmasi identitas/ringkasan | U001, U007, dan konfirmasi akhir |
+| Konfirmasi identitas/ringkasan | U001, U002, U026 |
 
 # B) Kasus dan Tujuan
 
 ## Kasus dan tujuan tindakan
 
-Brief kasus menetapkan bahwa pengelola usaha (customer) menghadapi masalah pesan pelanggan berulang dan pesanan tercecer dengan tenaga terbatas, tetapi belum yakin memerlukan solusi TI atau AI. Mahasiswa perlu menawarkan solusi secara persuasif tanpa paksaan.
-
 | Unsur | Isi |
 |---|---|
-| Tujuan komunikasi/tindakan | Mendapatkan kesepakatan kesempatan uji coba produk (demo/simulasi) secara konkret tanpa paksaan pembelian. |
-| Keadaan awal | Customer kewalahan menangani pesan pelanggan berulang, memiliki staf terbatas, dan ragu terhadap teknologi AI yang dianggap rumit. |
-| Indikator keberhasilan | Pihak customer menyepakati jadwal waktu, bentuk uji coba/demo pendampingan tanpa risiko operasional, dan keterlibatan stafnya secara sukarela. |
-| Batas dan pilihan target | Tidak memaksa adopsi teknologi secara instan; menghormati kekhawatiran staf operasional customer. |
-| Tenggat | Sesuai jadwal demo yang disepakati (hari Jumat pukul 14.00). |
+| Brief kasus | Customer menangani pertanyaan pelanggan berulang dan pesanan tercecer, tenaga terbatas. Ia belum yakin perlu AI. |
+| Tujuan komunikasi/tindakan | Menggali masalah operasional Dimas, memvalidasi kebutuhan bukti/risiko, lalu menyepakati pilot terbatas 7 hari dengan metrik terukur dan kontrol manusia. |
+| Keadaan awal | Dimas skeptis terhadap klaim manfaat AI dan khawatir akurasi; ia butuh bukti dan batas solusi. |
+| Indikator keberhasilan | (1) Baseline masalah tercatat; (2) Dimas memahami batas solusi (bukan AI penuh); (3) pilot 1 alur disepakati dengan metrik; (4) aturan fallback/human review disepakati; (5) kendala baru ditangani dengan revisi rencana. |
+| Batas | Tidak menjanjikan akurasi 100%; tidak memaksa pembelian; tidak mengumpulkan data pelanggan nyata. |
+| Tenggat | Keputusan pilot: 16 Okt 2026; evaluasi pilot: 7 hari setelah mulai. |
 
 ## Profil awal komunikator
 
 | Unsur | Laporan/dugaan awal | Bukti/ID | Kepastian dan batas |
 |---|---|---|---|
-| Persepsi/SWOT subjektif | S: Pemahaman teknis arsitektur agen AI yang kuat. W: Belum mengenali kebiasaan detail staf customer. O: Meningkatkan efisiensi operasional customer. T: Resistensi dan kecemasan staf lapangan. | U002, U004 | Laporan diri; batas pada pelaksanaan uji coba di lapangan. |
-| Attitude | Bertekad mengedukasi dan membantu efisiensi customer tanpa mendiskreditkan kapabilitas mereka. | U005 | Penegasan sikap. |
-| Knowledge | Memahami arsitektur agen AI, mekanisme training set imitasi, serta analogi beban kerja kognitif. | U003, U006 | Pemahaman operasional terbukti verbal. |
-| Skill | Mampu merancang tahapan transisi teknis, menyusun demo fiktif, serta membingkai ulang masalah teknis menjadi analogi sederhana. | U004, U006 | Demonstrasi interaksi. |
-| Preferensi/MBTI jika dilaporkan | Belum dilaporkan secara eksplisit | - | Belum diketahui. |
-| Peran, karakter, kultur/ko-kultur | Konsultan/penyedia solusi TI-AI yang persuasif, berorientasi kemitraan, dan menghargai peran staf lapangan. | U001, U003 | Norma profesional. |
+| Persepsi/SWOT subjektif | S: paham dasar alur sistem. W: awalnya cenderung menjelaskan fitur. O: pilot kecil bisa menurunkan pesan berulang. T: klaim berlebihan merusak kepercayaan. | U003-U005 | Laporan diri. |
+| Attitude | Ingin membantu tapi harus jujur soal batas AI. | U006 | Laporan diri. |
+| Knowledge | Paham FAQ template, form order, dan prinsip human-in-the-loop. | U007-U009 | Terlihat dari usulan. |
+| Skill | Perlu mengubah pitch fitur menjadi diagnosis kebutuhan. | U004-U008 | Terlihat dalam simulasi. |
+| Peran/kultur | Mahasiswa/penyedia solusi; etika: tidak overselling. | U006 | Konteks. |
 
-## Dugaan awal profil target dan rencana
+## Dugaan awal profil target (Dimas K3-04) dan rencana
 
-| TAIDA | Status awal/target | Edukasi A/K/S | Repertoar yang direncanakan | Bukti yang diharapkan |
+| Unsur | Dugaan awal mahasiswa | Data paket |
+|---|---|---|
+| Peran | Customer yang kritis. | Pengelola usaha; pesan berulang dan pesanan tercecer. |
+| SWOT | Takut buang uang. | Nilai belum terbukti; mampu analisis; implementasi terbatas waktu; ancaman: meragukan akurasi/klaim manfaat. |
+| ASK | A: skeptis; K: butuh bukti; S: terbatas. | A: skeptis. K: analitis kuat, konteks belum lengkap. S: mampu analisis, implementasi terbatas waktu. |
+| Hambatan | Belum jelas. | A: meragukan akurasi/klaim manfaat. K: butuh data/ukuran dan batas solusi. S: perlu evaluasi terukur serta kontrol manusia. |
+| Preferensi (fiktif) | - | INTJ: logika ringkas, otonomi, ukuran keberhasilan. |
+
+| TAIDA | Status awal/target | Strategi A/K/S | Repertoar | Bukti |
 |---|---|---|---|---|
-| Target | Membuka ruang penerimaan terhadap solusi TI/AI untuk mengatasi kapasitas layanan. | Edukasi A (menurunkan skeptisisme) | Membuka obrolan dengan validasi beban kerja tanpa menyalahkan. | Customer mengakui beban kerja dan bersedia mendengarkan. |
-| Attention | Sadar akan masalah kewalahan pesan pelanggan namun belum melihat relevansi AI. | Edukasi K (relevansi masalah vs solusi) | Mengonfirmasi situasi beban operasional ("bisnis sedang maju sehingga kewalahan"). | Respons reflektif mengenai kendala nyata staf. |
-| Interest | Skeptis terhadap janji muluk teknologi dan biaya tinggi. | Edukasi K (prinsip kerja AI pendamping) | Menawarkan konsep agen AI yang meniru staf, bukan menggantikan staf. | Pertanyaan mengenai bentuk kerja harian dan mekanisme integrasi. |
-| Desire | Khawatir staf gaptek dan operasional terganggu/salah prosedur. | Edukasi A & S (rasa aman & kesiapan awal) | Menawarkan tahapan bertahap, demo fiktif tanpa risiko, dan pendampingan. | Customer meminta kepastian demo dan waktu persiapan staf. |
-| Action | Ragu melangkah karena takut risiko data hilang atau beban belajar tinggi. | Edukasi S (langkah pertama nyata) | Menyepakati sesi demo 45 menit pada hari yang lengang (Jumat). | Penetapan jadwal konkret (Jumat jam 14.00) dan kesediaan staf hadir. |
+| Target | Sepakat pilot 1 alur. | A: hormati skeptisisme; K: data/batas; S: kontrol manusia. | Discovery, baseline, opsi sederhana, pilot. | Pilot agreement. |
+| Attention | Dimas mau bicara. | A | Pertanyaan masalah konkret. | Angka baseline. |
+| Interest | Solusi relevan. | K | Peta masalah ke solusi sederhana. | Dimas bertanya risiko. |
+| Desire | Ingin coba jika aman. | A/S | Human review + fallback. | Dimas setuju pilot. |
+| Action | Pilot 7 hari. | S | Metrik, owner, evaluasi. | Jadwal evaluasi. |
 
 # C) Skrip Percakapan
 
-### U001 - Mahasiswa - Pembukaan
-"Bisnis Anda sedang maju sehingga kewalahan menangani pelanggan. Apa benar begitu?"
+### U001 - Mahasiswa - Identifikasi
+Saya Putu Nasya Adfarizka Winarta, NIM 18225111, kelas 01, 15 Oktober 2026, modalitas teks.
 
-### AI001 - Customer - Respons Awal
-"Terima kasih, tetapi saya belum yakin bisa melakukannya."
+### AI001 - Fasilitator - Identifikasi
+Identitas terkonfirmasi. Sesi 3a aktif. Target: Dimas (K3-04).
 
-### U002 - Mahasiswa - Penawaran Kapasitas
-"Kelihatannya Anda perlu meningkatkan kapasitas pelayanan pelanggan tiga kali lipat tanpa membebani staf apalagi kenaikan *cost*."
+### U002 - Mahasiswa - Konfirmasi
+Kasus 3a, target Dimas. Saya akan mulai dengan diagnosis kebutuhan, bukan langsung jual AI.
 
-### AI002 - Customer - Keraguan & Ketakutan Staf
-"Tiga kali lipat terdengar muluk bagi saya saat ini. Yang membuat saya ragu bukan cuma soal biaya, tetapi saya takut staf saya nanti malah bingung dan tidak sanggup mengoperasikannya jika sistemnya rumit. Bagaimana sebenarnya cara kerja hal ini dalam keseharian staf kami?"
+### AI002 - Tokoh Dimas - Pembuka
+Apa bukti pendekatan ini lebih baik?
 
-### U003 - Mahasiswa - Konsep Agen AI
-"Itu dulu, Pak. Sekarang kita menerapkan teknologi AI yang bisa kita latih bersama staf Anda. Hasilnya staf Anda bekerja dengan cara biasa tapi kapasitasnya meningkat, seolah akan ada tiga agen per satu staf."
+### U003 - Mahasiswa - Respons awal
+Pertanyaan yang tepat. Saya belum bisa klaim lebih baik sebelum tahu masalah Anda. Boleh saya tanya 2 hal: berapa kira-kira pesan masuk per hari, dan di bagian mana pesanan paling sering tercecer?
 
-### AI003 - Customer - Permintaan Kejelasan Latihan
-"Konsep didampingi asisten memang terdengar membantu, tapi jujur pemahaman saya soal batas kemampuan AI ini masih sangat minim. Selama ini staf saya terbiasa melayani pesan lewat WhatsApp secara manual, satu per satu, sehingga kalau pesanan menumpuk sering ada yang terlewat. Kalau kami coba latih bersama seperti yang Anda maksud, bentuk latihannya seperti apa dan seberapa jauh AI ini benar-benar bisa menangani pertanyaan berulang tanpa membuat kesalahan fatal pada pesanan pelanggan?"
+### AI003 - Tokoh Dimas - Respons
+Sekitar 40-60 pesan per hari. Yang tercecer biasanya pesanan lewat chat yang tidak langsung dicatat. Staf cuma dua orang.
 
-### U004 - Mahasiswa - Roadmap 3 Tahap
-"Saya usul ada tiga tahap. Pertama kita pasang sistem PC berisi aplikasi agen AI di samping staf Anda, cukup satu hari. Lalu selama seminggu staf kami akan menangkap *training set* dari rekaman aktivitas staf Anda, dan melatih *agent AI* untuk meniru staf Anda. Lalu minggu berikutnya staf Anda akan mendampingi AI *agent* untuk validasi apa yang dilakukan AI *agent*. Minggu terakhir kita jalankan tiga agen per mesin untuk pelipatan 3x."
+### U004 - Mahasiswa - Klarifikasi baseline
+Jadi masalah utama: volume pesan berulang menyita waktu, dan pencatatan pesanan tidak konsisten. Dari 40-60 pesan, kira-kira berapa persen pertanyaan berulang seperti harga/jam/stok?
 
-### AI004 - Customer - Permintaan Demo Awal
-"Rencana tahapan itu memberi gambaran yang lebih teratur, dan melegakan mendengar staf Anda yang akan menangani proses pelatihannya lebih dulu. Namun, staf saya sangat berhati-hati dan mudah cemas kalau berhadapan dengan sistem baru. Mereka terbiasa dengan langkah-langkah dasar saja. Apakah sebelum sistem itu dipasang, ada sesi demo langsung yang sangat sederhana dan pelatihan kecil untuk mereka, supaya mereka tidak merasa langsung 'diawasi' atau kaget saat sistemnya mulai merekam?"
+### AI004 - Tokoh Dimas - Respons
+Mungkin 60% pertanyaan sama. Tapi saya tidak mau sistem yang salah jawab ke pelanggan.
 
-### U005 - Mahasiswa - Demo Fiktif & Video
-"Siap, kita punya demo kecil untuk proses baku tapi fiktif. Kita juga punya video singkat contoh transisi di pelanggan kami sebelumnya. Itu kantor pemerintah jadi kita tidak perlu kuatir izin tayang."
+### U005 - Mahasiswa - Validasi kekhawatiran
+Kekhawatiran itu valid. Saya tidak menyarankan AI menjawab bebas. Opsi paling aman: FAQ template untuk pertanyaan berulang, dan form/link order sederhana yang langsung masuk catatan. AI hanya opsional untuk menyarankan jawaban, tapi staf tetap kirim.
 
-### AI005 - Customer - Pertanyaan Jadwal Demo
-"Melihat contoh demo fiktif dan video transisi itu rasanya akan sangat membantu staf saya agar ada gambaran nyata dan tidak cemas. Kalau begitu, apa langkah pertama yang paling konkret yang perlu kita jadwalkan, kapan sebaiknya sesi demo pengenalan singkat itu diadakan bersama staf saya, dan apa saja yang perlu kami siapkan dari pihak kami agar demo tersebut bisa berjalan lancar?"
+### AI005 - Tokoh Dimas - Respons
+Itu lebih masuk akal daripada AI otomatis. Tapi apa ukurannya berhasil?
 
-### U006 - Mahasiswa - Penentuan Jadwal Jumat
-"Bisakah dua hari lagi? Kebetulan itu hari Jumat jadi staf Anda tidak sesibuk biasanya, dan kami bisa menyiapkan demo dengan baik. Video link sudah saya kirim ke Bapak. Ada di web kami."
+### U006 - Mahasiswa - Usulan metrik pilot
+Metrik pilot 7 hari: (1) waktu balas pertanyaan berulang turun; (2) jumlah pesanan yang tercatat naik; (3) nol jawaban otomatis terkirim tanpa review staf. Baseline hari ini kita catat dulu: waktu balas rata-rata dan jumlah pesanan tercecer.
 
-### AI006 - Customer - Konfirmasi Persetujuan Demo
-"Baik, hari Jumat lusa jam 14.00 setelah jam istirahat kelihatannya waktu yang tepat, suasana toko biasanya memang lebih tenang. Saya dan dua staf operasional saya akan meluangkan waktu sekitar 45 menit untuk melihat demo dan video tersebut bersama Anda. Saya pegang komitmen ini untuk sesi pengenalan dulu tanpa komitmen pembelian apa pun."
+### AI006 - Tokoh Dimas - Respons
+Saya bisa coba kalau kecil dan saya bisa evaluasi datanya.
 
-### U007 - Mahasiswa - Evaluasi Sementara
-"1) Kita tidak menyalahkan mereka atas masalah yang mereka alami. Kita membahasakan: sukses melampaui kapasitas. Kita mengerti bahwa saat ini mereka tidak bisa menaikkan kapasitas 3x lipat dengan biaya 3x lipat. Kita menawarkan 3x lipat kapasitas dengan 1x biaya. Kita menjelaskan juga ada teknologi *agent AI* yang meniru staf jadi bukan staf yang berubah tapi agen yang belajar dari staf. 2) Saat dia setuju demo dan video akan meredakan kegamangan para staf. 3) Cukup tepat."
+### U007 - Mahasiswa - Kesepakatan pilot
+Pilot 1 alur: pertanyaan harga/jam/stok + pencatatan pesanan. Durasi 7 hari. Peran: Anda/staf review jawaban; saya bantu susun template. Evaluasi hari ke-7: lanjut, ubah, atau stop.
 
-### AI007 - Customer - Uji Ulang (Kekhawatiran Staf Senior)
-"Selamat pagi, Pak Putu. Maaf mengabari mendadak sebelum pertemuan kita besok Jumat. Semalam saya sempat bicara lagi dengan salah satu staf senior saya yang biasa memegang pesanan. Begitu tahu ada demo sistem baru, dia langsung gelisah dan ragu. Dia bilang dia gaptek, takut salah pencet lalu data pelanggan hilang, apalagi kalau harus belajar sistem AI yang dia anggap rumit. Melihat dia begitu cemas, saya jadi kepikiran apakah staf saya benar-benar sanggup mengikutinya. Menurut Anda, bagaimana cara kita meyakinkan dia saat sesi besok agar dia tidak merasa terancam atau terbebani dengan pelatihan ini?"
+### AI007 - Tokoh Dimas - Respons
+Baik. Tapi kalau staf saya sibuk, siapa yang isi datanya?
 
-### U008 - Mahasiswa - Solusi Uji Ulang & Analogi Ujian
-"Wah itu kecemasan yang sangat wajar. Dan itu tujuan utama demo simulasi tanpa risiko besok itu. Dalam demo itu kita akan perlihatkan *layout* layar agen persis sama dengan layar staf Bapak dengan tujuan meniru interaksi yang dilakukan staf. Setelah proses belajar lengkap agen akan bekerja paralel dengan staf untuk validasi. Setelah lolos barulah agen bekerja di bawah pengawasan staf. Dengan cara ini produktivitas staf naik tiga kali. Staf kita tinggal *approve* atau pilih alternatif solusi. Bapak ingat saat kuliah dulu ada soal *essay* yang lama dijawab dan ada soal *true-false* atau *multiple choice* yang cepat dijawab? Sistem kita mengubah soal dari *essay* ke *true-false*, *multiple choice*, dan *fill in the blank*. Kalau pegawai pemerintah di proyek kami sebelumnya itu bisa, apalagi tim Bapak."
+### U008 - Mahasiswa - Jawab kendala kapasitas
+Kalau staf sibuk, kita pakai log minimal: 3 kolom saja (waktu masuk, jenis pertanyaan, tercatat/tidak). Saya siapkan template sheet. Targetnya 2 menit per catatan.
 
-### AI008 - Customer - Penerimaan & Kepastian Jadwal
-"Penjelasan Bapak barusan sangat menenangkan dan mudah dibayangkan. Analogi soal ujian tadi sangat pas—memang jauh lebih ringan kalau staf saya hanya perlu memeriksa dan memilih daripada harus mengetik semuanya dari nol. Itu pasti bisa mengurangi beban ketakutan salah ketik atau data hilang, karena staf saya tetap memegang kendali persetujuan. Baiklah kalau begitu, kekhawatiran saya jauh berkurang. Saya akan sampaikan ke staf senior saya bahwa demo besok sifatnya simulasi tanpa risiko sama sekali, dan tampilannya tidak akan asing bagi kami. Kita pastikan tetap bertemu besok Jumat jam 14.00 ya, Pak Putu. Terima kasih banyak atas kesabarannya menjelaskan."
+### AI008 - Tokoh Dimas - Respons
+Oke, itu realistis.
+
+## Evaluasi sementara
+
+### U009 - Mahasiswa - Evaluasi sementara
+Saya menahan diri tidak mempromosikan AI penuh. Saya pakai baseline, batas solusi, dan metrik karena Dimas butuh bukti.
+
+### AI009 - Fasilitator - Pertanyaan
+Apa yang paling memengaruhi Dimas?
+
+### U010 - Mahasiswa - Jawaban
+Kontrol manusia dan metrik. Dia tidak anti teknologi, tapi anti klaim tanpa bukti.
+
+## Uji ulang
+
+### AI010 - Fasilitator - Uji ulang
+Hari ke-2 pilot, ada pelanggan tanya di luar FAQ dan staf hampir mengirim jawaban salah dari template. Dimas bilang: "Ini risiko yang saya maksud." Apa responsmu?
+
+### U011 - Mahasiswa - Respons uji ulang
+"Terima kasih sudah lapor. Ini memang risiko, dan bagus ketahuan di pilot. Aturannya kita perketat: kalau pertanyaan tidak cocok FAQ, jangan pakai template; tandai 'perlu manusia'. Kita tambah daftar 'pertanyaan tidak dikenal' untuk dievaluasi."
+
+### AI011 - Tokoh Dimas - Respons
+Baik. Saya mau aturan itu tertulis.
+
+### U012 - Mahasiswa - Adaptasi
+Saya tulis aturan fallback: (1) cocok FAQ → staf boleh pakai template; (2) tidak cocok → jawab manual; (3) ragu → eskalasi ke pemilik; (4) semua kasus ragu dicatat. Tidak ada auto-send.
+
+### AI012 - Tokoh Dimas - Respons
+Kalau begitu saya lanjutkan pilot.
+
+### AI013 - Fasilitator - Uji ulang kedua
+Staf lupa isi log. Dimas tanya: "Kalau data tidak rapi, gimana evaluasi?"
+
+### U014 - Mahasiswa - Respons
+Kita sederhanakan lagi: cukup hitung harian total pesan, total pertanyaan berulang, total pesanan tercatat. Isi akhir hari 1 menit. Kalau 3 hari berturut log kosong, kita evaluasi lebih awal.
+
+### AI014 - Tokoh Dimas - Respons
+Ya, itu masih bisa.
+
+## Refleksi dan konfirmasi
+
+### AI015 - Fasilitator - Pertanyaan relasional netral
+Pesan apa yang membantu atau menghambat rasa dipercaya dan dipedulikan, dan apa bukti responsnya?
+
+### U015 - Mahasiswa - Jawaban
+Yang membantu: mengakui risiko, tidak memaksa AI, dan memberi kontrol manusia. Buktinya Dimas lanjut pilot setelah aturan fallback ditulis. Yang menghambat adalah klaim "lebih baik" tanpa baseline.
+
+### U025 - Mahasiswa - Rencana tindak lanjut
+Susun template FAQ + form order + log 3 kolom, mulai pilot 16 Okt, evaluasi 23 Okt.
+
+### AI026 - Fasilitator - Konfirmasi
+Ringkasan sesi 3a dengan Dimas (K3-04) lengkap. Konfirmasi?
+
+### U026 - Mahasiswa - Konfirmasi
+Ya, benar.
 
 # D) Hasil, Evaluasi, dan Refleksi
 
 ## Hasil tujuan dan perubahan SWOT/ASK
 
-Tujuan percakapan tercapai terbatas pada kesepakatan demo dalam simulasi. Customer menyepakati uji coba/demo konkret tanpa paksaan pembelian, dengan alokasi waktu dan kehadiran staf yang jelas.
-
 | Unsur | Awal | Akhir | Bukti/ID | Jenis bukti dan batas |
 |---|---|---|---|---|
-| Persepsi/kesimpulan SWOT | Merasa belum mampu, takut staf gagal, skeptis terhadap janji kenaikan kapasitas. | Melihat peluang bantuan AI sebagai mitra pendamping, merasa aman dengan demo bertahap tanpa risiko. | AI002 vs AI006, AI008 | Perubahan status simulasi berdasarkan komitmen waktu dan dukungan staf. |
-| Attitude | Ingin berkembang namun takut gagal; protektif terhadap staf. | Terbuka mencoba, merasa dihargai, percaya bahwa kendali tetap pada staf. | U008, AI008 | Pernyataan eksplisit customer bahwa penjelasannya menenangkan. |
-| Knowledge | Gambaran manfaat ada namun prosedur belum dipahami; batas AI kabur. | Memahami mekanisme imitasi agen AI dan analogi perubahan kerja (*essay* ke pilihan ganda). | AI003, AI008 | Pemahaman operasional terkonfirmasi lewat pengulangan analogi oleh tokoh. |
-| Skill | Hanya mampu langkah dasar operasional manual WhatsApp; butuh pendampingan. | Kesiapan mengikuti demo fiktif 45 menit dan memvalidasi sistem secara paralel. | AI006, AI008 | Kesiapan simulasi tokoh. |
+| Persepsi/kesimpulan SWOT | AI dianggap risiko tanpa bukti. | Solusi sederhana dengan kontrol manusia dipandang layak diuji. | AI002, U005-U008, AI012 | Simulasi. |
+| Attitude | Skeptis tinggi. | Skeptis tetap, tetapi bersedia pilot kecil. | AI004, AI006, AI012 | Respons simulasi. |
+| Knowledge | Batas AI/solusi belum jelas. | Paham opsi FAQ+form, metrik, fallback. | U005-U008, U012 | Penjelasan dalam dialog. |
+| Skill/kesiapan | Belum ada prosedur evaluasi. | Ada log minimal dan aturan eskalasi. | U008, U012, U014 | Rencana simulasi. |
 
 ## Evaluasi stimulus-respons dan diagnosis profil
 
-| Episode/ID | Estimasi status dan bukti | Stimulus mahasiswa | Respons | Perubahan ASK/SWOT | Adaptasi |
+| Episode/ID | Estimasi status dan bukti | Stimulus mahasiswa | Respons target | Perubahan ASK/SWOT | Adaptasi |
 |---|---|---|---|---|---|
-| E1 (U002-AI002) | Customer ragu dan takut staf tidak sanggup (Attitude/Skill). | Menawarkan kenaikan kapasitas 3x lipat tanpa kenaikan biaya. | Menolak klaim muluk; menanyakan beban kerja harian staf. | Belum ada perubahan signifikan; defensif wajar. | Mahasiswa menurunkan nada klaim dan menjelaskan konsep asisten. |
-| E2 (U003-AI003) | Customer ingin tahu batas kemampuan dan prosedur AI (Knowledge). | Menjelaskan konsep agen AI yang dilatih bersama meniru staf. | Mengakui konsep menarik tapi minta kejelasan bentuk latihan dan akurasi. | Knowledge mulai terbuka; Attitude melunak. | Mahasiswa mengusulkan rencana tahapan mingguan yang terstruktur. |
-| E3 (U004-AI004) | Customer butuh langkah kecil dan pelatihan dasar (Skill). | Memberikan *roadmap* 3 tahap (rekam, dampingi, gandakan). | Mengapresiasi keteraturan tetapi meminta demo kecil awal agar staf tidak kaget. | Hambatan Skill terartikulasi jelas; butuh rasa aman. | Mahasiswa langsung menyetujui demo fiktif dan video transisi. |
-| E4 (U005-AI006) | Customer siap mengambil keputusan awal jika tanpa risiko (Action). | Menawarkan demo proses baku fiktif dan jadwal hari Jumat saat santai. | Menyetujui sesi 45 menit hari Jumat jam 14.00 bersama dua stafnya. | Action tercapai; Attitude aman; Knowledge terarah. | Kesepakatan tercapai, siap masuk uji ulang. |
+| U003-U006 | A: skeptis; K: butuh bukti. | Minta baseline, tawarkan non-AI-first, metrik. | Dimas minta ukuran berhasil (AI005). | K meningkat. | Definisikan metrik pilot. |
+| U011-U012 | A: risiko akurasi terbukti. | Akui risiko, tambah fallback tertulis. | Dimas lanjut pilot (AI012). | A/kesiapan membaik. | Larang auto-send. |
+| U013-U014 | S: staf sibuk isi log. | Sederhanakan log ke hitungan harian. | Dimas setuju (AI014). | S/kesiapan membaik. | Evaluasi dini jika log kosong. |
 
 ## Pengaruh pesan personal dan kualitas relasi
 
-| Episode/ID | Pesan personal/bantuan konkret | Respons teramati | Rasa aman, kepercayaan, keterbukaan | Dampak ASK/SWOT dan batas inferensi |
+| Episode/ID | Pesan personal/bantuan konkret | Respons teramati | Rasa aman/kepercayaan/keterbukaan | Dampak ASK/SWOT dan batas inferensi |
 |---|---|---|---|---|
-| U008 | Validasi kecemasan staf secara empatik dan analogi soal ujian (*essay* ke pilihan ganda) | Customer merasa sangat tenang dan antusias memastikan kehadiran staf pada demo Jumat | Tinggi (rasa aman psikologis tercapai) | Menurunkan hambatan psikologis staf dan mengukuhkan komitmen demo |
+| U003, U005 | Menghormati pertanyaan bukti; tidak overselling. | Dimas memberi angka baseline (AI003). | Sedang. | Keterbukaan data naik. |
+| U011-U012 | Mengakui risiko dan memberi kontrol tertulis. | Dimas lanjut pilot (AI012). | Sedang→tinggi. | Kepercayaan prosedural naik; bukan persetujuan beli. |
 
 ## Uji ulang dan pembelajaran
 
 | Unsur | Bukti/uraian |
 |---|---|
-| Kendala baru atau peristiwa sejenis | Staf senior panik dan merasa gaptek terhadap sistem AI baru. |
-| Respons awal dibanding uji ulang | Memvalidasi kecemasan, menjelaskan kemiripan antarmuka, serta menggunakan analogi ujian (*essay* ke pilihan ganda). |
-| Revisi rencana/dukungan | Memastikan demo berfokus pada simulasi tanpa risiko dan menegaskan bahwa kontrol penuh tetap di tangan staf. |
-| Indikator perbaikan | Customer menarik kembali keraguannya dan mengonfirmasi jadwal demo hari Jumat. |
-| Transfer dan keterbatasan | Efektif dalam simulasi teks; adopsi nyata di lapangan tetap bergantung pada pelaksanaan teknis saat demo. |
+| Kendala baru | Pertanyaan di luar FAQ berisiko salah jawab; staf lupa isi log. |
+| Respons awal vs uji ulang | Awal: pilot dengan metrik. Uji ulang: fallback tertulis, no auto-send, log harian minimal. |
+| Indikator perbaikan | Aturan eskalasi tertulis; log 1 menit/hari; evaluasi hari ke-7. |
+| Batas | Tidak ada data usaha nyata; pilot belum dijalankan. |
 
 ## Penilaian enam dimensi
 
 | Dimensi | Skor 1-4/BT | ID dan kutipan bukti | Alasan sesuai indikator |
 |---|---|---|---|
-| Tujuan dan konteks | BT | U006, AI006 | Kesepakatan demo 45 menit tercapai, namun indikator numerik resmi ditangguhkan. |
-| Persepsi dan validasi profil/status | BT | AI002, AI004 | Membaca keraguan customer dengan baik, namun rubrik numerik ditangguhkan. |
-| Pemilihan dan urutan repertoar | BT | U004, U006 | Urutan penjelasan bertahap dan penawaran demo sudah logis. |
-| Eksekusi jelas, peduli dan konsisten | BT | U008, AI008 | Validasi empati dan analogi disampaikan secara meyakinkan. |
-| Evaluasi dan adaptasi | BT | U007, U008 | Mampu beradaptasi mengatasi kepanikan staf lewat analogi yang tepat. |
-| Refleksi dan lesson learned | BT | Bagian D.1 - D.3 | Refleksi mengaitkan efektivitas analogi dengan penurunan kecemasan customer. |
+| Tujuan dan konteks | BT | U006-U007 | Tujuan, lingkup, metrik, dan tenggat pilot jelas. |
+| Persepsi dan validasi profil/status | BT | U003-U005, U010 | Skeptisisme Dimas divalidasi; baseline diminta. |
+| Pemilihan dan urutan repertoar | BT | U003, U005, U007, U012 | Discovery → opsi sederhana → metrik → fallback. |
+| Eksekusi jelas, peduli dan konsisten | BT | U005, U011 | Jujur soal batas AI, menghormati risiko. |
+| Evaluasi dan adaptasi | BT | U009-U014 | Revisi rencana setelah dua kendala baru. |
+| Refleksi dan lesson learned | BT | U010, U015 | Belajar bahwa bukti/kontrol lebih penting dari fitur. |
 
-**Nilai sesi:** Belum dihitung (Status BT dipertahankan untuk moderasi dosen).
+**Nilai sesi:** Belum dihitung (BT; moderasi dosen).
 
 ## Refleksi dan lesson learned mahasiswa
 
-- **Koreksi Dugaan & Persepsi:** Klaim efisiensi pelipatan 3x lipat pada awalnya memicu kecemasan kompleksitas, sehingga perlu diimbangi dengan penjelasan bahwa AI bertindak sebagai asisten pendamping, bukan pengganti.
-
-- **Efektivitas Stimulus:** Analogi soal ujian (*essay* menjadi *multiple choice*) terbukti sangat efektif karena menyentuh pengalaman bersama dan memperjelas fungsi AI sebagai pengurang beban kognitif tanpa mencabut kendali manusia.
-
-- **Pelajaran untuk Praktik Komunikasi:** Selalu akui kekhawatiran (*concern*) lawan bicara sebagai hal yang valid sebelum memberikan solusi teknis, dan pastikan pengguna akhir merasakan kedaulatan kendali atas teknologi baru.
+- Profil Dimas (K3-04) menuntut bukti, batas, dan kontrol manusia; pitch fitur tidak cukup.
+- "AI" bukan jawaban default; solusi sederhana bisa lebih aman.
+- Pilot yang baik punya metrik, fallback, dan keputusan lanjut/ubah/stop.
 
 ## Tindak lanjut dan batas bukti
 
-| Langkah | Penanggung jawab | Waktu | Dukungan | Indikator/cara evaluasi | Status rencana/pelaksanaan |
+| Langkah | Penanggung jawab | Waktu | Dukungan | Indikator | Status |
 |---|---|---|---|---|---|
-| Pelaksanaan sesi demo & video | Putu Nasya & Tim | Jumat, pukul 14.00 | Demo fiktif & tautan video | Kehadiran customer dan dua staf | Rencana |
+| Catat baseline 1 hari | Dimas/staf | 16 Okt 2026 | Log 3 kolom | Baseline tercatat | Rencana |
+| Jalankan pilot FAQ+form | Dimas/staf | 16-23 Okt 2026 | Template | Log harian ada | Rencana |
+| Evaluasi pilot | Putu & Dimas | 23 Okt 2026 | Data log | Keputusan lanjut/ubah/stop | Rencana |
 
-**Batas bukti:** Interaksi berbasis simulasi teks; tanggal absolut demo perlu dikonfirmasi ulang pada implementasi nyata; klaim kapasitas 3x merupakan proyeksi penawaran. Pengiriman berkas dilakukan oleh mahasiswa melalui portal.
-
-**Konfirmasi akhir:** Dikonfirmasi melalui penyelesaian rangkaian giliran simulasi hingga persetujuan jadwal demo.
+**Batas bukti:** Simulasi teks; tidak ada data pelanggan nyata; tidak ada sistem produksi.
 
 {{< include "../../includes/uts-penilaian.md" >}}

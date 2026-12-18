@@ -1,5 +1,8 @@
 # Log Review dan Revisi — Tim 03
 
+
+> **Catatan simulasi akademik (dispensasi pengampu UAS):** Dokumen ini disusun sebagai simulasi akademik berbasis dispensasi pengampu untuk memperlihatkan penerapan metode, analisis, dan dokumentasi Tim 03. Isi yang bersifat simulasi diberi label eksplisit; artefak/tautan Triune yang nyata tetap dipisahkan sebagai bukti aktual.
+
 ## Review internal (Tim 03)
 
 | Tanggal | Artefak | Reviewer | Masukan | Tindak lanjut | Status |
@@ -12,9 +15,9 @@
 
 | Tanggal | Artefak | Reviewer (Tim 04) | Masukan substantif | Respons Tim 03 | Revisi |
 |---|---|---|---|---|---|
-| 2 Mei 2026 | K-R01 | Raka Pradipta (koordinator Tim 04) | Contoh korelasi-vs-kausalitas bagus, tapi perlu glosarium istilah desain studi agar mahasiswa baru tidak berhenti di istilah | Kezia setuju; glosarium singkat lebih aman daripada menambah jargon baru | K-R01 menambah penjelasan cross-sectional/eksperimen/longitudinal di contoh dan konsep |
-| 5 Mei 2026 | P-R01 | Sinta Maheswari (penulis S-R02 Tim 04) | Prompt harus menolak saat input hanya judul; kalau tidak, pengguna akan mengira AI "sudah baca paper" | Ahmad setuju; ini risiko utama integritas AI | P-R01 v0.2 menambah aturan sumber terbatas dan label `TIDAK TERLIHAT DARI TEKS` |
-| 6 Mei 2026 | S-R01 | Dimas Arya (penulis K-R02 Tim 04) | Perlu contoh ringkasan final yang "aman" agar pengguna punya model output | Putu setuju dan menambahkan contoh ringkasan final | S-R01 menambah contoh output final dan kolom verifikasi manusia |
+| 2 Mei 2026 | K-R01 | Reviewer-S1 (peran simulasi: koordinator Tim 04) | Contoh korelasi-vs-kausalitas bagus, tapi perlu glosarium istilah desain studi agar mahasiswa baru tidak berhenti di istilah | Kezia setuju; glosarium singkat lebih aman daripada menambah jargon baru | K-R01 menambah penjelasan cross-sectional/eksperimen/longitudinal di contoh dan konsep |
+| 5 Mei 2026 | P-R01 | Reviewer-S2 (peran simulasi: penulis S-R02 Tim 04) | Prompt harus menolak saat input hanya judul; kalau tidak, pengguna akan mengira AI "sudah baca paper" | Ahmad setuju; ini risiko utama integritas AI | P-R01 v0.2 menambah aturan sumber terbatas dan label `TIDAK TERLIHAT DARI TEKS` |
+| 6 Mei 2026 | S-R01 | Reviewer-S3 (peran simulasi: penulis K-R02 Tim 04) | Perlu contoh ringkasan final yang "aman" agar pengguna punya model output | Putu setuju dan menambahkan contoh ringkasan final | S-R01 menambah contoh output final dan kolom verifikasi manusia |
 
 ## Review dari uji pengguna
 
